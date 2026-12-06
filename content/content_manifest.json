@@ -1,0 +1,561 @@
+[
+  {
+    "id": "SEC-01",
+    "title": "SEC-01 | SoD Analysis and Remediation",
+    "entry": "courses/SEC-01/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-01_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "02_SoD"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "SEC-02",
+    "title": "SEC-02 | SAP GRC Access Control",
+    "entry": "courses/SEC-02/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-02_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "01_Access_Lifecycle"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "SEC-03",
+    "title": "SEC-03 | S/4HANA Security",
+    "entry": "courses/SEC-03/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-03_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "03_Changes"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "SEC-04",
+    "title": "SEC-04 | User Administration and Provisioning",
+    "entry": "courses/SEC-04/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-04_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "01_Access_Lifecycle"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "SEC-05",
+    "title": "SEC-05 | Role Design and Maintenance",
+    "entry": "courses/SEC-05/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-05_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "02_SoD",
+      "03_Changes"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "SEC-06",
+    "title": "SEC-06 | Authorization Troubleshooting",
+    "entry": "courses/SEC-06/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-06_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "04_Incidents"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "SEC-07",
+    "title": "SEC-07 | Security Production Support",
+    "entry": "courses/SEC-07/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-07_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "04_Incidents"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "SEC-08",
+    "title": "SEC-08 | Security Documentation",
+    "entry": "courses/SEC-08/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-08_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "07_Evidence"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "SEC-09",
+    "title": "SEC-09 | Fiori Security",
+    "entry": "courses/SEC-09/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-09_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "05_Fiori"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "SEC-10",
+    "title": "SEC-10 | Firefighter and Emergency Access",
+    "entry": "courses/SEC-10/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/SEC-10_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "06_Emergency"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-01",
+    "title": "CTL-01 | ITGC Testing Execution",
+    "entry": "courses/CTL-01/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-01_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "01_Access_Lifecycle"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-02",
+    "title": "CTL-02 | SOX Compliance and Control Frameworks",
+    "entry": "courses/CTL-02/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-02_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-03",
+    "title": "CTL-03 | Audit Coordination and Reporting",
+    "entry": "courses/CTL-03/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-03_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "04_Incidents"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-04",
+    "title": "CTL-04 | Control Deficiencies and Remediation",
+    "entry": "courses/CTL-04/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-04_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "01_Access_Lifecycle",
+      "04_Incidents"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-05",
+    "title": "CTL-05 | SAP SoD Controls Testing",
+    "entry": "courses/CTL-05/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-05_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "02_SoD"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-06",
+    "title": "CTL-06 | SAP Logical Access Controls Testing",
+    "entry": "courses/CTL-06/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-06_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "01_Access_Lifecycle",
+      "06_Emergency"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-07",
+    "title": "CTL-07 | Audit Evidence and Workpaper Preparation",
+    "entry": "courses/CTL-07/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-07_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "07_Evidence"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-08",
+    "title": "CTL-08 | SAP Business Process and Application Controls",
+    "entry": "courses/CTL-08/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-08_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "05_Fiori"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-09",
+    "title": "CTL-09 | SAP Change Management Controls Testing",
+    "entry": "courses/CTL-09/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-09_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [
+      "03_Changes"
+    ],
+    "status": "development; live validation pending"
+  },
+  {
+    "id": "CTL-10",
+    "title": "CTL-10 | Risk Assessment, Walkthroughs and Sampling",
+    "entry": "courses/CTL-10/index.html",
+    "resources": [
+      "Advanced_Exercise.md",
+      "Lab-1/Execution_Guide.md",
+      "Lab-1/learner_workpaper.csv",
+      "Lab-1/population.csv",
+      "Lab-2/Execution_Guide.md",
+      "Lab-2/learner_workpaper.csv",
+      "Lab-2/population.csv",
+      "Lab-3/Execution_Guide.md",
+      "Lab-3/learner_workpaper.csv",
+      "Lab-3/population.csv",
+      "Training_Book.html",
+      "Workpaper.csv",
+      "assessment/Interview_QA.md",
+      "assessment/Knowledge_Questions.json",
+      "reference/CTL-10_Learner_Manual.docx",
+      "scenario/Practical_Challenge.md",
+      "scenario/scenario_questions.json"
+    ],
+    "engagements": [],
+    "status": "development; live validation pending"
+  }
+]
