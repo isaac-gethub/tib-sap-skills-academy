@@ -1,0 +1,5 @@
+step,source_reference,expected,observed,conclusion,evidence_id,reviewer
+1,,Record extraction parameters and timestamps,,,,
+2,,reconcile counts,,,,
+3,,hash retained files,,,,
+4,,link evidence to test steps,,,,

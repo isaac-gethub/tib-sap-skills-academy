@@ -1,0 +1,4 @@
+step,source_reference,expected,observed,conclusion,evidence_id,reviewer
+1,,Reconcile production imports to tickets,,,,
+2,,"compare developer, approver and importer",,,,
+3,,inspect retrospective review,,,,

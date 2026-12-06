@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is an application control?",
+    "options": [
+      "A test using valid inputs expected to process normally.",
+      "A control intended to stop an undesired event before completion.",
+      "Release may bypass the intended preventive effect if improperly authorized.",
+      "A control embedded in or dependent on application processing."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is three-way matching?",
+    "options": [
+      "Comparison of purchase order, goods receipt and invoice against defined criteria.",
+      "Logistics invoice verification in applicable SAP environments.",
+      "To determine whether system logic matches the approved control design.",
+      "A configured check for potentially repeated invoices using defined attributes."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is a tolerance?",
+    "options": [
+      "An approved permitted variance used in processing decisions.",
+      "Release may bypass the intended preventive effect if improperly authorized.",
+      "Logistics invoice verification in applicable SAP environments.",
+      "A control intended to identify an event after or during occurrence."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is a duplicate invoice check?",
+    "options": [
+      "A flagged condition requiring investigation under the control procedure.",
+      "No; behavior depends on configuration and processing context.",
+      "A control embedded in or dependent on application processing.",
+      "A configured check for potentially repeated invoices using defined attributes."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is a preventive control?",
+    "options": [
+      "The person accountable for operation and follow-up of the control.",
+      "Comparison of purchase order, goods receipt and invoice against defined criteria.",
+      "A control intended to stop an undesired event before completion.",
+      "An approved permitted variance used in processing decisions."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is a detective control?",
+    "options": [
+      "Supporting access, change or operations controls needed for reliable operation.",
+      "Release may bypass the intended preventive effect if improperly authorized.",
+      "No; behavior depends on configuration and processing context.",
+      "A control intended to identify an event after or during occurrence."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is an override?",
+    "options": [
+      "A control intended to identify an event after or during occurrence.",
+      "A control embedded in or dependent on application processing.",
+      "An authorized or unauthorized bypass of normal processing restrictions.",
+      "A claim about financial reporting such as completeness or accuracy."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why inspect configuration?",
+    "options": [
+      "Control logic may change during the period under review.",
+      "Control logic may differ across transaction paths.",
+      "To determine whether system logic matches the approved control design.",
+      "Release may bypass the intended preventive effect if improperly authorized."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is a negative test?",
+    "options": [
+      "To determine whether system logic matches the approved control design.",
+      "A test using inputs expected to trigger rejection or exception handling.",
+      "Control logic may change during the period under review.",
+      "An approved permitted variance used in processing decisions."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is a positive test?",
+    "options": [
+      "Comparison of purchase order, goods receipt and invoice against defined criteria.",
+      "A control embedded in or dependent on application processing.",
+      "A test using valid inputs expected to process normally.",
+      "An approved permitted variance used in processing decisions."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is continuous control monitoring?",
+    "options": [
+      "Control logic may differ across transaction paths.",
+      "A test using valid inputs expected to process normally.",
+      "To determine whether system logic matches the approved control design.",
+      "Recurring automated or semi-automated evaluation of defined control conditions."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "What is a monitoring exception?",
+    "options": [
+      "Control logic may change during the period under review.",
+      "A flagged condition requiring investigation under the control procedure.",
+      "Document the gap and request investigation and disposition records.",
+      "Recurring automated or semi-automated evaluation of defined control conditions."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What is an interface reconciliation?",
+    "options": [
+      "An authorized or unauthorized bypass of normal processing restrictions.",
+      "Comparison of source and target records or totals to identify transfer discrepancies.",
+      "A claim about financial reporting such as completeness or accuracy.",
+      "A test using valid inputs expected to process normally."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is an automated control dependency?",
+    "options": [
+      "No; use authorized test environments and independent evidence.",
+      "A control intended to stop an undesired event before completion.",
+      "Recurring automated or semi-automated evaluation of defined control conditions.",
+      "Supporting access, change or operations controls needed for reliable operation."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why test configuration changes?",
+    "options": [
+      "Control logic may change during the period under review.",
+      "A test using valid inputs expected to process normally.",
+      "A claim about financial reporting such as completeness or accuracy.",
+      "No; use authorized test environments and independent evidence."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question": "What does MIRO support?",
+    "options": [
+      "Logistics invoice verification in applicable SAP environments.",
+      "A solution supporting control documentation, assessment and monitoring.",
+      "An approved permitted variance used in processing decisions.",
+      "A configured check for potentially repeated invoices using defined attributes."
+    ]
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question": "Why inspect blocked invoice release?",
+    "options": [
+      "Comparison of purchase order, goods receipt and invoice against defined criteria.",
+      "No; consider period coverage, changes and relevant dependencies.",
+      "No; use authorized test environments and independent evidence.",
+      "Release may bypass the intended preventive effect if improperly authorized."
+    ]
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question": "What is SAP GRC Process Control?",
+    "options": [
+      "A claim about financial reporting such as completeness or accuracy.",
+      "Control logic may change during the period under review.",
+      "Release may bypass the intended preventive effect if improperly authorized.",
+      "A solution supporting control documentation, assessment and monitoring."
+    ]
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question": "What is a financial assertion?",
+    "options": [
+      "A flagged condition requiring investigation under the control procedure.",
+      "Comparison of purchase order, goods receipt and invoice against defined criteria.",
+      "A claim about financial reporting such as completeness or accuracy.",
+      "A control intended to identify an event after or during occurrence."
+    ]
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question": "What is a control owner?",
+    "options": [
+      "Supporting access, change or operations controls needed for reliable operation.",
+      "The person accountable for operation and follow-up of the control.",
+      "A flagged condition requiring investigation under the control procedure.",
+      "A control intended to stop an undesired event before completion."
+    ]
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Does a warning always prevent posting?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Does one successful test prove annual effectiveness?"
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "What if a monitoring alert is closed without evidence?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Why inspect document types and exceptions?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "Can a tester change production tolerances?"
+  }
+]

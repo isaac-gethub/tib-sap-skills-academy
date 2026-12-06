@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is change management testing?",
+    "options": [
+      "No; apply the approved emergency criteria and deadlines.",
+      "All relevant changes deployed during the defined scope and period.",
+      "Investigate its origin, authorization and scope; document unresolved exceptions.",
+      "Independent evaluation of authorization, testing and deployment controls."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is a transport request?",
+    "options": [
+      "An SAP mechanism for recording and moving supported changes between systems.",
+      "A modification made directly in production rather than through the normal path.",
+      "A change following the applicable normal approved procedure.",
+      "Independent evaluation of authorization, testing and deployment controls."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What does STMS import history show?",
+    "options": [
+      "Recorded imports into a target SAP system.",
+      "Dependencies and order can affect deployment correctness.",
+      "No; obtain independent testing evidence.",
+      "Post-implementation approval within the permitted emergency procedure."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What do SE09 and SE10 support?",
+    "options": [
+      "Investigate its origin, authorization and scope; document unresolved exceptions.",
+      "All relevant changes deployed during the defined scope and period.",
+      "A deviation from the applicable change control criterion.",
+      "Transport Organizer functions for managing transport requests and tasks."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is UAT?",
+    "options": [
+      "A deviation from the applicable change control criterion.",
+      "An import with errors or unsuccessful results requiring evaluation.",
+      "Risk, frequency, root cause, compensating controls and remediation evidence.",
+      "User acceptance testing against business requirements."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is prior approval?",
+    "options": [
+      "Authorized approval before deployment when required by policy.",
+      "To establish reliable event order against policy.",
+      "To identify deployments missing from the change register.",
+      "Independent evaluation of authorization, testing and deployment controls."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is an emergency change?",
+    "options": [
+      "A change processed under an approved exceptional procedure.",
+      "Risk, frequency, root cause, compensating controls and remediation evidence.",
+      "Independent evaluation of authorization, testing and deployment controls.",
+      "To determine whether deployment was performed by authorized personnel."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is retrospective approval?",
+    "options": [
+      "A change processed under an approved exceptional procedure.",
+      "All relevant changes deployed during the defined scope and period.",
+      "Post-implementation approval within the permitted emergency procedure.",
+      "Transport Organizer functions for managing transport requests and tasks."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is segregation of duties in change management?",
+    "options": [
+      "Transport Organizer functions for managing transport requests and tasks.",
+      "Separation of incompatible development, approval and deployment responsibilities.",
+      "A change following the applicable normal approved procedure.",
+      "A modification made directly in production rather than through the normal path."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Why reconcile imports to tickets?",
+    "options": [
+      "A documented recovery approach if deployment fails.",
+      "To identify deployments missing from the change register.",
+      "An SAP mechanism for recording and moving supported changes between systems.",
+      "No; obtain independent testing evidence."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is a failed transport?",
+    "options": [
+      "Recorded imports into a target SAP system.",
+      "An import with errors or unsuccessful results requiring evaluation.",
+      "No; obtain independent testing evidence.",
+      "Independent evaluation of authorization, testing and deployment controls."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "What is a rollback plan?",
+    "options": [
+      "Post-implementation approval within the permitted emergency procedure.",
+      "Independent evaluation of authorization, testing and deployment controls.",
+      "User acceptance testing against business requirements.",
+      "A documented recovery approach if deployment fails."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What is a production direct change?",
+    "options": [
+      "To establish reliable event order against policy.",
+      "Authorized approval before deployment when required by policy.",
+      "A change following the applicable normal approved procedure.",
+      "A modification made directly in production rather than through the normal path."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "Why inspect deployment identities?",
+    "options": [
+      "To determine whether deployment was performed by authorized personnel.",
+      "An SAP mechanism for recording and moving supported changes between systems.",
+      "No; apply the approved emergency criteria and deadlines.",
+      "Dependencies and order can affect deployment correctness."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What is a standard change?",
+    "options": [
+      "A change following the applicable normal approved procedure.",
+      "All relevant changes deployed during the defined scope and period.",
+      "An import with errors or unsuccessful results requiring evaluation.",
+      "A change processed under an approved exceptional procedure."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question": "What is a preauthorized change?",
+    "options": [
+      "Recorded imports into a target SAP system.",
+      "Separation of incompatible development, approval and deployment responsibilities.",
+      "A repeatable change approved under a defined standard procedure.",
+      "To establish reliable event order against policy."
+    ]
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question": "What is a pipeline approval gate?",
+    "options": [
+      "A change following the applicable normal approved procedure.",
+      "User acceptance testing against business requirements.",
+      "Recorded imports into a target SAP system.",
+      "A required authorization checkpoint in automated deployment."
+    ]
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question": "Why examine transport sequences?",
+    "options": [
+      "An SAP mechanism for recording and moving supported changes between systems.",
+      "No; apply the approved emergency criteria and deadlines.",
+      "An import with errors or unsuccessful results requiring evaluation.",
+      "Dependencies and order can affect deployment correctness."
+    ]
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question": "What is a change population?",
+    "options": [
+      "To determine whether deployment was performed by authorized personnel.",
+      "To establish reliable event order against policy.",
+      "All relevant changes deployed during the defined scope and period.",
+      "Separation of incompatible development, approval and deployment responsibilities."
+    ]
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question": "What is a change exception?",
+    "options": [
+      "Investigate its origin, authorization and scope; document unresolved exceptions.",
+      "To determine whether deployment was performed by authorized personnel.",
+      "A required authorization checkpoint in automated deployment.",
+      "A deviation from the applicable change control criterion."
+    ]
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Does a successful import prove UAT?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "How handle an unmatched import?"
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Can emergency status excuse all controls?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Why inspect timestamps and time zones?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What should a lead assess after exceptions?"
+  }
+]

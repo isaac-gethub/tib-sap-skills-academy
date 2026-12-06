@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>CTL-09 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>CTL-09 | SAP Change Management Controls Testing</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Learner manual • Suggested duration: 8 hours • Fictional training data</p>
+<h3>1. Understand</h3>
+<p>Change controls protect production integrity through authorization, testing, segregation of duties and controlled deployment. Standard and emergency changes may have different approval sequences. Test against approved policy and reconcile independent production import history to change records.</p>
+<h3>2. Prepare</h3>
+<p>Obtain change tickets, test evidence, approvals, SE09/SE10 transport metadata and STMS import history where authorized. Identify system/client, period and emergency procedure.</p>
+<p>Junior: execute assigned tests and record facts. Senior: assess evidence, exceptions and conclusions. Lead: approve scope and methodology, challenge conclusions and review quality. Use read-only authorized access; do not alter production records.</p>
+<p>Record objective, criterion, owner, frequency, period, population, sampling rationale and evidence requirements. In simulation mode, label every result simulated. In live mode, obtain approved access and actual evidence; navigation varies by release and configuration.</p>
+<h3>3. Execute | Lab 1: Standard transport</h3>
+<p>MC-CHG-301: transport imported June 8 at 10:00; UAT signoff June 7; production approval June 8 at 12:00. Policy requires prior approval.</p>
+<h3>Execution procedure</h3>
+<p>Trace ticket to transport ID and import timestamp; inspect approval event and authorized exception; confirm UAT scope and deployer identity.</p>
+<h3>4. Decision gate</h3>
+<p>Determine whether the criterion is met, an exception exists, or evidence is insufficient. State the observed facts, risk and next action. Do not infer missing facts.</p>
+<h3>5. Evidence</h3>
+<p>Workpaper CTL-09-L1: record source, period, procedure, criterion, observed facts, evidence IDs, conclusion and reviewer signoff. Preserve original evidence and document limitations.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does successful import prove authorized change?</p>
+<h3>7. Self-test</h3>
+<p>Identify the key discrepancy and explain what additional evidence would change your conclusion before reading the answer.</p>
+<h3>8. Answer guide</h3>
+<p>Production approval occurred two hours after import; record exception unless valid alternative authorization is evidenced.</p>
+<p>No. Technical success is not authorization.</p>
+<h3>3. Execute | Lab 2: Emergency change</h3>
+<p>MC-CHG-302 imported June 10 at 02:00 under emergency procedure; retrospective review due within two business days; review recorded June 16.</p>
+<h3>Execution procedure</h3>
+<p>Inspect incident severity, emergency authorization, transport and testing records; calculate deadline using approved business calendar; verify retrospective review.</p>
+<h3>4. Decision gate</h3>
+<p>Determine whether the criterion is met, an exception exists, or evidence is insufficient. State the observed facts, risk and next action. Do not infer missing facts.</p>
+<h3>5. Evidence</h3>
+<p>Workpaper CTL-09-L2: record source, period, procedure, criterion, observed facts, evidence IDs, conclusion and reviewer signoff. Preserve original evidence and document limitations.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Must every emergency change follow standard preapproval?</p>
+<h3>7. Self-test</h3>
+<p>Identify the key discrepancy and explain what additional evidence would change your conclusion before reading the answer.</p>
+<h3>8. Answer guide</h3>
+<p>Potential late review; confirm calendar and policy before final exception classification.</p>
+<p>Not necessarily; test the approved emergency procedure.</p>
+<h3>3. Execute | Lab 3: Transport reconciliation</h3>
+<p>Production import history contains 50 distinct transport IDs; ticket register maps 48. Two unmatched imports are marked technical by Basis.</p>
+<h3>Execution procedure</h3>
+<p>Reconcile IDs, systems and timestamps; inspect transport contents, parent tickets and approved exclusions; distinguish repeat imports from distinct changes.</p>
+<h3>4. Decision gate</h3>
+<p>Determine whether the criterion is met, an exception exists, or evidence is insufficient. State the observed facts, risk and next action. Do not infer missing facts.</p>
+<h3>5. Evidence</h3>
+<p>Workpaper CTL-09-L3: record source, period, procedure, criterion, observed facts, evidence IDs, conclusion and reviewer signoff. Preserve original evidence and document limitations.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Why start from production history?</p>
+<h3>7. Self-test</h3>
+<p>Identify the key discrepancy and explain what additional evidence would change your conclusion before reading the answer.</p>
+<h3>8. Answer guide</h3>
+<p>Two unmatched imports require investigation; technical label alone does not justify exclusion.</p>
+<p>It can identify changes omitted from the ticket population.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: assemble a change management assurance workpaper using all three cases. Include an executive summary, scope, evidence index, test results, exceptions and next actions.</p>
+<p>Assessment: knowledge 20 points; practical execution 50; evidence quality 20; reviewer defense 10. Proposed pass: 80/100 with no fabricated evidence or unsupported pass conclusion.</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Junior: MC-CHG-301: transport imported June 8 at 10:00; UAT signoff June 7; production approval June 8 at 12:00. Policy requires prior approval.</p>
+<p>Senior: Trace ticket to transport ID and import timestamp; inspect approval event and authorized exception; confirm UAT scope and deployer identity.</p>
+<p>Lead: Does successful import prove authorized change?</p>
+<p>Senior: No. Technical success is not authorization. Production approval occurred two hours after import; record exception unless valid alternative authorization is evidenced.</p>
+<p>Lead: Record the conclusion and evidence limitations; submit for independent review.</p>
+<h3>Submission checklist</h3>
+<p>Three completed workpapers; evidence index; independent assignment; reviewer responses; completion score.</p>
+</section><section id="concept"><h2>Technical extension: Change controls</h2><p>Reconcile production imports to approved changes, testing and segregation; assess emergency procedures separately.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>A production import has no matching ticket.</p><p>Investigate transport history and alternative evidence; record unresolved exception.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># CTL-09 Lab 1 — independent testing
+
+**Criterion:** Independent approval and QA precede production import
+
+**Evidence sources:** STMS import history and approved change tickets. Use display/read-only access in an authorized training system. Exact screens depend on configuration. Do not change production records.
+
+## Prepare and execute
+1. Define the November 2026 test period and the relevant control owner. Obtain source extracts and record filters, system/client, extraction time and row counts.
+2. In simulation open population.csv; reconcile 40 unique record IDs. This is a supplied teaching population, not proof of source completeness. Request independent totals and reconcile exclusions before relying on a real extract.
+3. Compare each observed state against the criterion; record evidence references and rationale in the learner workpaper. Test all 40 teaching records for this exercise, not a statistical sample. For CTL-10 Lab 3, treat each row as a separate population validation case; do not sample an unreconciled population.
+4. For each apparent exception request original evidence from the stated source; distinguish missing evidence from confirmed failure. Do not let later approvals erase historical exceptions.
+5. Summarize exception count and affected scope; evaluate risk and possible compensating controls. Do not infer material weakness from count alone.
+6. Submit workpaper and evidence index for review. In simulation compare with the model only after submission.
+
+## Level expectations
+Junior: reconcile IDs, document each test and flag exceptions. Senior: challenge evidence reliability, evaluate cause and scope, propose further tests. Lead: review conclusions, assess severity in context and agree follow-up with management without performing remediation.
+
+## Reviewer challenge
+Why is the supplied register insufficient to prove completeness? What independent evidence would change your conclusion? Explain why a later fix does not establish historical effectiveness.
+
+## Model outcome (instructor only)
+37 records have no apparent exception; 3 require follow-up. This is not a final operating effectiveness opinion.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># CTL-09 Lab 2 — independent testing
+
+**Criterion:** Emergency authorization and retrospective review within 24 hours
+
+**Evidence sources:** STMS history and emergency approval and review records. Use display/read-only access in an authorized training system. Exact screens depend on configuration. Do not change production records.
+
+## Prepare and execute
+1. Define the November 2026 test period and the relevant control owner. Obtain source extracts and record filters, system/client, extraction time and row counts.
+2. In simulation open population.csv; reconcile 40 unique record IDs. This is a supplied teaching population, not proof of source completeness. Request independent totals and reconcile exclusions before relying on a real extract.
+3. Compare each observed state against the criterion; record evidence references and rationale in the learner workpaper. Test all 40 teaching records for this exercise, not a statistical sample. For CTL-10 Lab 3, treat each row as a separate population validation case; do not sample an unreconciled population.
+4. For each apparent exception request original evidence from the stated source; distinguish missing evidence from confirmed failure. Do not let later approvals erase historical exceptions.
+5. Summarize exception count and affected scope; evaluate risk and possible compensating controls. Do not infer material weakness from count alone.
+6. Submit workpaper and evidence index for review. In simulation compare with the model only after submission.
+
+## Level expectations
+Junior: reconcile IDs, document each test and flag exceptions. Senior: challenge evidence reliability, evaluate cause and scope, propose further tests. Lead: review conclusions, assess severity in context and agree follow-up with management without performing remediation.
+
+## Reviewer challenge
+Why is the supplied register insufficient to prove completeness? What independent evidence would change your conclusion? Explain why a later fix does not establish historical effectiveness.
+
+## Model outcome (instructor only)
+37 records have no apparent exception; 3 require follow-up. This is not a final operating effectiveness opinion.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># CTL-09 Lab 3 — independent testing
+
+**Criterion:** Every production import maps to authorized ticket
+
+**Evidence sources:** STMS production import history and ticket register. Use display/read-only access in an authorized training system. Exact screens depend on configuration. Do not change production records.
+
+## Prepare and execute
+1. Define the November 2026 test period and the relevant control owner. Obtain source extracts and record filters, system/client, extraction time and row counts.
+2. In simulation open population.csv; reconcile 40 unique record IDs. This is a supplied teaching population, not proof of source completeness. Request independent totals and reconcile exclusions before relying on a real extract.
+3. Compare each observed state against the criterion; record evidence references and rationale in the learner workpaper. Test all 40 teaching records for this exercise, not a statistical sample. For CTL-10 Lab 3, treat each row as a separate population validation case; do not sample an unreconciled population.
+4. For each apparent exception request original evidence from the stated source; distinguish missing evidence from confirmed failure. Do not let later approvals erase historical exceptions.
+5. Summarize exception count and affected scope; evaluate risk and possible compensating controls. Do not infer material weakness from count alone.
+6. Submit workpaper and evidence index for review. In simulation compare with the model only after submission.
+
+## Level expectations
+Junior: reconcile IDs, document each test and flag exceptions. Senior: challenge evidence reliability, evaluate cause and scope, propose further tests. Lead: review conclusions, assess severity in context and agree follow-up with management without performing remediation.
+
+## Reviewer challenge
+Why is the supplied register insufficient to prove completeness? What independent evidence would change your conclusion? Explain why a later fix does not establish historical effectiveness.
+
+## Model outcome (instructor only)
+37 records have no apparent exception; 3 require follow-up. This is not a final operating effectiveness opinion.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>A production import has no matching ticket.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

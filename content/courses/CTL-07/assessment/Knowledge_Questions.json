@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is IPE?",
+    "options": [
+      "Comparison of extracted records to an independently supported source total and scope.",
+      "They establish scope and support reproducibility.",
+      "A specific condition examined for each selected item.",
+      "Information produced by the entity used as audit evidence."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is completeness?",
+    "options": [
+      "Comparison of extracted records to an independently supported source total and scope.",
+      "To enable independent quality challenge.",
+      "To establish traceability and support evaluation of impact.",
+      "All relevant records within the defined scope are included."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is accuracy?",
+    "options": [
+      "An indexed, reviewed record of procedures, evidence and conclusions.",
+      "Information agrees with reliable underlying source records.",
+      "Investigate and reconcile before relying on the report.",
+      "A link between a test observation and its supporting evidence."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "Why retain report parameters?",
+    "options": [
+      "They establish scope and support reproducibility.",
+      "An explanation of symbols used to document testing.",
+      "Clear scope, sources, steps, selection, observations and references.",
+      "Enough relevant and reliable evidence to support the conclusion."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is evidence provenance?",
+    "options": [
+      "Investigate and reconcile before relying on the report.",
+      "Information agrees with reliable underlying source records.",
+      "The documented origin and chain of custody of evidence.",
+      "Enough relevant and reliable evidence to support the conclusion."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is a workpaper index?",
+    "options": [
+      "Restrict access and minimize or redact unnecessary data without compromising evidence.",
+      "A structured identifier linking procedures, evidence and conclusions.",
+      "Information agrees with reliable underlying source records.",
+      "An explanation of symbols used to document testing."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is a tickmark legend?",
+    "options": [
+      "A specific condition examined for each selected item.",
+      "An explanation of symbols used to document testing.",
+      "Information agrees with reliable underlying source records.",
+      "The relationship of evidence to the specific assertion or control criterion."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is a cross-reference?",
+    "options": [
+      "The relationship of evidence to the specific assertion or control criterion.",
+      "Enough relevant and reliable evidence to support the conclusion.",
+      "A documented question or correction requiring resolution.",
+      "A link between a test observation and its supporting evidence."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "Why retain extraction timestamps?",
+    "options": [
+      "All relevant records within the defined scope are included.",
+      "A link between a test observation and its supporting evidence.",
+      "A documented question or correction requiring resolution.",
+      "They establish when evidence was obtained and help assess period relevance."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is corroboration?",
+    "options": [
+      "Independent supporting evidence that strengthens a claim.",
+      "An explanation of symbols used to document testing.",
+      "They establish scope and support reproducibility.",
+      "Information produced by the entity used as audit evidence."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is a reviewer note?",
+    "options": [
+      "Information agrees with reliable underlying source records.",
+      "A restriction on what the evidence permits the tester to conclude.",
+      "Enough relevant and reliable evidence to support the conclusion.",
+      "A documented question or correction requiring resolution."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why preserve original extracts?",
+    "options": [
+      "To maintain integrity and allow independent reproduction.",
+      "They establish scope and support reproducibility.",
+      "Information agrees with reliable underlying source records.",
+      "Information produced by the entity used as audit evidence."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What is a population reconciliation?",
+    "options": [
+      "An indexed, reviewed record of procedures, evidence and conclusions.",
+      "Investigate and reconcile before relying on the report.",
+      "Comparison of extracted records to an independently supported source total and scope.",
+      "A link between a test observation and its supporting evidence."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is evidence sufficiency?",
+    "options": [
+      "Enough relevant and reliable evidence to support the conclusion.",
+      "The documented origin and chain of custody of evidence.",
+      "A structured identifier linking procedures, evidence and conclusions.",
+      "Investigate and reconcile before relying on the report."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What is evidence relevance?",
+    "options": [
+      "To enable independent quality challenge.",
+      "The relationship of evidence to the specific assertion or control criterion.",
+      "A specific condition examined for each selected item.",
+      "All relevant records within the defined scope are included."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question": "What is a test attribute?",
+    "options": [
+      "To establish traceability and support evaluation of impact.",
+      "No; scope, parameters and source reconciliation may be needed.",
+      "A specific condition examined for each selected item.",
+      "An explanation of symbols used to document testing."
+    ]
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question": "Why document exceptions individually?",
+    "options": [
+      "No; scope, parameters and source reconciliation may be needed.",
+      "Comparison of extracted records to an independently supported source total and scope.",
+      "Clear scope, sources, steps, selection, observations and references.",
+      "To establish traceability and support evaluation of impact."
+    ]
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question": "What is a conclusion limitation?",
+    "options": [
+      "No; scope, parameters and source reconciliation may be needed.",
+      "A restriction on what the evidence permits the tester to conclude.",
+      "To maintain integrity and allow independent reproduction.",
+      "Investigate and reconcile before relying on the report."
+    ]
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question": "Why separate preparer and reviewer?",
+    "options": [
+      "Investigate and reconcile before relying on the report.",
+      "All relevant records within the defined scope are included.",
+      "An indexed, reviewed record of procedures, evidence and conclusions.",
+      "To enable independent quality challenge."
+    ]
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question": "What is a final audit file?",
+    "options": [
+      "A link between a test observation and its supporting evidence.",
+      "They establish scope and support reproducibility.",
+      "An indexed, reviewed record of procedures, evidence and conclusions.",
+      "Information agrees with reliable underlying source records."
+    ]
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Does a screenshot alone prove completeness?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "How handle an unexplained row count difference?"
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Can reviewer comments be deleted to hide issues?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "What if evidence contains personal data?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What makes a workpaper reproducible?"
+  }
+]

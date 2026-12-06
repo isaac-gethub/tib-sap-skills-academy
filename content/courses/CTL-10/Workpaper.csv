@@ -1,0 +1,5 @@
+step,source_reference,expected,observed,conclusion,evidence_id,reviewer
+1,,Validate population,,,,
+2,,define sampling unit and risk,,,,
+3,,document selection method and seed,,,,
+4,,evaluate exceptions and limitations,,,,

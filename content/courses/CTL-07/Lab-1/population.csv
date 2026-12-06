@@ -1,0 +1,41 @@
+﻿record_id,reference,system,snapshot_date,observed_state,criterion,evidence_source
+CTL-07-L1-001,CTL-07-L1-001,MERIDIAN-QAS-200,2026-11-01,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-002,CTL-07-L1-002,MERIDIAN-QAS-200,2026-11-02,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-003,CTL-07-L1-003,MERIDIAN-QAS-200,2026-11-03,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-004,CTL-07-L1-004,MERIDIAN-QAS-200,2026-11-04,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-005,CTL-07-L1-005,MERIDIAN-QAS-200,2026-11-05,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-006,CTL-07-L1-006,MERIDIAN-QAS-200,2026-11-06,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-007,IPE-07,MERIDIAN-QAS-200,2026-11-07,Client 200; 10 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-008,CTL-07-L1-008,MERIDIAN-QAS-200,2026-11-08,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-009,CTL-07-L1-009,MERIDIAN-QAS-200,2026-11-09,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-010,CTL-07-L1-010,MERIDIAN-QAS-200,2026-11-10,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-011,CTL-07-L1-011,MERIDIAN-QAS-200,2026-11-11,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-012,CTL-07-L1-012,MERIDIAN-QAS-200,2026-11-12,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-013,CTL-07-L1-013,MERIDIAN-QAS-200,2026-11-13,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-014,CTL-07-L1-014,MERIDIAN-QAS-200,2026-11-14,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-015,CTL-07-L1-015,MERIDIAN-QAS-200,2026-11-15,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-016,CTL-07-L1-016,MERIDIAN-QAS-200,2026-11-16,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-017,CTL-07-L1-017,MERIDIAN-QAS-200,2026-11-17,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-018,CTL-07-L1-018,MERIDIAN-QAS-200,2026-11-18,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-019,CTL-07-L1-019,MERIDIAN-QAS-200,2026-11-19,Extract excludes one company code,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-020,CTL-07-L1-020,MERIDIAN-QAS-200,2026-11-20,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-021,CTL-07-L1-021,MERIDIAN-QAS-200,2026-11-21,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-022,CTL-07-L1-022,MERIDIAN-QAS-200,2026-11-22,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-023,CTL-07-L1-023,MERIDIAN-QAS-200,2026-11-23,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-024,CTL-07-L1-024,MERIDIAN-QAS-200,2026-11-24,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-025,CTL-07-L1-025,MERIDIAN-QAS-200,2026-11-25,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-026,CTL-07-L1-026,MERIDIAN-QAS-200,2026-11-26,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-027,CTL-07-L1-027,MERIDIAN-QAS-200,2026-11-27,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-028,CTL-07-L1-028,MERIDIAN-QAS-200,2026-11-28,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-029,CTL-07-L1-029,MERIDIAN-QAS-200,2026-11-29,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-030,CTL-07-L1-030,MERIDIAN-QAS-200,2026-11-30,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-031,CTL-07-L1-031,MERIDIAN-QAS-200,2026-11-01,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-032,CTL-07-L1-032,MERIDIAN-QAS-200,2026-11-02,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-033,CTL-07-L1-033,MERIDIAN-QAS-200,2026-11-03,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-034,CTL-07-L1-034,MERIDIAN-QAS-200,2026-11-04,Source count 50; extract count 48,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-035,CTL-07-L1-035,MERIDIAN-QAS-200,2026-11-05,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-036,CTL-07-L1-036,MERIDIAN-QAS-200,2026-11-06,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-037,CTL-07-L1-037,MERIDIAN-QAS-200,2026-11-07,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-038,CTL-07-L1-038,MERIDIAN-QAS-200,2026-11-08,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-039,CTL-07-L1-039,MERIDIAN-QAS-200,2026-11-09,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals
+CTL-07-L1-040,CTL-07-L1-040,MERIDIAN-QAS-200,2026-11-10,Client 200; 12 rows; independent count 12,Report scope and completeness independently reconciled,SUIM report selection and independent source totals

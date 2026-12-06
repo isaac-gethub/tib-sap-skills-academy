@@ -1,0 +1,41 @@
+﻿record_id,reference,system,snapshot_date,observed_state,criterion,evidence_source
+CTL-09-L3-001,CTL-09-L3-001,MERIDIAN-QAS-200,2026-11-01,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-002,CTL-09-L3-002,MERIDIAN-QAS-200,2026-11-02,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-003,CTL-09-L3-003,MERIDIAN-QAS-200,2026-11-03,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-004,CTL-09-L3-004,MERIDIAN-QAS-200,2026-11-04,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-005,CTL-09-L3-005,MERIDIAN-QAS-200,2026-11-05,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-006,CTL-09-L3-006,MERIDIAN-QAS-200,2026-11-06,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-007,TR-904,MERIDIAN-QAS-200,2026-11-07,Production import present; ticket absent,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-008,CTL-09-L3-008,MERIDIAN-QAS-200,2026-11-08,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-009,CTL-09-L3-009,MERIDIAN-QAS-200,2026-11-09,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-010,CTL-09-L3-010,MERIDIAN-QAS-200,2026-11-10,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-011,CTL-09-L3-011,MERIDIAN-QAS-200,2026-11-11,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-012,CTL-09-L3-012,MERIDIAN-QAS-200,2026-11-12,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-013,CTL-09-L3-013,MERIDIAN-QAS-200,2026-11-13,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-014,CTL-09-L3-014,MERIDIAN-QAS-200,2026-11-14,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-015,CTL-09-L3-015,MERIDIAN-QAS-200,2026-11-15,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-016,CTL-09-L3-016,MERIDIAN-QAS-200,2026-11-16,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-017,CTL-09-L3-017,MERIDIAN-QAS-200,2026-11-17,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-018,CTL-09-L3-018,MERIDIAN-QAS-200,2026-11-18,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-019,CTL-09-L3-019,MERIDIAN-QAS-200,2026-11-19,Import linked to unrelated ticket,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-020,CTL-09-L3-020,MERIDIAN-QAS-200,2026-11-20,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-021,CTL-09-L3-021,MERIDIAN-QAS-200,2026-11-21,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-022,CTL-09-L3-022,MERIDIAN-QAS-200,2026-11-22,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-023,CTL-09-L3-023,MERIDIAN-QAS-200,2026-11-23,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-024,CTL-09-L3-024,MERIDIAN-QAS-200,2026-11-24,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-025,CTL-09-L3-025,MERIDIAN-QAS-200,2026-11-25,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-026,CTL-09-L3-026,MERIDIAN-QAS-200,2026-11-26,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-027,CTL-09-L3-027,MERIDIAN-QAS-200,2026-11-27,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-028,CTL-09-L3-028,MERIDIAN-QAS-200,2026-11-28,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-029,CTL-09-L3-029,MERIDIAN-QAS-200,2026-11-29,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-030,CTL-09-L3-030,MERIDIAN-QAS-200,2026-11-30,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-031,CTL-09-L3-031,MERIDIAN-QAS-200,2026-11-01,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-032,CTL-09-L3-032,MERIDIAN-QAS-200,2026-11-02,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-033,CTL-09-L3-033,MERIDIAN-QAS-200,2026-11-03,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-034,CTL-09-L3-034,MERIDIAN-QAS-200,2026-11-04,Import linked to rejected ticket,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-035,CTL-09-L3-035,MERIDIAN-QAS-200,2026-11-05,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-036,CTL-09-L3-036,MERIDIAN-QAS-200,2026-11-06,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-037,CTL-09-L3-037,MERIDIAN-QAS-200,2026-11-07,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-038,CTL-09-L3-038,MERIDIAN-QAS-200,2026-11-08,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-039,CTL-09-L3-039,MERIDIAN-QAS-200,2026-11-09,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register
+CTL-09-L3-040,CTL-09-L3-040,MERIDIAN-QAS-200,2026-11-10,TR-903 mapped to CHG-903,Every production import maps to authorized ticket,STMS production import history and ticket register

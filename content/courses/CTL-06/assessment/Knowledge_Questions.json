@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is logical access testing?",
+    "options": [
+      "A gap preventing a supported conclusion about the tested criterion.",
+      "Independent evaluation of whether access is authorized, appropriate and timely.",
+      "Current status alone does not establish when a change occurred.",
+      "Ownership, interactive logon restrictions and credential management differ from human accounts."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is the provisioning criterion?",
+    "options": [
+      "User master information including current lock and validity status, subject to access permissions.",
+      "An authorized review of assigned access against current business need.",
+      "Reporting on users, roles and authorizations; report scope must be validated.",
+      "Approval by authorized parties before assignment, subject to documented policy."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is a leaver population?",
+    "options": [
+      "All in-scope employment terminations during the testing period.",
+      "Not defensibly without resolving or documenting population reliability.",
+      "Reporting on users, roles and authorizations; report scope must be validated.",
+      "An account without a valid accountable owner or identity relationship."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What does SU01 show?",
+    "options": [
+      "Approval recorded after the controlled assignment when prior approval is required.",
+      "User master information including current lock and validity status, subject to access permissions.",
+      "Approval by authorized parties before assignment, subject to documented policy.",
+      "An account without a valid accountable owner or identity relationship."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "Why inspect change history?",
+    "options": [
+      "In-scope financial applications may share identity and access dependencies.",
+      "Record the exception and request accountable ownership and usage evidence.",
+      "Current status alone does not establish when a change occurred.",
+      "A separate control addressing the same risk with demonstrated effectiveness."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is a joiner mover leaver process?",
+    "options": [
+      "User master information including current lock and validity status, subject to access permissions.",
+      "Lifecycle control over onboarding, transfers and departures.",
+      "In-scope financial applications may share identity and access dependencies.",
+      "No; obtain dated lock history."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is a mover risk?",
+    "options": [
+      "In-scope financial applications may share identity and access dependencies.",
+      "Approval by authorized parties before assignment, subject to documented policy.",
+      "User master information including current lock and validity status, subject to access permissions.",
+      "Old access may remain after duties change."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is privileged access?",
+    "options": [
+      "Reporting on users, roles and authorizations; report scope must be validated.",
+      "Access capable of sensitive administration or high-impact actions.",
+      "Current status alone does not establish when a change occurred.",
+      "Scope, population reliability, exceptions, conclusions and follow-up."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "Why review service accounts separately?",
+    "options": [
+      "No; inspect review scope, criteria and disposition.",
+      "Current status alone does not establish when a change occurred.",
+      "Ownership, interactive logon restrictions and credential management differ from human accounts.",
+      "Scope, population reliability, exceptions, conclusions and follow-up."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is a periodic access review?",
+    "options": [
+      "An authorized review of assigned access against current business need.",
+      "No; inspect review scope, criteria and disposition.",
+      "A gap preventing a supported conclusion about the tested criterion.",
+      "Ownership, interactive logon restrictions and credential management differ from human accounts."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "Why reconcile HR and SAP identifiers?",
+    "options": [
+      "No; obtain dated lock history.",
+      "To detect unmatched accounts and avoid incorrect identity matches.",
+      "Scope, population reliability, exceptions, conclusions and follow-up.",
+      "All in-scope employment terminations during the testing period."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "What is a late approval?",
+    "options": [
+      "Approval recorded after the controlled assignment when prior approval is required.",
+      "A gap preventing a supported conclusion about the tested criterion.",
+      "Current status alone does not establish when a change occurred.",
+      "User master information including current lock and validity status, subject to access permissions."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What is an orphan account?",
+    "options": [
+      "Lifecycle control over onboarding, transfers and departures.",
+      "Independent evaluation of whether access is authorized, appropriate and timely.",
+      "To detect unmatched accounts and avoid incorrect identity matches.",
+      "An account without a valid accountable owner or identity relationship."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What does SUIM support?",
+    "options": [
+      "A separate control addressing the same risk with demonstrated effectiveness.",
+      "Record the exception and request accountable ownership and usage evidence.",
+      "An account without a valid accountable owner or identity relationship.",
+      "Reporting on users, roles and authorizations; report scope must be validated."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why inspect reviewer independence?",
+    "options": [
+      "Old access may remain after duties change.",
+      "Independent evaluation of whether access is authorized, appropriate and timely.",
+      "Self-review can undermine the control objective.",
+      "In-scope financial applications may share identity and access dependencies."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question": "How test a locked account?",
+    "options": [
+      "All in-scope employment terminations during the testing period.",
+      "Management or the designated operational control owner, not the independent tester.",
+      "Inspect status and dated history against the required disablement deadline.",
+      "Ownership, interactive logon restrictions and credential management differ from human accounts."
+    ]
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question": "Why include non-SAP systems?",
+    "options": [
+      "Record the exception and request accountable ownership and usage evidence.",
+      "In-scope financial applications may share identity and access dependencies.",
+      "To detect unmatched accounts and avoid incorrect identity matches.",
+      "Lifecycle control over onboarding, transfers and departures."
+    ]
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question": "What is a compensating control?",
+    "options": [
+      "Reporting on users, roles and authorizations; report scope must be validated.",
+      "In-scope financial applications may share identity and access dependencies.",
+      "A separate control addressing the same risk with demonstrated effectiveness.",
+      "A gap preventing a supported conclusion about the tested criterion."
+    ]
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question": "What is an evidence limitation?",
+    "options": [
+      "To detect unmatched accounts and avoid incorrect identity matches.",
+      "Lifecycle control over onboarding, transfers and departures.",
+      "Approval by authorized parties before assignment, subject to documented policy.",
+      "A gap preventing a supported conclusion about the tested criterion."
+    ]
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question": "Who owns remediation?",
+    "options": [
+      "All in-scope employment terminations during the testing period.",
+      "Management or the designated operational control owner, not the independent tester.",
+      "Current status alone does not establish when a change occurred.",
+      "No; inspect review scope, criteria and disposition."
+    ]
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Does a current lock prove timely termination?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Does a manager signature prove appropriate access?"
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Can a sample be selected before population validation?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "What if a shared ID lacks ownership?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What should a lead review before signoff?"
+  }
+]

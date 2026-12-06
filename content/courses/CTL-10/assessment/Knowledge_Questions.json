@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is risk assessment?",
+    "options": [
+      "Scope, risk mapping, population strategy, testing approach and responsibilities.",
+      "Selection using a chance-based method with defined probabilities.",
+      "An unexamined process path or unsupported understanding.",
+      "Identification and evaluation of risks relevant to objectives and scope."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is a risk-control matrix?",
+    "options": [
+      "A mapping of risks to controls, owners and testing attributes.",
+      "Dividing a population into meaningful groups for selection or analysis.",
+      "No; projection requires an appropriate statistical design.",
+      "Reconcile the discrepancy before relying on selection."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is a walkthrough?",
+    "options": [
+      "No; use applicable methodology, risk, frequency and population characteristics.",
+      "Risk remaining after considering controls.",
+      "Selection using a chance-based method with defined probabilities.",
+      "Tracing a transaction or process through relevant steps and controls."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is inherent risk?",
+    "options": [
+      "How often a control is expected to operate.",
+      "The individual item or event eligible for selection.",
+      "Risk before considering mitigating controls.",
+      "Tracing a transaction or process through relevant steps and controls."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is residual risk?",
+    "options": [
+      "Risk remaining after considering controls.",
+      "Selection based on documented professional judgment and risk factors.",
+      "Tracing a transaction or process through relevant steps and controls.",
+      "The complete set of in-scope items from which testing selections are made."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is a control objective?",
+    "options": [
+      "An unexamined process path or unsupported understanding.",
+      "A mapping of risks to controls, owners and testing attributes.",
+      "The outcome a control is designed to achieve.",
+      "Identification and evaluation of risks relevant to objectives and scope."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is a key control?",
+    "options": [
+      "A control selected as important to addressing a relevant risk.",
+      "The outcome a control is designed to achieve.",
+      "Dividing a population into meaningful groups for selection or analysis.",
+      "No; it supports understanding and may inform design assessment."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is a population?",
+    "options": [
+      "Reconcile the discrepancy before relying on selection.",
+      "Risk that a sample-based conclusion differs from the population conclusion.",
+      "How often a control is expected to operate.",
+      "The complete set of in-scope items from which testing selections are made."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is a sampling unit?",
+    "options": [
+      "Dividing a population into meaningful groups for selection or analysis.",
+      "Risk before considering mitigating controls.",
+      "The individual item or event eligible for selection.",
+      "How often a control is expected to operate."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is sampling risk?",
+    "options": [
+      "Risk that a sample-based conclusion differs from the population conclusion.",
+      "The outcome a control is designed to achieve.",
+      "Identification and evaluation of risks relevant to objectives and scope.",
+      "Tracing a transaction or process through relevant steps and controls."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is random selection?",
+    "options": [
+      "Scope, risk mapping, population strategy, testing approach and responsibilities.",
+      "Selection using a chance-based method with defined probabilities.",
+      "Missing items can bias selection and invalidate conclusions.",
+      "A risk of misstatement in relevant financial reporting."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "What is judgmental selection?",
+    "options": [
+      "No; it supports understanding and may inform design assessment.",
+      "Risk that a sample-based conclusion differs from the population conclusion.",
+      "Selection based on documented professional judgment and risk factors.",
+      "The outcome a control is designed to achieve."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What is stratification?",
+    "options": [
+      "Risk remaining after considering controls.",
+      "Dividing a population into meaningful groups for selection or analysis.",
+      "A mapping of risks to controls, owners and testing attributes.",
+      "How often a control is expected to operate."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "Why validate population completeness?",
+    "options": [
+      "Missing items can bias selection and invalidate conclusions.",
+      "No; it supports understanding and may inform design assessment.",
+      "A mapping of risks to controls, owners and testing attributes.",
+      "Selection using a chance-based method with defined probabilities."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why document sample rationale?",
+    "options": [
+      "No; projection requires an appropriate statistical design.",
+      "Selection based on documented professional judgment and risk factors.",
+      "Risk remaining after considering controls.",
+      "To explain how selection supports the objective and methodology."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question": "What is control frequency?",
+    "options": [
+      "How often a control is expected to operate.",
+      "No; projection requires an appropriate statistical design.",
+      "Selection using a chance-based method with defined probabilities.",
+      "To explain how selection supports the objective and methodology."
+    ]
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question": "What is design testing?",
+    "options": [
+      "The complete set of in-scope items from which testing selections are made.",
+      "No; use applicable methodology, risk, frequency and population characteristics.",
+      "Evaluation of whether a control can address the identified risk.",
+      "No; projection requires an appropriate statistical design."
+    ]
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question": "What is operating effectiveness testing?",
+    "options": [
+      "Evaluation of whether a control operated as designed over the relevant period.",
+      "Identification and evaluation of risks relevant to objectives and scope.",
+      "Risk remaining after considering controls.",
+      "Reconcile the discrepancy before relying on selection."
+    ]
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question": "What is a walkthrough limitation?",
+    "options": [
+      "No; use applicable methodology, risk, frequency and population characteristics.",
+      "An unexamined process path or unsupported understanding.",
+      "A control selected as important to addressing a relevant risk.",
+      "The outcome a control is designed to achieve."
+    ]
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question": "What is a financial reporting risk?",
+    "options": [
+      "A risk of misstatement in relevant financial reporting.",
+      "Scope, risk mapping, population strategy, testing approach and responsibilities.",
+      "No; projection requires an appropriate statistical design.",
+      "A control selected as important to addressing a relevant risk."
+    ]
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Does one walkthrough establish annual effectiveness?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Is there a universal SOX sample size?"
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Can targeted selections be statistically projected automatically?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "What if the population total differs from source?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What should a lead approve before fieldwork?"
+  }
+]

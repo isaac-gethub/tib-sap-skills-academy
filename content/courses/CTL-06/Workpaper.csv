@@ -1,0 +1,4 @@
+step,source_reference,expected,observed,conclusion,evidence_id,reviewer
+1,,Reconcile accounts to certification scope,,,,
+2,,test reviewer independence and decisions,,,,
+3,,inspect service account ownership,,,,
