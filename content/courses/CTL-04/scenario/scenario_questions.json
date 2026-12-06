@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "level": "Junior",
+    "scenario": "Management reports a fix, but the only evidence is a revised procedure.",
+    "question": "What is the best next action?",
+    "options": [
+      "Require a full year of testing in every case.",
+      "Have the tester implement the fix directly.",
+      "Close the deficiency because the procedure changed.",
+      "Obtain implementation evidence and test operation over an appropriate period before closure."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Senior",
+    "scenario": "Management reports a fix, but the only evidence is a revised procedure.",
+    "question": "Identify the evidence needed, explain how you would reconcile it, and distinguish confirmed facts from assumptions."
+  },
+  {
+    "id": 3,
+    "level": "Lead",
+    "scenario": "Management reports a fix, but the only evidence is a revised procedure.",
+    "question": "How would you evaluate interim compensating controls?"
+  }
+]

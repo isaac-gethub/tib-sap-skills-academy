@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "level": "Junior",
+    "scenario": "A conflict is marked mitigated but the reviewer also performs the conflicting activity.",
+    "question": "What is the best next action?",
+    "options": [
+      "Evaluate reviewer independence and actual mitigation operation before relying on it.",
+      "Accept the mitigation assignment in GRC.",
+      "Ask the reviewer to sign the same evidence again.",
+      "Remove the conflict from the report."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Senior",
+    "scenario": "A conflict is marked mitigated but the reviewer also performs the conflicting activity.",
+    "question": "Identify the evidence needed, explain how you would reconcile it, and distinguish confirmed facts from assumptions."
+  },
+  {
+    "id": 3,
+    "level": "Lead",
+    "scenario": "A conflict is marked mitigated but the reviewer also performs the conflicting activity.",
+    "question": "How would you assess residual exposure?"
+  }
+]

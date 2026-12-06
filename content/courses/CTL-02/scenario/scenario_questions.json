@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "level": "Junior",
+    "scenario": "A management certification is signed but an underlying key control has unresolved failures.",
+    "question": "What is the best next action?",
+    "options": [
+      "Remove the control from scope because it failed.",
+      "Classify every failure as a material weakness.",
+      "Accept the certification as conclusive.",
+      "Evaluate the failures and their financial reporting implications before relying on certification."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Senior",
+    "scenario": "A management certification is signed but an underlying key control has unresolved failures.",
+    "question": "Identify the evidence needed, explain how you would reconcile it, and distinguish confirmed facts from assumptions."
+  },
+  {
+    "id": 3,
+    "level": "Lead",
+    "scenario": "A management certification is signed but an underlying key control has unresolved failures.",
+    "question": "What factors determine deficiency severity?"
+  }
+]

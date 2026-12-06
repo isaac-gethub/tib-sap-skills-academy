@@ -1,0 +1,41 @@
+﻿record_id,reference,system,snapshot_date,observed_state,criterion,evidence_source
+CTL-03-L1-001,CTL-03-L1-001,MERIDIAN-QAS-200,2026-11-01,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-002,CTL-03-L1-002,MERIDIAN-QAS-200,2026-11-02,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-003,CTL-03-L1-003,MERIDIAN-QAS-200,2026-11-03,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-004,CTL-03-L1-004,MERIDIAN-QAS-200,2026-11-04,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-005,CTL-03-L1-005,MERIDIAN-QAS-200,2026-11-05,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-006,CTL-03-L1-006,MERIDIAN-QAS-200,2026-11-06,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-007,PBC-001,MERIDIAN-QAS-200,2026-11-07,Owner blank; due Dec 5; partial screenshot,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-008,CTL-03-L1-008,MERIDIAN-QAS-200,2026-11-08,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-009,CTL-03-L1-009,MERIDIAN-QAS-200,2026-11-09,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-010,CTL-03-L1-010,MERIDIAN-QAS-200,2026-11-10,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-011,CTL-03-L1-011,MERIDIAN-QAS-200,2026-11-11,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-012,CTL-03-L1-012,MERIDIAN-QAS-200,2026-11-12,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-013,CTL-03-L1-013,MERIDIAN-QAS-200,2026-11-13,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-014,CTL-03-L1-014,MERIDIAN-QAS-200,2026-11-14,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-015,CTL-03-L1-015,MERIDIAN-QAS-200,2026-11-15,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-016,CTL-03-L1-016,MERIDIAN-QAS-200,2026-11-16,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-017,CTL-03-L1-017,MERIDIAN-QAS-200,2026-11-17,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-018,CTL-03-L1-018,MERIDIAN-QAS-200,2026-11-18,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-019,CTL-03-L1-019,MERIDIAN-QAS-200,2026-11-19,Owner assigned; extract missing required fields,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-020,CTL-03-L1-020,MERIDIAN-QAS-200,2026-11-20,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-021,CTL-03-L1-021,MERIDIAN-QAS-200,2026-11-21,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-022,CTL-03-L1-022,MERIDIAN-QAS-200,2026-11-22,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-023,CTL-03-L1-023,MERIDIAN-QAS-200,2026-11-23,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-024,CTL-03-L1-024,MERIDIAN-QAS-200,2026-11-24,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-025,CTL-03-L1-025,MERIDIAN-QAS-200,2026-11-25,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-026,CTL-03-L1-026,MERIDIAN-QAS-200,2026-11-26,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-027,CTL-03-L1-027,MERIDIAN-QAS-200,2026-11-27,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-028,CTL-03-L1-028,MERIDIAN-QAS-200,2026-11-28,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-029,CTL-03-L1-029,MERIDIAN-QAS-200,2026-11-29,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-030,CTL-03-L1-030,MERIDIAN-QAS-200,2026-11-30,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-031,CTL-03-L1-031,MERIDIAN-QAS-200,2026-11-01,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-032,CTL-03-L1-032,MERIDIAN-QAS-200,2026-11-02,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-033,CTL-03-L1-033,MERIDIAN-QAS-200,2026-11-03,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-034,CTL-03-L1-034,MERIDIAN-QAS-200,2026-11-04,Evidence submitted without approval,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-035,CTL-03-L1-035,MERIDIAN-QAS-200,2026-11-05,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-036,CTL-03-L1-036,MERIDIAN-QAS-200,2026-11-06,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-037,CTL-03-L1-037,MERIDIAN-QAS-200,2026-11-07,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-038,CTL-03-L1-038,MERIDIAN-QAS-200,2026-11-08,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-039,CTL-03-L1-039,MERIDIAN-QAS-200,2026-11-09,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence
+CTL-03-L1-040,CTL-03-L1-040,MERIDIAN-QAS-200,2026-11-10,Owner AP; due Dec 5; complete approved extract,"Evidence request has owner, due date and acceptance criteria",PBC tracker and original evidence

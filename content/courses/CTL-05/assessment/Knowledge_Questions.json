@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is segregation of duties?",
+    "options": [
+      "Read-only investigation of user and role assignments and authorizations.",
+      "No; preserve independence and route changes to authorized owners.",
+      "No; evidence of actual review and follow-up is required.",
+      "Separation of incompatible activities to reduce error and misuse risk."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What does ARA identify?",
+    "options": [
+      "To confirm approved risk definitions were used.",
+      "Potential access risks based on analyzed assignments and configured rules.",
+      "No; it indicates potential capability or exposure.",
+      "An actual relevant conflict not identified by the analysis."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "Does an ARA conflict prove misuse?",
+    "options": [
+      "To confirm approved risk definitions were used.",
+      "The accountable person authorized to evaluate and accept or address risk.",
+      "No; it indicates potential capability or exposure.",
+      "To determine whether analysis used current target data."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "Why reconcile connector inventory?",
+    "options": [
+      "Incompatible capabilities distributed across multiple systems.",
+      "No; evidence of actual review and follow-up is required.",
+      "To establish that all in-scope systems were analyzed.",
+      "An actual relevant conflict not identified by the analysis."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "Why inspect ruleset versions?",
+    "options": [
+      "Validated scope, rules, data freshness and corroborating evidence.",
+      "Missing risk definitions may hide relevant conflicts.",
+      "To confirm approved risk definitions were used.",
+      "A reported conflict that does not represent the relevant risk after validated analysis."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is a false positive?",
+    "options": [
+      "A reported conflict that does not represent the relevant risk after validated analysis.",
+      "Validated scope, rules, data freshness and corroborating evidence.",
+      "An actual relevant conflict not identified by the analysis.",
+      "They can affect whether incompatible activities overlap in scope."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is a false negative?",
+    "options": [
+      "Validated scope, rules, data freshness and corroborating evidence.",
+      "An actual relevant conflict not identified by the analysis.",
+      "The accountable person authorized to evaluate and accept or address risk.",
+      "They can affect whether incompatible activities overlap in scope."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why inspect organizational values?",
+    "options": [
+      "Separation of incompatible activities to reduce error and misuse risk.",
+      "They can affect whether incompatible activities overlap in scope.",
+      "To determine whether analysis used current target data.",
+      "To identify expired or unauthorized continued risk acceptance."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is mitigation?",
+    "options": [
+      "No; it indicates potential capability or exposure.",
+      "A risk-specific compensating control for retained conflicting access.",
+      "To confirm approved risk definitions were used.",
+      "No; evidence of actual review and follow-up is required."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Does mitigation assignment prove operation?",
+    "options": [
+      "No; evidence of actual review and follow-up is required.",
+      "To identify expired or unauthorized continued risk acceptance.",
+      "GRC reports may be stale or incomplete relative to actual access.",
+      "No; it indicates potential capability or exposure."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "Why check mitigation expiry?",
+    "options": [
+      "GRC reports may be stale or incomplete relative to actual access.",
+      "To identify expired or unauthorized continued risk acceptance.",
+      "A reported conflict that does not represent the relevant risk after validated analysis.",
+      "Independent confirmation that corrective action removed or reduced the risk as intended."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why compare target assignments?",
+    "options": [
+      "Separation of incompatible activities to reduce error and misuse risk.",
+      "GRC reports may be stale or incomplete relative to actual access.",
+      "Potential access risks based on analyzed assignments and configured rules.",
+      "A risk-specific compensating control for retained conflicting access."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What does SUIM support?",
+    "options": [
+      "The accountable person authorized to evaluate and accept or address risk.",
+      "Read-only investigation of user and role assignments and authorizations.",
+      "Incompatible capabilities distributed across multiple systems.",
+      "GRC reports may be stale or incomplete relative to actual access."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "Why inspect synchronization timestamps?",
+    "options": [
+      "A reported conflict that does not represent the relevant risk after validated analysis.",
+      "Potential access risks based on analyzed assignments and configured rules.",
+      "To determine whether analysis used current target data.",
+      "Missing risk definitions may hide relevant conflicts."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What is cross-system SoD?",
+    "options": [
+      "Incompatible capabilities distributed across multiple systems.",
+      "Missing risk definitions may hide relevant conflicts.",
+      "No; preserve independence and route changes to authorized owners.",
+      "GRC reports may be stale or incomplete relative to actual access."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "Why test ruleset completeness?"
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "What is remediation verification?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "Should an independent tester modify roles?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "What is a risk owner?"
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "What should a clean report conclusion depend on?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 1: [{\"\\ufeffcase_id\": \"CTL-05-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-1\", \"observed_state\": \"Buyer only; no invoice posting\", \"criterion\": \"No unapproved high-risk conflict\"}, {\"\\ufeffcase_id\": \"CTL-05-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"U102; Z_BUY_1000; requested Z_INV_1000\", \"observed_state\": \"Buyer and invoice posting in company 1000\", \"criterion\": \"No unapproved high-risk conflict\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 2: [{\"\\ufeffcase_id\": \"CTL-05-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-2\", \"observed_state\": \"Independent reviewer; signed review; approved expiry\", \"criterion\": \"Independent review and approved expiry required\"}, {\"\\ufeffcase_id\": \"CTL-05-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"MIT-030\", \"observed_state\": \"No reviewer or review evidence; expiry 30 days\", \"criterion\": \"Independent review and approved expiry required\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"\\ufeffcase_id\": \"CTL-05-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-3\", \"observed_state\": \"Buyer role excludes invoice posting; retest clean\", \"criterion\": \"Buyer role excludes invoice posting\"}, {\"\\ufeffcase_id\": \"CTL-05-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"Z_BUY_1000; U102; U104\", \"observed_state\": \"Buyer role includes invoice posting; U102 and U104 assigned\", \"criterion\": \"Buyer role excludes invoice posting\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Why must synthetic evidence be labeled as such?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What must be documented when evidence is insufficient?"
+  }
+]

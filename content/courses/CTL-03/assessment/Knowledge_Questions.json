@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is a PBC list?",
+    "options": [
+      "A tracker of evidence requested from the responsible parties.",
+      "A summary of progress, blockers, exceptions and upcoming milestones.",
+      "Through agreed governance with impact, owner and revised action date.",
+      "An agreed condition triggering higher-level attention."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What should an evidence request specify?",
+    "options": [
+      "A request not fulfilled by its agreed due date.",
+      "Control, period, population, format, owner and due date.",
+      "The designated reviewer or engagement authority under the methodology.",
+      "A tracker of evidence requested from the responsible parties."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "Why assign evidence owners?",
+    "options": [
+      "To preserve commitments, scope changes and accountability.",
+      "To establish accountability for timely and accurate delivery.",
+      "Reconcile it with source owners and document the resolution or limitation.",
+      "An agreed condition triggering higher-level attention."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is an overdue request?",
+    "options": [
+      "A summary of progress, blockers, exceptions and upcoming milestones.",
+      "A request not fulfilled by its agreed due date.",
+      "Through agreed governance with impact, owner and revised action date.",
+      "To preserve traceability of evidence and conclusions."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is an evidence dependency?",
+    "options": [
+      "Control, period, population, format, owner and due date.",
+      "To establish accountability for timely and accurate delivery.",
+      "A prerequisite record or action needed to complete testing.",
+      "Tracing a process or transaction to understand control design and implementation."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "How should delays be escalated?",
+    "options": [
+      "Through agreed governance with impact, owner and revised action date.",
+      "Reconcile it with source owners and document the resolution or limitation.",
+      "A supported observation evaluated against a criterion.",
+      "Outstanding evidence or review may change the conclusion."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is a walkthrough?",
+    "options": [
+      "A documented question or correction requiring resolution.",
+      "A prerequisite record or action needed to complete testing.",
+      "A request not fulfilled by its agreed due date.",
+      "Tracing a process or transaction to understand control design and implementation."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why record meeting decisions?",
+    "options": [
+      "To preserve commitments, scope changes and accountability.",
+      "Outstanding evidence or review may change the conclusion.",
+      "Tracing a process or transaction to understand control design and implementation.",
+      "Received files may not satisfy scope or reliability requirements."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is a status dashboard?",
+    "options": [
+      "A documented question or correction requiring resolution.",
+      "A summary of progress, blockers, exceptions and upcoming milestones.",
+      "Outstanding evidence or review may change the conclusion.",
+      "The designated reviewer or engagement authority under the methodology."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Why distinguish received from accepted evidence?",
+    "options": [
+      "A summary of progress, blockers, exceptions and upcoming milestones.",
+      "To preserve confidentiality and integrity.",
+      "Through agreed governance with impact, owner and revised action date.",
+      "Received files may not satisfy scope or reliability requirements."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is a scope change?",
+    "options": [
+      "A summary of progress, blockers, exceptions and upcoming milestones.",
+      "The designated reviewer or engagement authority under the methodology.",
+      "Received files may not satisfy scope or reliability requirements.",
+      "An approved alteration to the planned assessment boundaries."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why protect evidence access?",
+    "options": [
+      "To establish accountability for timely and accurate delivery.",
+      "A documented question or correction requiring resolution.",
+      "Reconcile it with source owners and document the resolution or limitation.",
+      "To preserve confidentiality and integrity."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What is a review note?",
+    "options": [
+      "A tracker of evidence requested from the responsible parties.",
+      "Received files may not satisfy scope or reliability requirements.",
+      "A documented question or correction requiring resolution.",
+      "Outstanding evidence or review may change the conclusion."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is a finding?",
+    "options": [
+      "Control, period, population, format, owner and due date.",
+      "A supported observation evaluated against a criterion.",
+      "An approved alteration to the planned assessment boundaries.",
+      "A documented question or correction requiring resolution."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why avoid premature closure?",
+    "options": [
+      "Control, period, population, format, owner and due date.",
+      "Received files may not satisfy scope or reliability requirements.",
+      "A tracker of evidence requested from the responsible parties.",
+      "Outstanding evidence or review may change the conclusion."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "What should executive reporting emphasize?"
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "How should contradictory evidence be handled?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "Why maintain version history?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "What is an escalation threshold?"
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "Who approves final audit conclusions?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 1: [{\"\\ufeffcase_id\": \"CTL-03-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-1\", \"observed_state\": \"Owner AP; due Dec 5; complete approved extract\", \"criterion\": \"Evidence request has owner, due date and acceptance criteria\"}, {\"\\ufeffcase_id\": \"CTL-03-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"PBC-001\", \"observed_state\": \"Owner blank; due Dec 5; partial screenshot\", \"criterion\": \"Evidence request has owner, due date and acceptance criteria\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 2: [{\"\\ufeffcase_id\": \"CTL-03-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-2\", \"observed_state\": \"Overdue one day; escalation recorded\", \"criterion\": \"Overdue critical requests escalated under agreed protocol\"}, {\"\\ufeffcase_id\": \"CTL-03-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"PBC-002\", \"observed_state\": \"Overdue five days; no escalation\", \"criterion\": \"Overdue critical requests escalated under agreed protocol\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"\\ufeffcase_id\": \"CTL-03-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-3\", \"observed_state\": \"10 tests; 8 reviewed; 2 open\", \"criterion\": \"Status reconciles to reviewed workpapers\"}, {\"\\ufeffcase_id\": \"CTL-03-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"PBC-003\", \"observed_state\": \"10 tests reported complete; 2 awaiting review\", \"criterion\": \"Status reconciles to reviewed workpapers\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Why must synthetic evidence be labeled as such?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What must be documented when evidence is insufficient?"
+  }
+]

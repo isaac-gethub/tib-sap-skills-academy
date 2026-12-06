@@ -1,0 +1,4 @@
+step,source_reference,expected,observed,conclusion,evidence_id,reviewer
+1,,Map critical functions to rules,,,,
+2,,identify missing transaction or permission coverage,,,,
+3,,independently challenge exclusions,,,,

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "level": "Junior",
+    "scenario": "An evidence request is marked closed but the attachment covers the wrong quarter.",
+    "question": "What is the best next action?",
+    "options": [
+      "Report the control failed without further inquiry.",
+      "Accept the attachment to meet the deadline.",
+      "Reopen the request, specify the correct period and record the impact on testing status.",
+      "Change the testing period to match the attachment."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Senior",
+    "scenario": "An evidence request is marked closed but the attachment covers the wrong quarter.",
+    "question": "Identify the evidence needed, explain how you would reconcile it, and distinguish confirmed facts from assumptions."
+  },
+  {
+    "id": 3,
+    "level": "Lead",
+    "scenario": "An evidence request is marked closed but the attachment covers the wrong quarter.",
+    "question": "How would you report the schedule risk without overstating findings?"
+  }
+]

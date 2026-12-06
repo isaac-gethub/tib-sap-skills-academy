@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is a control deficiency?",
+    "options": [
+      "A deficiency or combination with a reasonable possibility a material misstatement will not be prevented or detected timely.",
+      "A design or operating shortcoming affecting the ability to address a risk.",
+      "Independent evaluation of the corrected control after implementation.",
+      "Interim action to reduce exposure while permanent remediation is developed."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is a design deficiency?",
+    "options": [
+      "A missing or inadequately designed control.",
+      "Investigation of underlying causes rather than symptoms alone.",
+      "Authorized management or audit leadership under the applicable framework.",
+      "A design or operating shortcoming affecting the ability to address a risk."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is an operating deficiency?",
+    "options": [
+      "Reliable evidence supporting completed remediation and required retest.",
+      "A properly designed control fails to operate as intended or is performed by an unsuitable person.",
+      "A missing or inadequately designed control.",
+      "Independent evaluation of the corrected control after implementation."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is root cause analysis?",
+    "options": [
+      "Corrective action addressing the identified deficiency.",
+      "Interim action to reduce exposure while permanent remediation is developed.",
+      "No; subsequent operating evidence is needed.",
+      "Investigation of underlying causes rather than symptoms alone."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is containment?",
+    "options": [
+      "Interim action to reduce exposure while permanent remediation is developed.",
+      "A broad review may not detect the specific error or unauthorized action.",
+      "No; subsequent operating evidence is needed.",
+      "Corrective action addressing the identified deficiency."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is a compensating control?",
+    "options": [
+      "Risk remaining after controls and corrective actions.",
+      "A deficiency less severe than a material weakness but important enough for oversight attention.",
+      "Another control that addresses the relevant risk with sufficient precision.",
+      "A properly designed control fails to operate as intended or is performed by an unsuitable person."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "Why evaluate review precision?",
+    "options": [
+      "A properly designed control fails to operate as intended or is performed by an unsuitable person.",
+      "To distinguish pre-change and post-change testing periods.",
+      "A broad review may not detect the specific error or unauthorized action.",
+      "No; subsequent operating evidence is needed."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is remediation?",
+    "options": [
+      "Corrective action addressing the identified deficiency.",
+      "A deficiency or combination with a reasonable possibility a material misstatement will not be prevented or detected timely.",
+      "Reliable evidence supporting completed remediation and required retest.",
+      "Authorized management or audit leadership under the applicable framework."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is retesting?",
+    "options": [
+      "To assess the extent and potential impact of a deviation.",
+      "The accountable person responsible for corrective action.",
+      "Independent evaluation of the corrected control after implementation.",
+      "A deficiency or combination with a reasonable possibility a material misstatement will not be prevented or detected timely."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Does a configuration screenshot prove sustained operation?",
+    "options": [
+      "A properly designed control fails to operate as intended or is performed by an unsuitable person.",
+      "A missing or inadequately designed control.",
+      "Independent evaluation of the corrected control after implementation.",
+      "No; subsequent operating evidence is needed."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is a material weakness?",
+    "options": [
+      "Reliable evidence supporting completed remediation and required retest.",
+      "To distinguish pre-change and post-change testing periods.",
+      "A deficiency or combination with a reasonable possibility a material misstatement will not be prevented or detected timely.",
+      "No; investigate and document facts without unsupported allegations."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "What is a significant deficiency?",
+    "options": [
+      "To assess the extent and potential impact of a deviation.",
+      "A deficiency less severe than a material weakness but important enough for oversight attention.",
+      "A properly designed control fails to operate as intended or is performed by an unsuitable person.",
+      "A broad review may not detect the specific error or unauthorized action."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Why aggregate deficiencies?",
+    "options": [
+      "To assess the extent and potential impact of a deviation.",
+      "Related weaknesses may create greater combined exposure.",
+      "A deficiency or combination with a reasonable possibility a material misstatement will not be prevented or detected timely.",
+      "A deficiency less severe than a material weakness but important enough for oversight attention."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is residual risk?",
+    "options": [
+      "Corrective action addressing the identified deficiency.",
+      "Independent evaluation of the corrected control after implementation.",
+      "Risk remaining after controls and corrective actions.",
+      "A missing or inadequately designed control."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why document affected population?",
+    "options": [
+      "No; subsequent operating evidence is needed.",
+      "Another control that addresses the relevant risk with sufficient precision.",
+      "The accountable person responsible for corrective action.",
+      "To assess the extent and potential impact of a deviation."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "What is a remediation owner?"
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "Why record an effective date?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "What is closure evidence?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "Can a tester infer fraud from missing approval?"
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "Who determines final severity?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 1: [{\"\\ufeffcase_id\": \"CTL-04-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-1\", \"observed_state\": \"Manager 08:00; owner 08:30; assigned 09:00\", \"criterion\": \"Manager and owner approval before provisioning\"}, {\"\\ufeffcase_id\": \"CTL-04-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"GRC-001; U301; Z_BUY_1000\", \"observed_state\": \"Manager 09:00; owner blank; assigned 10:00\", \"criterion\": \"Manager and owner approval before provisioning\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 2: [{\"\\ufeffcase_id\": \"CTL-04-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-2\", \"observed_state\": \"Reviewer independent; review signed; expiry approved\", \"criterion\": \"Independent review and approved expiry required\"}, {\"\\ufeffcase_id\": \"CTL-04-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"MIT-030\", \"observed_state\": \"No reviewer or review evidence; expiry 30 days\", \"criterion\": \"Independent review and approved expiry required\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"\\ufeffcase_id\": \"CTL-04-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-3\", \"observed_state\": \"Workflow fixed; new requests tested with both approvals\", \"criterion\": \"Fix implemented and operating evidence obtained\"}, {\"\\ufeffcase_id\": \"CTL-04-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"REM-003\", \"observed_state\": \"Workflow fixed; no post-fix requests tested\", \"criterion\": \"Fix implemented and operating evidence obtained\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Why must synthetic evidence be labeled as such?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What must be documented when evidence is insufficient?"
+  }
+]

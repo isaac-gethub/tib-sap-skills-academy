@@ -1,0 +1,41 @@
+﻿record_id,reference,system,snapshot_date,observed_state,criterion,evidence_source
+CTL-04-L3-001,CTL-04-L3-001,MERIDIAN-QAS-200,2026-11-01,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-002,CTL-04-L3-002,MERIDIAN-QAS-200,2026-11-02,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-003,CTL-04-L3-003,MERIDIAN-QAS-200,2026-11-03,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-004,CTL-04-L3-004,MERIDIAN-QAS-200,2026-11-04,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-005,CTL-04-L3-005,MERIDIAN-QAS-200,2026-11-05,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-006,CTL-04-L3-006,MERIDIAN-QAS-200,2026-11-06,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-007,REM-003,MERIDIAN-QAS-200,2026-11-07,Workflow fixed; no post-fix requests tested,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-008,CTL-04-L3-008,MERIDIAN-QAS-200,2026-11-08,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-009,CTL-04-L3-009,MERIDIAN-QAS-200,2026-11-09,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-010,CTL-04-L3-010,MERIDIAN-QAS-200,2026-11-10,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-011,CTL-04-L3-011,MERIDIAN-QAS-200,2026-11-11,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-012,CTL-04-L3-012,MERIDIAN-QAS-200,2026-11-12,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-013,CTL-04-L3-013,MERIDIAN-QAS-200,2026-11-13,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-014,CTL-04-L3-014,MERIDIAN-QAS-200,2026-11-14,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-015,CTL-04-L3-015,MERIDIAN-QAS-200,2026-11-15,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-016,CTL-04-L3-016,MERIDIAN-QAS-200,2026-11-16,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-017,CTL-04-L3-017,MERIDIAN-QAS-200,2026-11-17,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-018,CTL-04-L3-018,MERIDIAN-QAS-200,2026-11-18,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-019,CTL-04-L3-019,MERIDIAN-QAS-200,2026-11-19,Fix deployed; retest fails,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-020,CTL-04-L3-020,MERIDIAN-QAS-200,2026-11-20,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-021,CTL-04-L3-021,MERIDIAN-QAS-200,2026-11-21,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-022,CTL-04-L3-022,MERIDIAN-QAS-200,2026-11-22,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-023,CTL-04-L3-023,MERIDIAN-QAS-200,2026-11-23,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-024,CTL-04-L3-024,MERIDIAN-QAS-200,2026-11-24,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-025,CTL-04-L3-025,MERIDIAN-QAS-200,2026-11-25,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-026,CTL-04-L3-026,MERIDIAN-QAS-200,2026-11-26,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-027,CTL-04-L3-027,MERIDIAN-QAS-200,2026-11-27,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-028,CTL-04-L3-028,MERIDIAN-QAS-200,2026-11-28,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-029,CTL-04-L3-029,MERIDIAN-QAS-200,2026-11-29,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-030,CTL-04-L3-030,MERIDIAN-QAS-200,2026-11-30,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-031,CTL-04-L3-031,MERIDIAN-QAS-200,2026-11-01,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-032,CTL-04-L3-032,MERIDIAN-QAS-200,2026-11-02,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-033,CTL-04-L3-033,MERIDIAN-QAS-200,2026-11-03,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-034,CTL-04-L3-034,MERIDIAN-QAS-200,2026-11-04,Retest evidence predates fix,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-035,CTL-04-L3-035,MERIDIAN-QAS-200,2026-11-05,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-036,CTL-04-L3-036,MERIDIAN-QAS-200,2026-11-06,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-037,CTL-04-L3-037,MERIDIAN-QAS-200,2026-11-07,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-038,CTL-04-L3-038,MERIDIAN-QAS-200,2026-11-08,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-039,CTL-04-L3-039,MERIDIAN-QAS-200,2026-11-09,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history
+CTL-04-L3-040,CTL-04-L3-040,MERIDIAN-QAS-200,2026-11-10,Workflow fixed; new requests tested with both approvals,Fix implemented and operating evidence obtained,Approved change record and post-fix ARM history

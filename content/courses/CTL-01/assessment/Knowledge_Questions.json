@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is design effectiveness?",
+    "options": [
+      "To establish scope and enable reproduction of the report.",
+      "Reliable approval evidence dated before the controlled action.",
+      "Emergency changes may follow a distinct approved procedure.",
+      "Whether the prescribed control can address the identified risk."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is operating effectiveness?",
+    "options": [
+      "The defined interval for which control operation is evaluated.",
+      "To assess whether recoverability was demonstrated against requirements.",
+      "Request corroboration and document the unresolved limitation.",
+      "Whether the control operated as designed during the relevant period."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "Why reconcile a population?",
+    "options": [
+      "To verify that the approver was authorized and independent where required.",
+      "To establish completeness and accuracy before selecting items.",
+      "The defined interval for which control operation is evaluated.",
+      "Whether the prescribed control can address the identified risk."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What establishes prior approval?",
+    "options": [
+      "After reliable evidence supports resolution under the applicable methodology.",
+      "Recorded transport imports into the relevant target system.",
+      "No; corroborating evidence is needed.",
+      "Reliable approval evidence dated before the controlled action."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What does STMS import history establish?",
+    "options": [
+      "Whether the prescribed control can address the identified risk.",
+      "Recorded transport imports into the relevant target system.",
+      "The defined interval for which control operation is evaluated.",
+      "Unsupported conclusions, incomplete scope and unreliable evidence."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "Why inspect emergency classification?",
+    "options": [
+      "They address distinct risks and have different populations.",
+      "Emergency changes may follow a distinct approved procedure.",
+      "A departure from the prescribed control criterion.",
+      "Results from selected items do not automatically establish the status of every item."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What distinguishes backup from recovery?",
+    "options": [
+      "A departure from the prescribed control criterion.",
+      "A successful backup does not demonstrate successful restoration.",
+      "They may bypass the normal request workflow.",
+      "Unsupported conclusions, incomplete scope and unreliable evidence."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why inspect restore tests?",
+    "options": [
+      "To assess whether recoverability was demonstrated against requirements.",
+      "Reliable approval evidence dated before the controlled action.",
+      "Unsupported conclusions, incomplete scope and unreliable evidence.",
+      "To verify that the approver was authorized and independent where required."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is a control deviation?",
+    "options": [
+      "Reliable approval evidence dated before the controlled action.",
+      "A departure from the prescribed control criterion.",
+      "No; corroborating evidence is needed.",
+      "They address distinct risks and have different populations."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Why record extraction filters?",
+    "options": [
+      "Evidence supports the tested criterion for the selected item.",
+      "To establish scope and enable reproduction of the report.",
+      "After reliable evidence supports resolution under the applicable methodology.",
+      "Request corroboration and document the unresolved limitation."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is a positive test result?",
+    "options": [
+      "Request corroboration and document the unresolved limitation.",
+      "Evidence supports the tested criterion for the selected item.",
+      "To assess whether recoverability was demonstrated against requirements.",
+      "The defined interval for which control operation is evaluated."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Can inquiry alone establish operating effectiveness?",
+    "options": [
+      "Unsupported conclusions, incomplete scope and unreliable evidence.",
+      "After reliable evidence supports resolution under the applicable methodology.",
+      "They may bypass the normal request workflow.",
+      "No; corroborating evidence is needed."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Why test direct role assignments?",
+    "options": [
+      "The defined interval for which control operation is evaluated.",
+      "They may bypass the normal request workflow.",
+      "Emergency changes may follow a distinct approved procedure.",
+      "They address distinct risks and have different populations."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is a test period?",
+    "options": [
+      "Request corroboration and document the unresolved limitation.",
+      "The defined interval for which control operation is evaluated.",
+      "Whether the control operated as designed during the relevant period.",
+      "To establish scope and enable reproduction of the report."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why inspect approval authority?",
+    "options": [
+      "Emergency changes may follow a distinct approved procedure.",
+      "They address distinct risks and have different populations.",
+      "To assess whether recoverability was demonstrated against requirements.",
+      "To verify that the approver was authorized and independent where required."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "What is a sampling limitation?"
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "How should missing evidence be handled?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "Why separate access and change controls?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "What should a reviewer challenge?"
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "When can an exception be closed?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 1: [{\"\\ufeffcase_id\": \"CTL-01-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-1\", \"observed_state\": \"Manager 08:00; owner 08:30; assigned 09:00\", \"criterion\": \"Manager and owner approval before provisioning\"}, {\"\\ufeffcase_id\": \"CTL-01-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"GRC-001; U301; Z_BUY_1000\", \"observed_state\": \"Manager 09:00; owner blank; assigned 10:00\", \"criterion\": \"Manager and owner approval before provisioning\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 2: [{\"\\ufeffcase_id\": \"CTL-01-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-2\", \"observed_state\": \"QA 08:00; approval 09:00; import 10:00\", \"criterion\": \"Independent approval and QA before production import\"}, {\"\\ufeffcase_id\": \"CTL-01-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"CHG-082\", \"observed_state\": \"QA 08:00; import 09:00; approval 11:00\", \"criterion\": \"Independent approval and QA before production import\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"\\ufeffcase_id\": \"CTL-01-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-3\", \"observed_state\": \"Backup success; restore test signed\", \"criterion\": \"Daily backup and quarterly documented restore test\"}, {\"\\ufeffcase_id\": \"CTL-01-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"BKP-003\", \"observed_state\": \"Backup success; restore test absent\", \"criterion\": \"Daily backup and quarterly documented restore test\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Why must synthetic evidence be labeled as such?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What must be documented when evidence is insufficient?"
+  }
+]

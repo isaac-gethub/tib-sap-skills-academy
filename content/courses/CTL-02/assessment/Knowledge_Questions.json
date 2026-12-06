@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What does SOX section 404 address?",
+    "options": [
+      "Automated controls may rely on system access, changes and data integrity.",
+      "Internal control over financial reporting.",
+      "Management assessment of internal control over financial reporting and auditor attestation where applicable.",
+      "A framework for designing and evaluating internal control."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What does section 302 address?",
+    "options": [
+      "Executive certifications and related disclosure and control responsibilities.",
+      "Obtaining and communicating relevant quality information for control responsibilities.",
+      "Internal control over financial reporting.",
+      "A representation about financial statement amounts or disclosures."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is ICFR?",
+    "options": [
+      "Starting with financial reporting risks and identifying relevant processes and controls.",
+      "It determines expected occurrences and informs testing.",
+      "Internal control over financial reporting.",
+      "A control important to addressing a relevant risk within the assessment scope."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is COSO?",
+    "options": [
+      "It determines expected occurrences and informs testing.",
+      "A framework for designing and evaluating internal control.",
+      "A control important to addressing a relevant risk within the assessment scope.",
+      "To address risks of duplicate liabilities or payments."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is the control environment?",
+    "options": [
+      "Ongoing or separate evaluations of control performance.",
+      "Policies and procedures that address identified risks.",
+      "Governance, integrity, accountability and organizational tone supporting controls.",
+      "Automated controls may rely on system access, changes and data integrity."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is risk assessment?",
+    "options": [
+      "To address risks of duplicate liabilities or payments.",
+      "Identification and analysis of risks to objectives.",
+      "Governance, integrity, accountability and organizational tone supporting controls.",
+      "Policies and procedures that address identified risks."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What are control activities?",
+    "options": [
+      "Policies and procedures that address identified risks.",
+      "It determines expected occurrences and informs testing.",
+      "Starting with financial reporting risks and identifying relevant processes and controls.",
+      "A control designed to identify an undesirable event after it occurs."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is information and communication?",
+    "options": [
+      "Obtaining and communicating relevant quality information for control responsibilities.",
+      "A control important to addressing a relevant risk within the assessment scope.",
+      "It determines expected occurrences and informs testing.",
+      "Identification and analysis of risks to objectives."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is monitoring?",
+    "options": [
+      "Ongoing or separate evaluations of control performance.",
+      "No; evidence of actual execution is needed.",
+      "Starting with financial reporting risks and identifying relevant processes and controls.",
+      "Obtaining and communicating relevant quality information for control responsibilities."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is a financial assertion?",
+    "options": [
+      "Management, not the independent tester.",
+      "A representation about financial statement amounts or disclosures.",
+      "It determines expected occurrences and informs testing.",
+      "A control important to addressing a relevant risk within the assessment scope."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is an RCM?",
+    "options": [
+      "A risk and control matrix linking risks, objectives, controls and testing.",
+      "Identification and analysis of risks to objectives.",
+      "To address risks of duplicate liabilities or payments.",
+      "Ongoing or separate evaluations of control performance."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why map duplicate invoice controls?",
+    "options": [
+      "Automated controls may rely on system access, changes and data integrity.",
+      "To address risks of duplicate liabilities or payments.",
+      "Starting with financial reporting risks and identifying relevant processes and controls.",
+      "Management, not the independent tester."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What is a key control?",
+    "options": [
+      "Starting with financial reporting risks and identifying relevant processes and controls.",
+      "To address risks of duplicate liabilities or payments.",
+      "No; evidence of actual execution is needed.",
+      "A control important to addressing a relevant risk within the assessment scope."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is a preventive control?",
+    "options": [
+      "A framework for designing and evaluating internal control.",
+      "Executive certifications and related disclosure and control responsibilities.",
+      "Policies and procedures that address identified risks.",
+      "A control designed to stop an undesirable event before it occurs."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What is a detective control?",
+    "options": [
+      "A framework for designing and evaluating internal control.",
+      "Governance, integrity, accountability and organizational tone supporting controls.",
+      "A control designed to identify an undesirable event after it occurs.",
+      "Starting with financial reporting risks and identifying relevant processes and controls."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "Why document control frequency?"
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "Does a policy prove operation?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "What is top-down scoping?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "Why evaluate IT dependencies?"
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "Who owns management's ICFR assessment?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 1: [{\"\\ufeffcase_id\": \"CTL-02-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-1\", \"observed_state\": \"Duplicate payment risk mapped to invoice validation and occurrence\", \"criterion\": \"Each material risk mapped to a relevant control and assertion\"}, {\"\\ufeffcase_id\": \"CTL-02-L1\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"RCM-001\", \"observed_state\": \"Duplicate payment risk mapped only to password reset\", \"criterion\": \"Each material risk mapped to a relevant control and assertion\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 2: [{\"\\ufeffcase_id\": \"CTL-02-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-2\", \"observed_state\": \"Duplicate check blocks or routes exception for review\", \"criterion\": \"Duplicate invoice prevention or timely detection with documented follow-up\"}, {\"\\ufeffcase_id\": \"CTL-02-L2\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"RCM-002\", \"observed_state\": \"Warning can be ignored; no review\", \"criterion\": \"Duplicate invoice prevention or timely detection with documented follow-up\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"\\ufeffcase_id\": \"CTL-02-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"COMPARISON-3\", \"observed_state\": \"Exceptions evaluated; owner signoff documented\", \"criterion\": \"Management certification supported by evaluated control results\"}, {\"\\ufeffcase_id\": \"CTL-02-L3\", \"system\": \"MERIDIAN-QAS-200\", \"record_key\": \"RCM-003\", \"observed_state\": \"Open deficiency omitted from signoff pack\", \"criterion\": \"Management certification supported by evaluated control results\"}]. Identify the exception and explain the next evidence request."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Why must synthetic evidence be labeled as such?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What must be documented when evidence is insufficient?"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "level": "Junior",
+    "scenario": "A sample of approved access tickets omits requests provisioned outside the ticket system.",
+    "question": "What is the best next action?",
+    "options": [
+      "Conclude effective because all selected tickets passed.",
+      "Increase the sample from the same ticket list.",
+      "Ask the control owner to remove unmatched records.",
+      "Reconcile the population to target provisioning evidence before relying on the sample."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Senior",
+    "scenario": "A sample of approved access tickets omits requests provisioned outside the ticket system.",
+    "question": "Identify the evidence needed, explain how you would reconcile it, and distinguish confirmed facts from assumptions."
+  },
+  {
+    "id": 3,
+    "level": "Lead",
+    "scenario": "A sample of approved access tickets omits requests provisioned outside the ticket system.",
+    "question": "How would the completeness issue affect reliance?"
+  }
+]
