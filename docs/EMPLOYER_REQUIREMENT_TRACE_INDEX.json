@@ -1,0 +1,1418 @@
+{
+  "method": "Requirement statement references only; title-derived level signals; provisional course matches; original text remains in database; no lab-level validation",
+  "rows": [
+    {
+      "course_id": "CTL-01",
+      "job_id": "09c069b8-eebc-4599-89b4-4a4134ae0485",
+      "advertiser": "Deloitte",
+      "job_title": "Assistant Manager | ITGC - SAP GRC| Hyderabad | Sustainability & Emerging Assurance",
+      "source_url": "https://to.indeed.com/aaql78m46ltb",
+      "statement_order": 4,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-01",
+      "job_id": "09c069b8-eebc-4599-89b4-4a4134ae0485",
+      "advertiser": "Deloitte",
+      "job_title": "Assistant Manager | ITGC - SAP GRC| Hyderabad | Sustainability & Emerging Assurance",
+      "source_url": "https://to.indeed.com/aaql78m46ltb",
+      "statement_order": 11,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-01",
+      "job_id": "74de58e6-c180-4d77-b6b8-a0ab397f1203",
+      "advertiser": "Xylem",
+      "job_title": "Senior Manager — SAP GRC Solution Architect, Audit & Compliance Governance",
+      "source_url": "https://to.indeed.com/aa9yrhhgq9lq",
+      "statement_order": 25,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-01",
+      "job_id": "eec735f1-2306-41c8-b9db-3ce0d7d75d0e",
+      "advertiser": "Novartis India",
+      "job_title": "Digital Finance Compliance Manager",
+      "source_url": "https://www.linkedin.com/jobs/view/4493418081/",
+      "statement_order": 11,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-02",
+      "job_id": "09c069b8-eebc-4599-89b4-4a4134ae0485",
+      "advertiser": "Deloitte",
+      "job_title": "Assistant Manager | ITGC - SAP GRC| Hyderabad | Sustainability & Emerging Assurance",
+      "source_url": "https://to.indeed.com/aaql78m46ltb",
+      "statement_order": 4,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-02",
+      "job_id": "09c069b8-eebc-4599-89b4-4a4134ae0485",
+      "advertiser": "Deloitte",
+      "job_title": "Assistant Manager | ITGC - SAP GRC| Hyderabad | Sustainability & Emerging Assurance",
+      "source_url": "https://to.indeed.com/aaql78m46ltb",
+      "statement_order": 11,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-02",
+      "job_id": "74de58e6-c180-4d77-b6b8-a0ab397f1203",
+      "advertiser": "Xylem",
+      "job_title": "Senior Manager — SAP GRC Solution Architect, Audit & Compliance Governance",
+      "source_url": "https://to.indeed.com/aa9yrhhgq9lq",
+      "statement_order": 25,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-02",
+      "job_id": "eec735f1-2306-41c8-b9db-3ce0d7d75d0e",
+      "advertiser": "Novartis India",
+      "job_title": "Digital Finance Compliance Manager",
+      "source_url": "https://www.linkedin.com/jobs/view/4493418081/",
+      "statement_order": 12,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-04",
+      "job_id": "74de58e6-c180-4d77-b6b8-a0ab397f1203",
+      "advertiser": "Xylem",
+      "job_title": "Senior Manager — SAP GRC Solution Architect, Audit & Compliance Governance",
+      "source_url": "https://to.indeed.com/aa9yrhhgq9lq",
+      "statement_order": 24,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-05",
+      "job_id": "09c069b8-eebc-4599-89b4-4a4134ae0485",
+      "advertiser": "Deloitte",
+      "job_title": "Assistant Manager | ITGC - SAP GRC| Hyderabad | Sustainability & Emerging Assurance",
+      "source_url": "https://to.indeed.com/aaql78m46ltb",
+      "statement_order": 4,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-05",
+      "job_id": "74de58e6-c180-4d77-b6b8-a0ab397f1203",
+      "advertiser": "Xylem",
+      "job_title": "Senior Manager — SAP GRC Solution Architect, Audit & Compliance Governance",
+      "source_url": "https://to.indeed.com/aa9yrhhgq9lq",
+      "statement_order": 24,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-09",
+      "job_id": "09c069b8-eebc-4599-89b4-4a4134ae0485",
+      "advertiser": "Deloitte",
+      "job_title": "Assistant Manager | ITGC - SAP GRC| Hyderabad | Sustainability & Emerging Assurance",
+      "source_url": "https://to.indeed.com/aaql78m46ltb",
+      "statement_order": 4,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-09",
+      "job_id": "28e702a4-f7ca-4cc3-98fa-8d47d813c60d",
+      "advertiser": "Deloitte",
+      "job_title": "USI | FY27 | Audit Services | Senior Consultant, Technology Controls Advisory, Audit and Assurance - SAP (Assurance by design)",
+      "source_url": "https://www.linkedin.com/jobs/view/4469489035/",
+      "statement_order": 17,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "CTL-09",
+      "job_id": "28e702a4-f7ca-4cc3-98fa-8d47d813c60d",
+      "advertiser": "Deloitte",
+      "job_title": "USI | FY27 | Audit Services | Senior Consultant, Technology Controls Advisory, Audit and Assurance - SAP (Assurance by design)",
+      "source_url": "https://www.linkedin.com/jobs/view/4469489035/",
+      "statement_order": 19,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "CTL-09",
+      "job_id": "3494f8c4-47bd-4122-af3a-b481c146cb26",
+      "advertiser": "Deloitte",
+      "job_title": "USI | FY27 | Audit Services | Manager, Technology Controls Advisory, Audit and Assurance - SAP (Assurance by design)",
+      "source_url": "https://www.linkedin.com/jobs/view/4469481273/",
+      "statement_order": 18,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "CTL-09",
+      "job_id": "3494f8c4-47bd-4122-af3a-b481c146cb26",
+      "advertiser": "Deloitte",
+      "job_title": "USI | FY27 | Audit Services | Manager, Technology Controls Advisory, Audit and Assurance - SAP (Assurance by design)",
+      "source_url": "https://www.linkedin.com/jobs/view/4469481273/",
+      "statement_order": 20,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "19a5120a-0e3e-4553-9b87-12448f69d90e",
+      "advertiser": "EY",
+      "job_title": "GRC-SAP-Security-Senior",
+      "source_url": "https://www.linkedin.com/jobs/view/4475232342/",
+      "statement_order": 30,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "1ae5a9b0-fc7a-4e97-b756-2a39e921bcc5",
+      "advertiser": "Accenture UK & Ireland",
+      "job_title": "SAP Security Consultant",
+      "source_url": "https://www.linkedin.com/jobs/view/4483270444",
+      "statement_order": 24,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 22,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "2bf95809-972a-459f-9095-75230df67be0",
+      "advertiser": "Archer",
+      "job_title": "Security Transformation Consultant (SAP / Oracle Security)",
+      "source_url": "https://www.linkedin.com/jobs/view/4486573920",
+      "statement_order": 25,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "50dca698-21b4-4381-9476-8ef9cb97cf55",
+      "advertiser": "IBM",
+      "job_title": "Package Specialist-SAP Application Security",
+      "source_url": "https://www.linkedin.com/jobs/view/4491916407/",
+      "statement_order": 10,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "870f6d41-651c-4471-94ce-d26a861c9e2a",
+      "advertiser": "Recmatrix Consulting",
+      "job_title": "SAP Security Consultant – S/4HANA, GRC & BTP | Immediate Joiners",
+      "source_url": "https://www.linkedin.com/jobs/view/4492379223/",
+      "statement_order": 22,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "90a3c222-ea45-4c51-a70a-fc1a74124369",
+      "advertiser": "Mohawk Industries",
+      "job_title": "SAP GRC ARCHITECT",
+      "source_url": "https://www.dice.com/job-detail/a6ce143a-323e-451a-a229-a770994dd953",
+      "statement_order": 15,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "90a3c222-ea45-4c51-a70a-fc1a74124369",
+      "advertiser": "Mohawk Industries",
+      "job_title": "SAP GRC ARCHITECT",
+      "source_url": "https://www.dice.com/job-detail/a6ce143a-323e-451a-a229-a770994dd953",
+      "statement_order": 21,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "a40a3429-cf3a-426d-a2bb-90d1cd95c69e",
+      "advertiser": "YASH Technologies",
+      "job_title": "Associate Lead Consultant - SAP Security",
+      "source_url": "https://to.indeed.com/aascbqkwmzld",
+      "statement_order": 5,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "b0aad75f-7a40-4b35-8380-d0015127cf36",
+      "advertiser": "Value Innovation Labs",
+      "job_title": "SAP GRC Security Engineer | SoD, S/4HANA Security, IAG, BTP",
+      "source_url": "https://www.linkedin.com/jobs/view/4491156661/",
+      "statement_order": 29,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-01",
+      "job_id": "c50cf1e4-fbd0-429c-b7fe-072901db1626",
+      "advertiser": "Avensys Consulting",
+      "job_title": "SAP GRC Security Lead- Hybrid Mode",
+      "source_url": "https://www.linkedin.com/jobs/view/4495500641/",
+      "statement_order": 10,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "01e56807-5ce2-4412-87c1-0a4bccd348ed",
+      "advertiser": "IBM",
+      "job_title": "Package Consultant-SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4492607132/",
+      "statement_order": 11,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "01e56807-5ce2-4412-87c1-0a4bccd348ed",
+      "advertiser": "IBM",
+      "job_title": "Package Consultant-SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4492607132/",
+      "statement_order": 13,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "01e56807-5ce2-4412-87c1-0a4bccd348ed",
+      "advertiser": "IBM",
+      "job_title": "Package Consultant-SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4492607132/",
+      "statement_order": 16,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 22,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "33c5ea37-0a32-48ec-b7c5-23a6ebd00473",
+      "advertiser": "Trellix",
+      "job_title": "SAP GRC Security Analyst",
+      "source_url": "https://www.linkedin.com/jobs/view/4495289610/",
+      "statement_order": 20,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "33c5ea37-0a32-48ec-b7c5-23a6ebd00473",
+      "advertiser": "Trellix",
+      "job_title": "SAP GRC Security Analyst",
+      "source_url": "https://www.linkedin.com/jobs/view/4495289610/",
+      "statement_order": 22,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "37f32dfe-3cab-41e3-a531-60d3e3c646a3",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP IDM Administration and SAP IDM Security",
+      "source_url": "https://www.linkedin.com/jobs/view/4492699438/",
+      "statement_order": 103,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "402dbb01-7fec-496a-9672-7988cc849056",
+      "advertiser": "Deloitte",
+      "job_title": "Analyst | SAP Security and GRC AC | Pune | SAP | DSA Practice",
+      "source_url": "https://to.indeed.com/aa2tg2g2t9mq",
+      "statement_order": 5,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "402dbb01-7fec-496a-9672-7988cc849056",
+      "advertiser": "Deloitte",
+      "job_title": "Analyst | SAP Security and GRC AC | Pune | SAP | DSA Practice",
+      "source_url": "https://to.indeed.com/aa2tg2g2t9mq",
+      "statement_order": 8,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "43be0db9-53e5-48d2-a0ef-87eaf036136f",
+      "advertiser": "Sellick Partnership",
+      "job_title": "SAP GRC Analyst",
+      "source_url": "https://www.linkedin.com/jobs/view/4489777087",
+      "statement_order": 16,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "4de7b6ed-cc58-4a50-9d26-a7a044cff3e0",
+      "advertiser": "PwC India",
+      "job_title": "IN_Manager_SAP GRC_Advisory_Mumbai",
+      "source_url": "https://www.linkedin.com/jobs/view/4493816908/",
+      "statement_order": 9,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "521eb318-b6e7-40ff-a3ea-436e00fed6e5",
+      "advertiser": "Innovation Group UAE SA",
+      "job_title": "Sap Grc Consultant",
+      "source_url": "https://sa.jobs-search.org/sap-grc/2026-11-innovation-group-uae_i4279789953",
+      "statement_order": 1,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "52a75229-70a1-42d6-aeba-17432a3cdcfe",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP Security And SAP GRC AC",
+      "source_url": "https://www.linkedin.com/jobs/view/4491937686/",
+      "statement_order": 109,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "5d1495d5-57eb-40f7-97ef-5a0399e2e8e5",
+      "advertiser": "Capgemini",
+      "job_title": "FBS Apl Sub Matter Expert IV-SAP DataSphere & SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4486822690/",
+      "statement_order": 29,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "7149e660-17d7-46d1-983a-050d7fff10cb",
+      "advertiser": "Infosys",
+      "job_title": "Sap Security/Grc Consultant",
+      "source_url": "https://to.indeed.com/aabx4g6klbfr",
+      "statement_order": 1,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "7650d948-eee4-42e0-8c61-7cb50204efbb",
+      "advertiser": "Komatsu America",
+      "job_title": "SAP Security Engineer",
+      "source_url": "https://www.dice.com/job-detail/16f93ab5-17d1-42c5-acdc-32275d6f2f9d",
+      "statement_order": 31,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "7792b022-95b7-46dc-b50e-a4101e8bf3ad",
+      "advertiser": "Capgemini",
+      "job_title": "SAP GRC Security",
+      "source_url": "https://to.indeed.com/aad2swbv676j",
+      "statement_order": 15,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "7792b022-95b7-46dc-b50e-a4101e8bf3ad",
+      "advertiser": "Capgemini",
+      "job_title": "SAP GRC Security",
+      "source_url": "https://to.indeed.com/aad2swbv676j",
+      "statement_order": 17,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "7792b022-95b7-46dc-b50e-a4101e8bf3ad",
+      "advertiser": "Capgemini",
+      "job_title": "SAP GRC Security",
+      "source_url": "https://to.indeed.com/aad2swbv676j",
+      "statement_order": 20,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "82e940e5-c71f-4034-a6cb-93df11755e9a",
+      "advertiser": "Wipro",
+      "job_title": "SAP GRC Access Control and Security Solution Lead",
+      "source_url": "https://www.linkedin.com/jobs/view/4494600577/",
+      "statement_order": 5,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "870f6d41-651c-4471-94ce-d26a861c9e2a",
+      "advertiser": "Recmatrix Consulting",
+      "job_title": "SAP Security Consultant – S/4HANA, GRC & BTP | Immediate Joiners",
+      "source_url": "https://www.linkedin.com/jobs/view/4492379223/",
+      "statement_order": 22,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "97af0a5c-ec8a-47ba-9a46-22fb140b7739",
+      "advertiser": "Wipro",
+      "job_title": "SAP Security",
+      "source_url": "https://to.indeed.com/aazt48xbq8v7",
+      "statement_order": 5,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "a2bdd0ed-c655-4287-a5ad-f0672898efad",
+      "advertiser": "Collabera LLC",
+      "job_title": "SAP GRC consultant",
+      "source_url": "https://www.dice.com/job-detail/fe5c74e2-114e-4ef7-a69e-481785eb6283",
+      "statement_order": 12,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "a8994eeb-9c00-43fe-8d57-94ded9a122a5",
+      "advertiser": "CRH Americas Building Products (Oldcastle Infrastructure Inc.)",
+      "job_title": "SAP Security & GRC Lead",
+      "source_url": "https://www.dice.com/job-detail/a4663d04-9cca-414b-90ca-a63ee979e45f",
+      "statement_order": 34,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "b0b95a7f-6959-4d98-b24e-3a831ddc325d",
+      "advertiser": "Wise Equation Solutions Inc.",
+      "job_title": "SAP GRC Consultant",
+      "source_url": "https://www.dice.com/job-detail/766881af-1ea7-4265-9cf3-5caf5db3a191",
+      "statement_order": 2,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "b55b1bbd-a63b-40b7-97f0-d2d9bcc74506",
+      "advertiser": "IBM",
+      "job_title": "Package Specialist-SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4492392654/",
+      "statement_order": 13,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "b55b1bbd-a63b-40b7-97f0-d2d9bcc74506",
+      "advertiser": "IBM",
+      "job_title": "Package Specialist-SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4492392654/",
+      "statement_order": 15,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "b55b1bbd-a63b-40b7-97f0-d2d9bcc74506",
+      "advertiser": "IBM",
+      "job_title": "Package Specialist-SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4492392654/",
+      "statement_order": 16,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "c50cf1e4-fbd0-429c-b7fe-072901db1626",
+      "advertiser": "Avensys Consulting",
+      "job_title": "SAP GRC Security Lead- Hybrid Mode",
+      "source_url": "https://www.linkedin.com/jobs/view/4495500641/",
+      "statement_order": 10,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-02",
+      "job_id": "f72aff8d-8bbb-4a37-98ab-ef45f3846efa",
+      "advertiser": "Solventum",
+      "job_title": "Analyst / Senior Analyst - SAP Security",
+      "source_url": "https://www.linkedin.com/jobs/view/4414915648/",
+      "statement_order": 11,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "0769bf94-66b9-4415-b2a3-08de55be16eb",
+      "advertiser": "Muller's Solutions",
+      "job_title": "SAP Basis Consultant and Security Consultant (8 Month)",
+      "source_url": "https://to.indeed.com/aaln249fc8pr",
+      "statement_order": 26,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "1acce04f-c4d5-45e3-b39b-94e6a9c99141",
+      "advertiser": "Della Infotech",
+      "job_title": "Sap Security Analyst",
+      "source_url": "https://www.dice.com/job-detail/22046365-5796-46a9-98b8-b6250b1a3903",
+      "statement_order": 14,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "1acce04f-c4d5-45e3-b39b-94e6a9c99141",
+      "advertiser": "Della Infotech",
+      "job_title": "Sap Security Analyst",
+      "source_url": "https://www.dice.com/job-detail/22046365-5796-46a9-98b8-b6250b1a3903",
+      "statement_order": 21,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "1d9f3e05-8f51-4155-8ce3-a1ba91343f67",
+      "advertiser": "Muller's Solutions",
+      "job_title": "SAP Authorization Consultant",
+      "source_url": "https://to.indeed.com/aa2n9f2xgsqp",
+      "statement_order": 11,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "1d9f3e05-8f51-4155-8ce3-a1ba91343f67",
+      "advertiser": "Muller's Solutions",
+      "job_title": "SAP Authorization Consultant",
+      "source_url": "https://to.indeed.com/aa2n9f2xgsqp",
+      "statement_order": 12,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "1d9f3e05-8f51-4155-8ce3-a1ba91343f67",
+      "advertiser": "Muller's Solutions",
+      "job_title": "SAP Authorization Consultant",
+      "source_url": "https://to.indeed.com/aa2n9f2xgsqp",
+      "statement_order": 15,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 20,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 25,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 32,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "2bf95809-972a-459f-9095-75230df67be0",
+      "advertiser": "Archer",
+      "job_title": "Security Transformation Consultant (SAP / Oracle Security)",
+      "source_url": "https://www.linkedin.com/jobs/view/4486573920",
+      "statement_order": 26,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "30f7ef76-1bdc-42af-b690-a70e4f3eebc4",
+      "advertiser": "CodeForce 360",
+      "job_title": "SAP Security Consultant: API Authorization (S/4HANA)",
+      "source_url": "https://www.dice.com/job-detail/2afd65cd-cebf-45cb-8df4-77f9719a28b8",
+      "statement_order": 2,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "30f7ef76-1bdc-42af-b690-a70e4f3eebc4",
+      "advertiser": "CodeForce 360",
+      "job_title": "SAP Security Consultant: API Authorization (S/4HANA)",
+      "source_url": "https://www.dice.com/job-detail/2afd65cd-cebf-45cb-8df4-77f9719a28b8",
+      "statement_order": 16,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "3297a069-f061-4c38-abef-dfc594c46c0f",
+      "advertiser": "PwC Acceleration Center India",
+      "job_title": "SAP Security - Senior Associate",
+      "source_url": "https://www.linkedin.com/jobs/view/4493470372/",
+      "statement_order": 31,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "3297a069-f061-4c38-abef-dfc594c46c0f",
+      "advertiser": "PwC Acceleration Center India",
+      "job_title": "SAP Security - Senior Associate",
+      "source_url": "https://www.linkedin.com/jobs/view/4493470372/",
+      "statement_order": 34,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "3297a069-f061-4c38-abef-dfc594c46c0f",
+      "advertiser": "PwC Acceleration Center India",
+      "job_title": "SAP Security - Senior Associate",
+      "source_url": "https://www.linkedin.com/jobs/view/4493470372/",
+      "statement_order": 35,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "3297a069-f061-4c38-abef-dfc594c46c0f",
+      "advertiser": "PwC Acceleration Center India",
+      "job_title": "SAP Security - Senior Associate",
+      "source_url": "https://www.linkedin.com/jobs/view/4493470372/",
+      "statement_order": 54,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "33c5ea37-0a32-48ec-b7c5-23a6ebd00473",
+      "advertiser": "Trellix",
+      "job_title": "SAP GRC Security Analyst",
+      "source_url": "https://www.linkedin.com/jobs/view/4495289610/",
+      "statement_order": 22,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "37f32dfe-3cab-41e3-a531-60d3e3c646a3",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP IDM Administration and SAP IDM Security",
+      "source_url": "https://www.linkedin.com/jobs/view/4492699438/",
+      "statement_order": 114,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "3d362d1b-7739-435b-a5bc-ddc256b22492",
+      "advertiser": "Fujitsu",
+      "job_title": "SAP GRC Security - Functional Consultant -14581",
+      "source_url": "https://www.linkedin.com/jobs/view/4491559236/",
+      "statement_order": 9,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "402dbb01-7fec-496a-9672-7988cc849056",
+      "advertiser": "Deloitte",
+      "job_title": "Analyst | SAP Security and GRC AC | Pune | SAP | DSA Practice",
+      "source_url": "https://to.indeed.com/aa2tg2g2t9mq",
+      "statement_order": 5,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "402dbb01-7fec-496a-9672-7988cc849056",
+      "advertiser": "Deloitte",
+      "job_title": "Analyst | SAP Security and GRC AC | Pune | SAP | DSA Practice",
+      "source_url": "https://to.indeed.com/aa2tg2g2t9mq",
+      "statement_order": 8,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "52a75229-70a1-42d6-aeba-17432a3cdcfe",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP Security And SAP GRC AC",
+      "source_url": "https://www.linkedin.com/jobs/view/4491937686/",
+      "statement_order": 119,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "5d1495d5-57eb-40f7-97ef-5a0399e2e8e5",
+      "advertiser": "Capgemini",
+      "job_title": "FBS Apl Sub Matter Expert IV-SAP DataSphere & SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4486822690/",
+      "statement_order": 40,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "5d1495d5-57eb-40f7-97ef-5a0399e2e8e5",
+      "advertiser": "Capgemini",
+      "job_title": "FBS Apl Sub Matter Expert IV-SAP DataSphere & SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4486822690/",
+      "statement_order": 48,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "602bae6a-1961-4005-827a-6785798b2c49",
+      "advertiser": "Applied Industrial Technologies",
+      "job_title": "SAP Security Lead",
+      "source_url": "https://www.dice.com/job-detail/b9aa43c3-67a0-4653-a370-e565931d0d73",
+      "statement_order": 18,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "7792b022-95b7-46dc-b50e-a4101e8bf3ad",
+      "advertiser": "Capgemini",
+      "job_title": "SAP GRC Security",
+      "source_url": "https://to.indeed.com/aad2swbv676j",
+      "statement_order": 15,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "7792b022-95b7-46dc-b50e-a4101e8bf3ad",
+      "advertiser": "Capgemini",
+      "job_title": "SAP GRC Security",
+      "source_url": "https://to.indeed.com/aad2swbv676j",
+      "statement_order": 33,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "870f6d41-651c-4471-94ce-d26a861c9e2a",
+      "advertiser": "Recmatrix Consulting",
+      "job_title": "SAP Security Consultant – S/4HANA, GRC & BTP | Immediate Joiners",
+      "source_url": "https://www.linkedin.com/jobs/view/4492379223/",
+      "statement_order": 20,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "870f6d41-651c-4471-94ce-d26a861c9e2a",
+      "advertiser": "Recmatrix Consulting",
+      "job_title": "SAP Security Consultant – S/4HANA, GRC & BTP | Immediate Joiners",
+      "source_url": "https://www.linkedin.com/jobs/view/4492379223/",
+      "statement_order": 25,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "8b90022f-c2d9-4fe1-99c6-8564b8544b2c",
+      "advertiser": "EY",
+      "job_title": "Cyber - SAP Cybersecurity - Manager - Consulting - Open Location",
+      "source_url": "https://www.dice.com/job-detail/ac30c10a-ffec-4d46-b22e-03153b9d13ef",
+      "statement_order": 27,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "9f1a5f0d-356a-4165-948a-4e2f1de06610",
+      "advertiser": "Micron Technology, Inc.",
+      "job_title": "SAP Security Leader/Architect",
+      "source_url": "https://www.dice.com/job-detail/202e98e7-52a3-437f-a247-6b26361d8f49",
+      "statement_order": 12,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "a2bdd0ed-c655-4287-a5ad-f0672898efad",
+      "advertiser": "Collabera LLC",
+      "job_title": "SAP GRC consultant",
+      "source_url": "https://www.dice.com/job-detail/fe5c74e2-114e-4ef7-a69e-481785eb6283",
+      "statement_order": 12,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "a40a3429-cf3a-426d-a2bb-90d1cd95c69e",
+      "advertiser": "YASH Technologies",
+      "job_title": "Associate Lead Consultant - SAP Security",
+      "source_url": "https://to.indeed.com/aascbqkwmzld",
+      "statement_order": 5,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "a40a3429-cf3a-426d-a2bb-90d1cd95c69e",
+      "advertiser": "YASH Technologies",
+      "job_title": "Associate Lead Consultant - SAP Security",
+      "source_url": "https://to.indeed.com/aascbqkwmzld",
+      "statement_order": 16,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "a8994eeb-9c00-43fe-8d57-94ded9a122a5",
+      "advertiser": "CRH Americas Building Products (Oldcastle Infrastructure Inc.)",
+      "job_title": "SAP Security & GRC Lead",
+      "source_url": "https://www.dice.com/job-detail/a4663d04-9cca-414b-90ca-a63ee979e45f",
+      "statement_order": 34,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "b341f014-ef8c-4e13-88c1-2214f4379653",
+      "advertiser": "Westernacher Consulting",
+      "job_title": "Senior SAP Security Consultant",
+      "source_url": "https://www.linkedin.com/jobs/view/4482831587/",
+      "statement_order": 10,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "bfa615db-bf77-4f54-8124-82397faa32f9",
+      "advertiser": "EY",
+      "job_title": "GRC - SAP - GRC - Manager",
+      "source_url": "https://www.linkedin.com/jobs/view/4485807579/",
+      "statement_order": 29,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "bfa615db-bf77-4f54-8124-82397faa32f9",
+      "advertiser": "EY",
+      "job_title": "GRC - SAP - GRC - Manager",
+      "source_url": "https://www.linkedin.com/jobs/view/4485807579/",
+      "statement_order": 33,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "c0f987a9-b155-40c5-aedd-b35f07fb614a",
+      "advertiser": "RAYVEN IT Solutions",
+      "job_title": "SAP Security Architect",
+      "source_url": "https://www.dice.com/job-detail/7b540214-7e1e-4d58-bd57-4c8010af1123",
+      "statement_order": 8,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "c0f987a9-b155-40c5-aedd-b35f07fb614a",
+      "advertiser": "RAYVEN IT Solutions",
+      "job_title": "SAP Security Architect",
+      "source_url": "https://www.dice.com/job-detail/7b540214-7e1e-4d58-bd57-4c8010af1123",
+      "statement_order": 17,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "c50cf1e4-fbd0-429c-b7fe-072901db1626",
+      "advertiser": "Avensys Consulting",
+      "job_title": "SAP GRC Security Lead- Hybrid Mode",
+      "source_url": "https://www.linkedin.com/jobs/view/4495500641/",
+      "statement_order": 10,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "c50cf1e4-fbd0-429c-b7fe-072901db1626",
+      "advertiser": "Avensys Consulting",
+      "job_title": "SAP GRC Security Lead- Hybrid Mode",
+      "source_url": "https://www.linkedin.com/jobs/view/4495500641/",
+      "statement_order": 35,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "cad63f2a-c3e8-4f51-b2d1-a472331395bd",
+      "advertiser": "CACI International, Inc.",
+      "job_title": "SAP Security Engineer",
+      "source_url": "https://www.dice.com/job-detail/828aa735-7038-4335-be56-11711cb9f40d",
+      "statement_order": 17,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "cb20d9ce-8c4a-4d10-966d-57fe3a112af2",
+      "advertiser": "Kimberly-Clark",
+      "job_title": "SAP Security Lead - S/4 Hana, BTP, Fiori",
+      "source_url": "https://www.linkedin.com/jobs/view/4474854264/",
+      "statement_order": 26,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "e92806fd-3ed3-44d9-810c-629d5899927b",
+      "advertiser": "Kaltechsoft",
+      "job_title": "SAP S/4HANA Cloud Public Edition - Security Architect",
+      "source_url": "https://www.dice.com/job-detail/8db9aacd-52ab-462b-a757-d4a405ab0d8c",
+      "statement_order": 6,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "e92806fd-3ed3-44d9-810c-629d5899927b",
+      "advertiser": "Kaltechsoft",
+      "job_title": "SAP S/4HANA Cloud Public Edition - Security Architect",
+      "source_url": "https://www.dice.com/job-detail/8db9aacd-52ab-462b-a757-d4a405ab0d8c",
+      "statement_order": 8,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "e92806fd-3ed3-44d9-810c-629d5899927b",
+      "advertiser": "Kaltechsoft",
+      "job_title": "SAP S/4HANA Cloud Public Edition - Security Architect",
+      "source_url": "https://www.dice.com/job-detail/8db9aacd-52ab-462b-a757-d4a405ab0d8c",
+      "statement_order": 9,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "e92806fd-3ed3-44d9-810c-629d5899927b",
+      "advertiser": "Kaltechsoft",
+      "job_title": "SAP S/4HANA Cloud Public Edition - Security Architect",
+      "source_url": "https://www.dice.com/job-detail/8db9aacd-52ab-462b-a757-d4a405ab0d8c",
+      "statement_order": 22,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "e92806fd-3ed3-44d9-810c-629d5899927b",
+      "advertiser": "Kaltechsoft",
+      "job_title": "SAP S/4HANA Cloud Public Edition - Security Architect",
+      "source_url": "https://www.dice.com/job-detail/8db9aacd-52ab-462b-a757-d4a405ab0d8c",
+      "statement_order": 38,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "e92806fd-3ed3-44d9-810c-629d5899927b",
+      "advertiser": "Kaltechsoft",
+      "job_title": "SAP S/4HANA Cloud Public Edition - Security Architect",
+      "source_url": "https://www.dice.com/job-detail/8db9aacd-52ab-462b-a757-d4a405ab0d8c",
+      "statement_order": 40,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "ff920ffe-995a-4dc4-abe4-68ff7ee16b4f",
+      "advertiser": "Droisys",
+      "job_title": "SAP Security Consultant",
+      "source_url": "https://www.linkedin.com/jobs/view/4494945665/",
+      "statement_order": 18,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-03",
+      "job_id": "ff920ffe-995a-4dc4-abe4-68ff7ee16b4f",
+      "advertiser": "Droisys",
+      "job_title": "SAP Security Consultant",
+      "source_url": "https://www.linkedin.com/jobs/view/4494945665/",
+      "statement_order": 26,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-04",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 21,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-04",
+      "job_id": "37f32dfe-3cab-41e3-a531-60d3e3c646a3",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP IDM Administration and SAP IDM Security",
+      "source_url": "https://www.linkedin.com/jobs/view/4492699438/",
+      "statement_order": 103,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-04",
+      "job_id": "37f32dfe-3cab-41e3-a531-60d3e3c646a3",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP IDM Administration and SAP IDM Security",
+      "source_url": "https://www.linkedin.com/jobs/view/4492699438/",
+      "statement_order": 108,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-04",
+      "job_id": "52a75229-70a1-42d6-aeba-17432a3cdcfe",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP Security And SAP GRC AC",
+      "source_url": "https://www.linkedin.com/jobs/view/4491937686/",
+      "statement_order": 109,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-04",
+      "job_id": "52a75229-70a1-42d6-aeba-17432a3cdcfe",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP Security And SAP GRC AC",
+      "source_url": "https://www.linkedin.com/jobs/view/4491937686/",
+      "statement_order": 113,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-04",
+      "job_id": "5d1495d5-57eb-40f7-97ef-5a0399e2e8e5",
+      "advertiser": "Capgemini",
+      "job_title": "FBS Apl Sub Matter Expert IV-SAP DataSphere & SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4486822690/",
+      "statement_order": 51,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-04",
+      "job_id": "7149e660-17d7-46d1-983a-050d7fff10cb",
+      "advertiser": "Infosys",
+      "job_title": "Sap Security/Grc Consultant",
+      "source_url": "https://to.indeed.com/aabx4g6klbfr",
+      "statement_order": 2,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-04",
+      "job_id": "7149e660-17d7-46d1-983a-050d7fff10cb",
+      "advertiser": "Infosys",
+      "job_title": "Sap Security/Grc Consultant",
+      "source_url": "https://to.indeed.com/aabx4g6klbfr",
+      "statement_order": 10,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-05",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 23,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-05",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 25,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-05",
+      "job_id": "37f32dfe-3cab-41e3-a531-60d3e3c646a3",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP IDM Administration and SAP IDM Security",
+      "source_url": "https://www.linkedin.com/jobs/view/4492699438/",
+      "statement_order": 104,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-05",
+      "job_id": "52a75229-70a1-42d6-aeba-17432a3cdcfe",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP Security And SAP GRC AC",
+      "source_url": "https://www.linkedin.com/jobs/view/4491937686/",
+      "statement_order": 110,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-05",
+      "job_id": "82e940e5-c71f-4034-a6cb-93df11755e9a",
+      "advertiser": "Wipro",
+      "job_title": "SAP GRC Access Control and Security Solution Lead",
+      "source_url": "https://www.linkedin.com/jobs/view/4494600577/",
+      "statement_order": 5,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-05",
+      "job_id": "90a3c222-ea45-4c51-a70a-fc1a74124369",
+      "advertiser": "Mohawk Industries",
+      "job_title": "SAP GRC ARCHITECT",
+      "source_url": "https://www.dice.com/job-detail/a6ce143a-323e-451a-a229-a770994dd953",
+      "statement_order": 19,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-05",
+      "job_id": "90a3c222-ea45-4c51-a70a-fc1a74124369",
+      "advertiser": "Mohawk Industries",
+      "job_title": "SAP GRC ARCHITECT",
+      "source_url": "https://www.dice.com/job-detail/a6ce143a-323e-451a-a229-a770994dd953",
+      "statement_order": 21,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-05",
+      "job_id": "c038cd4b-c462-4f71-827a-964d09407d4a",
+      "advertiser": "Syngenta",
+      "job_title": "Consultant SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4495819070/",
+      "statement_order": 31,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-05",
+      "job_id": "f87e5abc-3134-4868-a047-ce6f37c921d6",
+      "advertiser": "Valley Medical Center & Clinics",
+      "job_title": "Consultant SAP GRC",
+      "source_url": "https://www.linkedin.com/jobs/view/4495590934/",
+      "statement_order": 31,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-07",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 23,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-07",
+      "job_id": "3297a069-f061-4c38-abef-dfc594c46c0f",
+      "advertiser": "PwC Acceleration Center India",
+      "job_title": "SAP Security - Senior Associate",
+      "source_url": "https://www.linkedin.com/jobs/view/4493470372/",
+      "statement_order": 14,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-07",
+      "job_id": "3297a069-f061-4c38-abef-dfc594c46c0f",
+      "advertiser": "PwC Acceleration Center India",
+      "job_title": "SAP Security - Senior Associate",
+      "source_url": "https://www.linkedin.com/jobs/view/4493470372/",
+      "statement_order": 34,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-07",
+      "job_id": "b341f014-ef8c-4e13-88c1-2214f4379653",
+      "advertiser": "Westernacher Consulting",
+      "job_title": "Senior SAP Security Consultant",
+      "source_url": "https://www.linkedin.com/jobs/view/4482831587/",
+      "statement_order": 15,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-07",
+      "job_id": "c0f987a9-b155-40c5-aedd-b35f07fb614a",
+      "advertiser": "RAYVEN IT Solutions",
+      "job_title": "SAP Security Architect",
+      "source_url": "https://www.dice.com/job-detail/7b540214-7e1e-4d58-bd57-4c8010af1123",
+      "statement_order": 20,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "1acce04f-c4d5-45e3-b39b-94e6a9c99141",
+      "advertiser": "Della Infotech",
+      "job_title": "Sap Security Analyst",
+      "source_url": "https://www.dice.com/job-detail/22046365-5796-46a9-98b8-b6250b1a3903",
+      "statement_order": 14,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 25,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "3297a069-f061-4c38-abef-dfc594c46c0f",
+      "advertiser": "PwC Acceleration Center India",
+      "job_title": "SAP Security - Senior Associate",
+      "source_url": "https://www.linkedin.com/jobs/view/4493470372/",
+      "statement_order": 31,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "3d362d1b-7739-435b-a5bc-ddc256b22492",
+      "advertiser": "Fujitsu",
+      "job_title": "SAP GRC Security - Functional Consultant -14581",
+      "source_url": "https://www.linkedin.com/jobs/view/4491559236/",
+      "statement_order": 9,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "402dbb01-7fec-496a-9672-7988cc849056",
+      "advertiser": "Deloitte",
+      "job_title": "Analyst | SAP Security and GRC AC | Pune | SAP | DSA Practice",
+      "source_url": "https://to.indeed.com/aa2tg2g2t9mq",
+      "statement_order": 5,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "402dbb01-7fec-496a-9672-7988cc849056",
+      "advertiser": "Deloitte",
+      "job_title": "Analyst | SAP Security and GRC AC | Pune | SAP | DSA Practice",
+      "source_url": "https://to.indeed.com/aa2tg2g2t9mq",
+      "statement_order": 8,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "7792b022-95b7-46dc-b50e-a4101e8bf3ad",
+      "advertiser": "Capgemini",
+      "job_title": "SAP GRC Security",
+      "source_url": "https://to.indeed.com/aad2swbv676j",
+      "statement_order": 15,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "7b4848d2-3d2b-4944-a4bf-19c6b66bfd10",
+      "advertiser": "Kodak",
+      "job_title": "IT SAP Security Engineer",
+      "source_url": "https://www.dice.com/job-detail/4ebc28a9-a549-45e0-9fa5-0de790b67638",
+      "statement_order": 15,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "82e940e5-c71f-4034-a6cb-93df11755e9a",
+      "advertiser": "Wipro",
+      "job_title": "SAP GRC Access Control and Security Solution Lead",
+      "source_url": "https://www.linkedin.com/jobs/view/4494600577/",
+      "statement_order": 5,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "90a3c222-ea45-4c51-a70a-fc1a74124369",
+      "advertiser": "Mohawk Industries",
+      "job_title": "SAP GRC ARCHITECT",
+      "source_url": "https://www.dice.com/job-detail/a6ce143a-323e-451a-a229-a770994dd953",
+      "statement_order": 14,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "97af0a5c-ec8a-47ba-9a46-22fb140b7739",
+      "advertiser": "Wipro",
+      "job_title": "SAP Security",
+      "source_url": "https://to.indeed.com/aazt48xbq8v7",
+      "statement_order": 2,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "a2bdd0ed-c655-4287-a5ad-f0672898efad",
+      "advertiser": "Collabera LLC",
+      "job_title": "SAP GRC consultant",
+      "source_url": "https://www.dice.com/job-detail/fe5c74e2-114e-4ef7-a69e-481785eb6283",
+      "statement_order": 12,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "a8994eeb-9c00-43fe-8d57-94ded9a122a5",
+      "advertiser": "CRH Americas Building Products (Oldcastle Infrastructure Inc.)",
+      "job_title": "SAP Security & GRC Lead",
+      "source_url": "https://www.dice.com/job-detail/a4663d04-9cca-414b-90ca-a63ee979e45f",
+      "statement_order": 34,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-09",
+      "job_id": "f72aff8d-8bbb-4a37-98ab-ef45f3846efa",
+      "advertiser": "Solventum",
+      "job_title": "Analyst / Senior Analyst - SAP Security",
+      "source_url": "https://www.linkedin.com/jobs/view/4414915648/",
+      "statement_order": 11,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "19a5120a-0e3e-4553-9b87-12448f69d90e",
+      "advertiser": "EY",
+      "job_title": "GRC-SAP-Security-Senior",
+      "source_url": "https://www.linkedin.com/jobs/view/4475232342/",
+      "statement_order": 30,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "2110f2b6-0b96-4bb6-97f4-3ebe2e7a899f",
+      "advertiser": "ASSA ABLOY Group",
+      "job_title": "SAP S/4 HANA Security Expert",
+      "source_url": "https://www.linkedin.com/jobs/view/4485083544/",
+      "statement_order": 22,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "33c5ea37-0a32-48ec-b7c5-23a6ebd00473",
+      "advertiser": "Trellix",
+      "job_title": "SAP GRC Security Analyst",
+      "source_url": "https://www.linkedin.com/jobs/view/4495289610/",
+      "statement_order": 22,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "37f32dfe-3cab-41e3-a531-60d3e3c646a3",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP IDM Administration and SAP IDM Security",
+      "source_url": "https://www.linkedin.com/jobs/view/4492699438/",
+      "statement_order": 106,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "402dbb01-7fec-496a-9672-7988cc849056",
+      "advertiser": "Deloitte",
+      "job_title": "Analyst | SAP Security and GRC AC | Pune | SAP | DSA Practice",
+      "source_url": "https://to.indeed.com/aa2tg2g2t9mq",
+      "statement_order": 5,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "402dbb01-7fec-496a-9672-7988cc849056",
+      "advertiser": "Deloitte",
+      "job_title": "Analyst | SAP Security and GRC AC | Pune | SAP | DSA Practice",
+      "source_url": "https://to.indeed.com/aa2tg2g2t9mq",
+      "statement_order": 8,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "52a75229-70a1-42d6-aeba-17432a3cdcfe",
+      "advertiser": "EY",
+      "job_title": "GMS-Senior-SAP Security And SAP GRC AC",
+      "source_url": "https://www.linkedin.com/jobs/view/4491937686/",
+      "statement_order": 111,
+      "level_signal": "Senior signal"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "7650d948-eee4-42e0-8c61-7cb50204efbb",
+      "advertiser": "Komatsu America",
+      "job_title": "SAP Security Engineer",
+      "source_url": "https://www.dice.com/job-detail/16f93ab5-17d1-42c5-acdc-32275d6f2f9d",
+      "statement_order": 31,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "7792b022-95b7-46dc-b50e-a4101e8bf3ad",
+      "advertiser": "Capgemini",
+      "job_title": "SAP GRC Security",
+      "source_url": "https://to.indeed.com/aad2swbv676j",
+      "statement_order": 17,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "870f6d41-651c-4471-94ce-d26a861c9e2a",
+      "advertiser": "Recmatrix Consulting",
+      "job_title": "SAP Security Consultant – S/4HANA, GRC & BTP | Immediate Joiners",
+      "source_url": "https://www.linkedin.com/jobs/view/4492379223/",
+      "statement_order": 22,
+      "level_signal": "Unspecified"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "c50cf1e4-fbd0-429c-b7fe-072901db1626",
+      "advertiser": "Avensys Consulting",
+      "job_title": "SAP GRC Security Lead- Hybrid Mode",
+      "source_url": "https://www.linkedin.com/jobs/view/4495500641/",
+      "statement_order": 10,
+      "level_signal": "Lead signal"
+    },
+    {
+      "course_id": "SEC-10",
+      "job_id": "f4acfde7-f663-484e-8913-c8bb23061186",
+      "advertiser": "NTT DATA",
+      "job_title": "SAP GRC/ Security",
+      "source_url": "https://to.indeed.com/aah467zdvthl",
+      "statement_order": 3,
+      "level_signal": "Unspecified"
+    }
+  ]
+}
