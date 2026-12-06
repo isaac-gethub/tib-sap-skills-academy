@@ -1,0 +1,157 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SEC-02 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>SEC-02 | SAP GRC Access Control</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Professional learner manual • Development edition 0.4</p>
+<p>Meridian Components is fictional. All case facts are synthetic. Perform changes only in an authorized sandbox; in simulation record proposed actions, never claim live execution.</p>
+<h3>1. Understand</h3>
+<p>ARA evaluates access risk; ARM routes access requests; EAM manages emergency access; BRM supports role governance. MSMP defines workflow stages and paths; BRF+ may determine routing or agents. A completed workflow is not proof of target provisioning.</p>
+<p>Junior: execute approved procedures and capture evidence. Senior: diagnose exceptions and design corrections. Lead: approve strategy, challenge evidence and oversee risk; independent approval remains required.</p>
+<h3>2. Prepare</h3>
+<p>GRC NWBC or configured launchpad; request search, risk analysis, workflow history, provisioning logs; SU01 display and SUIM on target. Confirm connector and authorized support access.</p>
+<p>Policy: manager and role-owner approval before provisioning; high-risk conflicts require approved remediation or mitigation; emergency access requires independent review within two business days. Record system/client, timestamp, request ID and reviewer. Suggested duration: eight hours, including three hours of guided practice.</p>
+<h3>3. Execute | Lab 1</h3>
+<h3>Business situation</h3>
+<p>GRC-001 requests buyer role; manager approved, role-owner approval not supplied.</p>
+<h3>Execution procedure</h3>
+<p>Search request ID.</p>
+<p>Inspect requested system and role, approval history and risk result.</p>
+<p>Compare provisioning status with target SUIM. Request missing approval evidence.</p>
+<h3>4. Decision gate</h3>
+<p>Hold any new provisioning until all required approvals and risk disposition are verified.</p>
+<h3>5. Evidence</h3>
+<p>Request history, ARA result, target assignment and approval evidence.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does manager approval alone suffice? Not under Meridian policy AC-01.</p>
+<h3>3. Execute | Lab 2</h3>
+<h3>Business situation</h3>
+<p>GRC-003 is pending two days at role-owner stage; assigned approver inactive.</p>
+<h3>Execution procedure</h3>
+<p>Inspect request history and current MSMP stage.</p>
+<p>Confirm agent validity and routing rule with authorized administrator. Request approved reassignment.</p>
+<p>Test in sandbox and inspect new history.</p>
+<h3>4. Decision gate</h3>
+<p>Escalate to workflow owner; never bypass approval or approve on behalf of owner.</p>
+<h3>5. Evidence</h3>
+<p>Workflow history, agent diagnostic, approved reassignment, retest.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Would restarting the workflow fix an invalid agent? Not without resolving the cause.</p>
+<h3>3. Execute | Lab 3</h3>
+<h3>Business situation</h3>
+<p>GRC-004 approved but provisioning failed; target role absent.</p>
+<h3>Execution procedure</h3>
+<p>Inspect provisioning error and connector.</p>
+<p>Compare target SU01/SUIM. Ask Basis to verify RFC connectivity and technical permissions.</p>
+<p>Check duplicates and retry only after approved correction.</p>
+<h3>4. Decision gate</h3>
+<p>Keep ticket open until target assignment and approval chain are verified.</p>
+<h3>5. Evidence</h3>
+<p>Error log, Basis escalation, retry result and target evidence.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Can a green request status close the ticket? No; verify target state.</p>
+<h3>7. Self-test</h3>
+<p>Lab 1: Does manager approval alone suffice? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 2: Would restarting the workflow fix an invalid agent? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 3: Can a green request status close the ticket? Explain your decision, evidence and verification without consulting the model answer.</p>
+<h3>8. Answer guide</h3>
+<p>Lab 1: Hold any new provisioning until all required approvals and risk disposition are verified. Evidence: Request history, ARA result, target assignment and approval evidence.</p>
+<p>Lab 2: Escalate to workflow owner; never bypass approval or approve on behalf of owner. Evidence: Workflow history, agent diagnostic, approved reassignment, retest.</p>
+<p>Lab 3: Keep ticket open until target assignment and approval chain are verified. Evidence: Error log, Basis escalation, retry result and target evidence.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: Process GRC-002 high-risk request and GRC-005 emergency access using the shared pilot CSVs. Inspect conflict scope and mitigation; inspect EAM purpose, session activity, controller and review deadline. Record missing evidence and escalation.</p>
+<p>Submit a decision register and supporting evidence. Score: knowledge 20%, execution 50%, evidence 20%, reviewer challenge 10%. Proposed pass: 80% and no critical approval bypass, fabricated evidence or unauthorized change.</p>
+<p>Learner: __________________  Reviewer: __________________  Date: __________</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Lead: What is the business issue?
+Trainee: GRC-001 requests buyer role; manager approved, role-owner approval not supplied.
+Lead: What will you do?
+Trainee: Search request ID; inspect requested system and role, approval history and risk result; compare provisioning status with target SUIM. Request missing approval evidence.
+Lead: What is your decision?
+Trainee: Hold any new provisioning until all required approvals and risk disposition are verified.</p>
+</section><section id="concept"><h2>Technical extension: GRC</h2><p>Separate request approval, workflow routing and actual target provisioning. A completed workflow does not establish target access.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>A request is approved but the target role is absent.</p><p>Reconcile provisioning logs and target assignments; retry only under approved procedures.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># SEC-02 Lab 1: Access approval
+
+## Understand
+Original case: GRC-001; U301; Z_BUY_1000. Manager approved 09:00; owner blank; target assigned 10:00. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: ARM request history + SUIM target assignment. Do not change production.
+
+## Execute
+Compare request timestamps and role owner approval with target assignment; confirm exact user, role and connector.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter approval_sequence, compare each row to the criterion `Manager and owner before assignment`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Contain unauthorized assignment under approved incident procedure; preserve logs and notify owner.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-02 Lab 2: Workflow routing
+
+## Understand
+Original case: GRC-003; stage ROLE_OWNER; agent A17. Pending two days; agent inactive. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: ARM request audit log + MSMP configuration. Do not change production.
+
+## Execute
+Inspect current stage and agent determination; compare role owner mapping and approved routing rules. Review MSMP/BRF+ in DEV with authorized configuration owner.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter agent_status, compare each row to the criterion `Active authorized agent`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Correct routing through approved change; reprocess using supported workflow administration, never self-approve.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-02 Lab 3: Provisioning reconciliation
+
+## Understand
+Original case: GRC-004; U304; Z_BUY_1000. Approved; RFC error; target absent. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: ARM provisioning log + target SUIM. Do not change production.
+
+## Execute
+Compare approved request with provisioning log and target user role list. Check connector availability with Basis; distinguish failed provisioning from delayed reporting.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter target_state, compare each row to the criterion `Assigned after approval`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Resolve connector fault; retry through approved process and reconcile target assignment.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>A request is approved but the target role is absent.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

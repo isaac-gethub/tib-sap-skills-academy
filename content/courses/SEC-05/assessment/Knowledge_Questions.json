@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is PFCG used for?",
+    "options": [
+      "Each organizational scope must be verified.",
+      "Maintaining authorization defaults for applications or transactions.",
+      "ABAP role maintenance and authorization profile generation.",
+      "Approved mapping of job functions to access requirements."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is a single role?",
+    "options": [
+      "Role changes can affect every assigned user.",
+      "A role containing menu and authorization data.",
+      "To demonstrate that excessive access was not granted.",
+      "A role inheriting common design from a master with organizational differentiation."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is a composite role?",
+    "options": [
+      "Maintaining authorization defaults for applications or transactions.",
+      "A role inheriting common design from a master with organizational differentiation.",
+      "To demonstrate that excessive access was not granted.",
+      "A grouping of single roles."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is a derived role?",
+    "options": [
+      "ABAP role maintenance and authorization profile generation.",
+      "An authorization field representing activity where used.",
+      "A role inheriting common design from a master with organizational differentiation.",
+      "To make maintained role authorizations available through the generated profile."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is ACTVT?",
+    "options": [
+      "A grouping of single roles.",
+      "To make maintained role authorizations available through the generated profile.",
+      "An authorization field representing activity where used.",
+      "To reconcile role assignments and user authorization profiles as applicable."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "Why maintain organizational levels?",
+    "options": [
+      "Role changes can affect every assigned user.",
+      "To restrict access to approved organizational scope.",
+      "An authorization field representing activity where used.",
+      "A grouping of single roles."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is SU24 used for?",
+    "options": [
+      "To demonstrate that excessive access was not granted.",
+      "A grouping of single roles.",
+      "Maintaining authorization defaults for applications or transactions.",
+      "To make maintained role authorizations available through the generated profile."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why generate a profile?",
+    "options": [
+      "An authorization field representing activity where used.",
+      "To make maintained role authorizations available through the generated profile.",
+      "To reconcile role assignments and user authorization profiles as applicable.",
+      "To validate changes before authorized production deployment."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "Why perform user comparison?",
+    "options": [
+      "A role containing menu and authorization data.",
+      "To validate changes before authorized production deployment.",
+      "To reconcile role assignments and user authorization profiles as applicable.",
+      "A role inheriting common design from a master with organizational differentiation."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Why test denied transactions?",
+    "options": [
+      "Role changes can affect every assigned user.",
+      "To demonstrate that excessive access was not granted.",
+      "Each organizational scope must be verified.",
+      "A role inheriting common design from a master with organizational differentiation."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is a role matrix?",
+    "options": [
+      "Approved mapping of job functions to access requirements.",
+      "A grouping of single roles.",
+      "To validate changes before authorized production deployment.",
+      "Each organizational scope must be verified."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why transport through QA?",
+    "options": [
+      "A role containing menu and authorization data.",
+      "ABAP role maintenance and authorization profile generation.",
+      "To validate changes before authorized production deployment.",
+      "Each organizational scope must be verified."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Why inspect affected users?",
+    "options": [
+      "To demonstrate that excessive access was not granted.",
+      "Maintaining authorization defaults for applications or transactions.",
+      "Role changes can affect every assigned user.",
+      "An authorization field representing activity where used."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "Why avoid editing production directly?",
+    "options": [
+      "A role inheriting common design from a master with organizational differentiation.",
+      "ABAP role maintenance and authorization profile generation.",
+      "An authorization field representing activity where used.",
+      "It bypasses controlled change and testing processes."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why test derived roles separately?",
+    "options": [
+      "To make maintained role authorizations available through the generated profile.",
+      "Approved mapping of job functions to access requirements.",
+      "Each organizational scope must be verified.",
+      "A grouping of single roles."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "SEC-05-L1: Identify the observed condition."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "SEC-05-L1: State the applicable criterion."
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "SEC-05-L1: Identify the record under review."
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "SEC-05-L2: Identify the observed condition."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "SEC-05-L2: State the applicable criterion."
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "SEC-05-L2: Identify the record under review."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "SEC-05-L3: Identify the observed condition."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "SEC-05-L3: State the applicable criterion."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "SEC-05-L3: Identify the record under review."
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What evidence limitation applies to all supplied case records?"
+  }
+]

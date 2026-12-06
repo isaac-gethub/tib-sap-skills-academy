@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What does ARM manage?",
+    "options": [
+      "Access requests and their approval/provisioning lifecycle.",
+      "Configured decision rules can determine routing or agents.",
+      "Access risk analysis against configured rules.",
+      "Confirm business suitability of requested access."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What does ARA provide?",
+    "options": [
+      "Verify approval, root cause and current target state.",
+      "It defeats approval governance and auditability.",
+      "Access risk analysis against configured rules.",
+      "Business Role Management for governed role lifecycle processes."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What does EAM govern?",
+    "options": [
+      "Stale data can misrepresent target access.",
+      "Recorded processing status; target evidence is still needed.",
+      "Confirm business suitability of requested access.",
+      "Controlled emergency access and its review."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is MSMP?",
+    "options": [
+      "Controlled emergency access and its review.",
+      "Stale data can misrepresent target access.",
+      "Multi-stage multi-path workflow configuration.",
+      "A successful approval does not prove successful provisioning."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "How can BRFplus support workflow?",
+    "options": [
+      "A successful approval does not prove successful provisioning.",
+      "Business Role Management for governed role lifecycle processes.",
+      "Configured decision rules can determine routing or agents.",
+      "Communication with a configured target system."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "Why reconcile target assignments?",
+    "options": [
+      "Stale data can misrepresent target access.",
+      "To establish approval sequence and accountability.",
+      "A successful approval does not prove successful provisioning.",
+      "Configured decision rules can determine routing or agents."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What is an RFC connector used for?",
+    "options": [
+      "Requests may stall or be routed incorrectly.",
+      "Communication with a configured target system.",
+      "Stale data can misrepresent target access.",
+      "To establish approval sequence and accountability."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is an inactive workflow agent risk?",
+    "options": [
+      "Requests may stall or be routed incorrectly.",
+      "Multi-stage multi-path workflow configuration.",
+      "Recorded processing status; target evidence is still needed.",
+      "Controlled emergency access and its review."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is the role owner approval purpose?",
+    "options": [
+      "Business Role Management for governed role lifecycle processes.",
+      "Confirm business suitability of requested access.",
+      "Communication with a configured target system.",
+      "To establish approval sequence and accountability."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Why retain request history?",
+    "options": [
+      "Access requests and their approval/provisioning lifecycle.",
+      "Controlled emergency access and its review.",
+      "To establish approval sequence and accountability.",
+      "Configured decision rules can determine routing or agents."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is BRM?",
+    "options": [
+      "Confirm business suitability of requested access.",
+      "Verify approval, root cause and current target state.",
+      "A successful approval does not prove successful provisioning.",
+      "Business Role Management for governed role lifecycle processes."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why check connector synchronization?",
+    "options": [
+      "Verify approval, root cause and current target state.",
+      "Recorded processing status; target evidence is still needed.",
+      "Stale data can misrepresent target access.",
+      "It defeats approval governance and auditability."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What should precede provisioning retry?",
+    "options": [
+      "Access requests and their approval/provisioning lifecycle.",
+      "It defeats approval governance and auditability.",
+      "Verify approval, root cause and current target state.",
+      "Requests may stall or be routed incorrectly."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "Why avoid direct workflow bypass?",
+    "options": [
+      "Stale data can misrepresent target access.",
+      "Business Role Management for governed role lifecycle processes.",
+      "It defeats approval governance and auditability.",
+      "Communication with a configured target system."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What does a provisioning log establish?",
+    "options": [
+      "Multi-stage multi-path workflow configuration.",
+      "A successful approval does not prove successful provisioning.",
+      "Business Role Management for governed role lifecycle processes.",
+      "Recorded processing status; target evidence is still needed."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "SEC-02-L1: Identify the observed condition."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "SEC-02-L1: State the applicable criterion."
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "SEC-02-L1: Identify the record under review."
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "SEC-02-L2: Identify the observed condition."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "SEC-02-L2: State the applicable criterion."
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "SEC-02-L2: Identify the record under review."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "SEC-02-L3: Identify the observed condition."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "SEC-02-L3: State the applicable criterion."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "SEC-02-L3: Identify the record under review."
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What evidence limitation applies to all supplied case records?"
+  }
+]

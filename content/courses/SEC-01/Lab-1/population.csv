@@ -1,0 +1,41 @@
+record_id,reference,system,risk,source_type,snapshot_date
+SEC-01-L1-001,SIM-01-001,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-002,SIM-01-002,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-003,SIM-01-003,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-004,SIM-01-004,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-005,SIM-01-005,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-006,SIM-01-006,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-007,U102; Z_BUY_1000; requested Z_INV_1000,MERIDIAN-QAS-200,PO creation + invoice posting,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-008,SIM-01-008,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-009,SIM-01-009,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-010,SIM-01-010,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-011,SIM-01-011,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-012,SIM-01-012,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-013,SIM-01-013,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-014,SIM-01-014,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-015,SIM-01-015,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-016,SIM-01-016,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-017,SIM-01-017,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-018,SIM-01-018,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-019,SIM-01-019,MERIDIAN-QAS-200,PO creation + invoice posting,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-020,SIM-01-020,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-021,SIM-01-021,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-022,SIM-01-022,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-023,SIM-01-023,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-024,SIM-01-024,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-025,SIM-01-025,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-026,SIM-01-026,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-027,SIM-01-027,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-028,SIM-01-028,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-029,SIM-01-029,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-030,SIM-01-030,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-031,SIM-01-031,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-032,SIM-01-032,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-033,SIM-01-033,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-034,SIM-01-034,MERIDIAN-QAS-200,PO creation + invoice posting,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-035,SIM-01-035,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-036,SIM-01-036,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-037,SIM-01-037,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-038,SIM-01-038,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-039,SIM-01-039,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04
+SEC-01-L1-040,SIM-01-040,MERIDIAN-QAS-200,No conflict,ARA user-level analysis + SUIM,2026-12-04

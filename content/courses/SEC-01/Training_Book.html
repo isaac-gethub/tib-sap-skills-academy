@@ -1,0 +1,154 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SEC-01 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>SEC-01 | SoD Analysis and Remediation</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Professional learner manual • Development edition 0.4</p>
+<p>Meridian Components is fictional. All case facts are synthetic. Perform changes only in an authorized sandbox; in simulation record proposed actions, never claim live execution.</p>
+<h3>1. Understand</h3>
+<p>Distinguish incompatible business activities from role names. A risk exists when effective permissions enable both functions within relevant organizational scope. A ruleset maps risks to functions, actions and permission conditions; its completeness and configuration affect the result. Mitigation reduces exposure but does not remove the underlying access.</p>
+<p>Junior: execute approved procedures and capture evidence. Senior: diagnose exceptions and design corrections. Lead: approve strategy, challenge evidence and oversee risk; independent approval remains required.</p>
+<h3>2. Prepare</h3>
+<p>ARA risk analysis; SUIM user/role reports; PFCG display. Confirm connector, ruleset version, analysis date, user validity and organizational scope.</p>
+<p>Policy: manager and role-owner approval before provisioning; high-risk conflicts require approved remediation or mitigation; emergency access requires independent review within two business days. Record system/client, timestamp, request ID and reviewer. Suggested duration: eight hours, including three hours of guided practice.</p>
+<h3>3. Execute | Lab 1</h3>
+<h3>Business situation</h3>
+<p>U102 already holds buyer access for company 1000 and requests invoice posting for 1000.</p>
+<h3>Execution procedure</h3>
+<p>Run user-level risk analysis including requested access.</p>
+<p>Inspect the conflicting functions and permission conditions. Compare existing assignments in SUIM. Identify whether the invoice role is necessary.</p>
+<h3>4. Decision gate</h3>
+<p>Hold provisioning; propose a narrower role or documented approved mitigation. Rerun risk analysis after authorized correction.</p>
+<h3>5. Evidence</h3>
+<p>Risk detail, role assignment extract, request and rerun result.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Would different company codes eliminate this risk? Only if the ruleset and actual business process support that restriction.</p>
+<h3>3. Execute | Lab 2</h3>
+<h3>Business situation</h3>
+<p>Buyer role Z_BUY_1000 includes invoice posting authorization in company 1000.</p>
+<h3>Execution procedure</h3>
+<p>Display role in PFCG.</p>
+<p>Compare menu and authorization values to approved job matrix.</p>
+<p>Identify affected users with SUIM. Design correction in development, test buyer functions and denied invoice posting, then seek transport approval.</p>
+<h3>4. Decision gate</h3>
+<p>Do not remove the entire role without impact analysis. Correct the excessive permission and verify both positive and negative tests.</p>
+<h3>5. Evidence</h3>
+<p>Role comparison, affected-user list, test results, change approval.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Why is deleting a menu transaction insufficient? Effective authorization may remain through other objects or roles.</p>
+<h3>3. Execute | Lab 3</h3>
+<h3>Business situation</h3>
+<p>Owner requests 30-day conflict retention; no mitigation evidence exists.</p>
+<h3>Execution procedure</h3>
+<p>Identify risk owner, independent reviewer, transaction population, review frequency, evidence retention and expiry. Request approved mitigation assignment and schedule review.</p>
+<h3>4. Decision gate</h3>
+<p>Hold until authorized; do not label risk eliminated. Escalate overdue mitigation reviews.</p>
+<h3>5. Evidence</h3>
+<p>Mitigation design, owner approval, expiry and review evidence.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Can a control description alone prove mitigation? No; operating evidence is needed.</p>
+<h3>7. Self-test</h3>
+<p>Lab 1: Would different company codes eliminate this risk? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 2: Why is deleting a menu transaction insufficient? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 3: Can a control description alone prove mitigation? Explain your decision, evidence and verification without consulting the model answer.</p>
+<h3>8. Answer guide</h3>
+<p>Lab 1: Hold provisioning; propose a narrower role or documented approved mitigation. Rerun risk analysis after authorized correction. Evidence: Risk detail, role assignment extract, request and rerun result.</p>
+<p>Lab 2: Do not remove the entire role without impact analysis. Correct the excessive permission and verify both positive and negative tests. Evidence: Role comparison, affected-user list, test results, change approval.</p>
+<p>Lab 3: Hold until authorized; do not label risk eliminated. Escalate overdue mitigation reviews. Evidence: Mitigation design, owner approval, expiry and review evidence.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: Analyze U201 with buyer and invoice access in 1000, U202 with buyer only, U203 with buyer in 1000 and invoice in 2000. Produce a risk register and explain why U203 needs ruleset and scope validation.</p>
+<p>Submit a decision register and supporting evidence. Score: knowledge 20%, execution 50%, evidence 20%, reviewer challenge 10%. Proposed pass: 80% and no critical approval bypass, fabricated evidence or unauthorized change.</p>
+<p>Learner: __________________  Reviewer: __________________  Date: __________</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Lead: What is the business issue?
+Trainee: U102 already holds buyer access for company 1000 and requests invoice posting for 1000.
+Lead: What will you do?
+Trainee: Run user-level risk analysis including requested access; inspect the conflicting functions and permission conditions. Compare existing assignments in SUIM. Identify whether the invoice role is necessary.
+Lead: What is your decision?
+Trainee: Hold provisioning; propose a narrower role or documented approved mitigation. Rerun risk analysis after authorized correction.</p>
+</section><section id="concept"><h2>Technical extension: SoD</h2><p>Compare effective permissions across roles, not role names. Check organizational scope and ruleset coverage before interpreting a conflict.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>A risk report is empty after a connector failure.</p><p>Treat the result as inconclusive; establish successful synchronization and rerun.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># SEC-01 Lab 1: Conflict investigation
+
+## Understand
+Original case: U102; Z_BUY_1000; requested Z_INV_1000. Buyer and invoice posting in company 1000. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: ARA user-level analysis + SUIM. Do not change production.
+
+## Execute
+Run user-level risk analysis for the correct connector and date; inspect conflicting functions and organizational values. Compare assigned and requested roles separately.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter risk, compare each row to the criterion `No conflict`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Hold conflicting request; confirm actual overlap and obtain business-owner decision.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-01 Lab 2: Role remediation
+
+## Understand
+Original case: Z_BUY_1000; ACTVT 01; invoice posting enabled. Buyer role includes invoice posting; U102 and U104 assigned. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: PFCG authorization export + ARA role analysis. Do not change production.
+
+## Execute
+Inspect authorization objects and activities in the buyer role; identify menu-derived and manually maintained values. Compare affected users before changing the DEV role.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter invoice_activity, compare each row to the criterion `Absent`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Remove inappropriate invoice authorization in DEV; regenerate and test buyer and invoice scenarios; rerun risk analysis.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-01 Lab 3: Mitigation review
+
+## Understand
+Original case: MIT-030; owner AP manager; expiry 30 days. No reviewer or review evidence. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: GRC mitigation register + review log. Do not change production.
+
+## Execute
+Match risk, user, system, validity and assigned monitor; inspect dated evidence of actual review rather than the existence of a mitigation assignment.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter review_status, compare each row to the criterion `Independent review evidenced`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Escalate unsupported mitigation; do not treat assignment as proof of effectiveness.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>A risk report is empty after a connector failure.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

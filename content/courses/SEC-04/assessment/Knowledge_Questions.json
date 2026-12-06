@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is SU01 used for?",
+    "options": [
+      "They carry elevated exposure and may require additional revocation steps.",
+      "Controlled access changes across employment lifecycle events.",
+      "To prevent accumulation of unnecessary privileges.",
+      "Individual user administration in ABAP systems."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is SU10 used for?",
+    "options": [
+      "Mass user maintenance subject to authorization and change controls.",
+      "The configured period during which a user account is valid.",
+      "Ownership and dependencies require controlled handling rather than indiscriminate disabling.",
+      "An incorrect population can affect many users."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is SUIM used for?",
+    "options": [
+      "To detect missing or delayed lifecycle actions.",
+      "Controlled access changes across employment lifecycle events.",
+      "Reporting on users, roles and authorizations.",
+      "An incorrect population can affect many users."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is joiner-mover-leaver governance?",
+    "options": [
+      "Reporting on users, roles and authorizations.",
+      "They carry elevated exposure and may require additional revocation steps.",
+      "Controlled access changes across employment lifecycle events.",
+      "To determine when access should begin, change or end."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "Why use HR effective dates?",
+    "options": [
+      "Ownership and dependencies require controlled handling rather than indiscriminate disabling.",
+      "They carry elevated exposure and may require additional revocation steps.",
+      "To determine when access should begin, change or end.",
+      "Controlled access changes across employment lifecycle events."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "Why remove obsolete mover access?",
+    "options": [
+      "Controlled access changes across employment lifecycle events.",
+      "Processing status alone does not prove actual access.",
+      "To determine when access should begin, change or end.",
+      "To prevent accumulation of unnecessary privileges."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "Why lock a terminated account?",
+    "options": [
+      "Individual user administration in ABAP systems.",
+      "To determine when access should begin, change or end.",
+      "To demonstrate authorization before access assignment.",
+      "To prevent further interactive access under the applicable policy."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why review privileged assignments separately?",
+    "options": [
+      "Reporting on users, roles and authorizations.",
+      "Controlled access changes across employment lifecycle events.",
+      "They carry elevated exposure and may require additional revocation steps.",
+      "An incorrect population can affect many users."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is user validity?",
+    "options": [
+      "To demonstrate authorization before access assignment.",
+      "Individual user administration in ABAP systems.",
+      "To detect missing or delayed lifecycle actions.",
+      "The configured period during which a user account is valid."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Why reconcile HR and SAP populations?",
+    "options": [
+      "Reporting on users, roles and authorizations.",
+      "To detect missing or delayed lifecycle actions.",
+      "An incorrect population can affect many users.",
+      "To demonstrate authorization before access assignment."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "Why retain approval evidence?",
+    "options": [
+      "Mass user maintenance subject to authorization and change controls.",
+      "To demonstrate authorization before access assignment.",
+      "Controlled access changes across employment lifecycle events.",
+      "To determine when access should begin, change or end."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why verify target state after provisioning?",
+    "options": [
+      "Individual user administration in ABAP systems.",
+      "They carry elevated exposure and may require additional revocation steps.",
+      "To prevent accumulation of unnecessary privileges.",
+      "Processing status alone does not prove actual access."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Why avoid deleting historical evidence?",
+    "options": [
+      "To detect missing or delayed lifecycle actions.",
+      "Processing status alone does not prove actual access.",
+      "Auditability and retention requirements must be preserved.",
+      "To prevent accumulation of unnecessary privileges."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is a service account concern?",
+    "options": [
+      "Ownership and dependencies require controlled handling rather than indiscriminate disabling.",
+      "To determine when access should begin, change or end.",
+      "To demonstrate authorization before access assignment.",
+      "Mass user maintenance subject to authorization and change controls."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why review mass-change selection?",
+    "options": [
+      "An incorrect population can affect many users.",
+      "Individual user administration in ABAP systems.",
+      "Mass user maintenance subject to authorization and change controls.",
+      "The configured period during which a user account is valid."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "SEC-04-L1: Identify the observed condition."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "SEC-04-L1: State the applicable criterion."
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "SEC-04-L1: Identify the record under review."
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "SEC-04-L2: Identify the observed condition."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "SEC-04-L2: State the applicable criterion."
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "SEC-04-L2: Identify the record under review."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "SEC-04-L3: Identify the observed condition."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "SEC-04-L3: State the applicable criterion."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "SEC-04-L3: Identify the record under review."
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What evidence limitation applies to all supplied case records?"
+  }
+]

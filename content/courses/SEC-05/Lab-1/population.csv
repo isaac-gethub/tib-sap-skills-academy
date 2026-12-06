@@ -1,0 +1,41 @@
+record_id,reference,system,test_result,source_type,snapshot_date
+SEC-05-L1-001,SIM-13-001,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-002,SIM-13-002,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-003,SIM-13-003,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-004,SIM-13-004,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-005,SIM-13-005,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-006,SIM-13-006,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-007,Z_PO_DISP_1000; ME23N,MERIDIAN-QAS-200,Change allowed,PFCG role design + test results,2026-12-04
+SEC-05-L1-008,SIM-13-008,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-009,SIM-13-009,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-010,SIM-13-010,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-011,SIM-13-011,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-012,SIM-13-012,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-013,SIM-13-013,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-014,SIM-13-014,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-015,SIM-13-015,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-016,SIM-13-016,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-017,SIM-13-017,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-018,SIM-13-018,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-019,SIM-13-019,MERIDIAN-QAS-200,Change allowed,PFCG role design + test results,2026-12-04
+SEC-05-L1-020,SIM-13-020,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-021,SIM-13-021,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-022,SIM-13-022,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-023,SIM-13-023,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-024,SIM-13-024,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-025,SIM-13-025,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-026,SIM-13-026,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-027,SIM-13-027,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-028,SIM-13-028,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-029,SIM-13-029,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-030,SIM-13-030,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-031,SIM-13-031,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-032,SIM-13-032,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-033,SIM-13-033,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-034,SIM-13-034,MERIDIAN-QAS-200,Change allowed,PFCG role design + test results,2026-12-04
+SEC-05-L1-035,SIM-13-035,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-036,SIM-13-036,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-037,SIM-13-037,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-038,SIM-13-038,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-039,SIM-13-039,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04
+SEC-05-L1-040,SIM-13-040,MERIDIAN-QAS-200,Display allowed; change denied,PFCG role design + test results,2026-12-04

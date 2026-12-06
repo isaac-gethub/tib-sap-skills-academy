@@ -1,0 +1,4 @@
+step,source_reference,expected,observed,conclusion,evidence_id,reviewer
+1,,Map composite to single roles,,,,
+2,,identify inherited access,,,,
+3,,test authorized and forbidden organizational values,,,,

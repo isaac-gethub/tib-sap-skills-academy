@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SEC-03 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>SEC-03 | S/4HANA Security</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Professional learner manual • Development edition 0.4</p>
+<p>Meridian Components is fictional. All case facts are synthetic. Perform changes only in an authorized sandbox; in simulation record proposed actions, never claim live execution.</p>
+<h3>1. Understand</h3>
+<p>S/4HANA changes business transactions, data models and application entry points. ABAP authorization checks remain central in on-premise systems; Fiori adds launchpad content and service access. HANA database privileges are separate from ABAP roles. Public cloud uses different role administration.</p>
+<p>Junior: execute approved procedures and capture evidence. Senior: diagnose exceptions and design corrections. Lead: approve strategy, challenge evidence and oversee risk; independent approval remains required.</p>
+<h3>2. Prepare</h3>
+<p>PFCG, SUIM, SU24, SU25 (upgrade activities only with authorized project team), SU53, STAUTHTRACE. Obtain migration scope, simplification findings, role inventory and test scripts.</p>
+<p>Policy: manager and role-owner approval before provisioning; high-risk conflicts require approved remediation or mitigation; emergency access requires independent review within two business days. Record system/client, timestamp, request ID and reviewer. Suggested duration: eight hours, including three hours of guided practice.</p>
+<h3>3. Execute | Lab 1</h3>
+<h3>Business situation</h3>
+<p>Legacy buyer role contains transactions replaced or changed in target S/4HANA.</p>
+<h3>Execution procedure</h3>
+<p>Inventory role menu and actual usage evidence.</p>
+<p>Compare with approved target process and simplification findings. Map replacement applications and authorization requirements.</p>
+<p>Identify owners and test coverage.</p>
+<h3>4. Decision gate</h3>
+<p>Do not blindly copy ECC roles. Record gaps and request business-owner validation.</p>
+<h3>5. Evidence</h3>
+<p>Role inventory, mapping matrix, approved target requirements.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does a transaction being present prove it is used? No; corroborate with usage and business owner.</p>
+<h3>3. Execute | Lab 2</h3>
+<h3>Business situation</h3>
+<p>After conversion, user can open procurement transaction but cannot save in plant 1100.</p>
+<h3>Execution procedure</h3>
+<p>Capture SU53 immediately after failure.</p>
+<p>If inconclusive, run scoped STAUTHTRACE with permission. Compare failed object and values with approved plant scope and role profile.</p>
+<p>Test corrected role in development.</p>
+<h3>4. Decision gate</h3>
+<p>Grant only approved values; if plant 1100 is not authorized, reject request.</p>
+<h3>5. Evidence</h3>
+<p>Trace, role comparison, approved scope, positive and negative tests.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Why not grant wildcard plant? It expands access beyond business need.</p>
+<h3>3. Execute | Lab 3</h3>
+<h3>Business situation</h3>
+<p>Fiori tile is visible but application returns authorization error.</p>
+<h3>Execution procedure</h3>
+<p>Confirm catalog and target mapping, service activation and system alias with Basis.</p>
+<p>Inspect front-end and back-end traces as applicable. Check role authorization for service and business objects.</p>
+<h3>4. Decision gate</h3>
+<p>Correct the identified layer only; retest app launch and business action.</p>
+<h3>5. Evidence</h3>
+<p>Launchpad configuration, service diagnostic, trace and retest.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does tile visibility prove business authorization? No.</p>
+<h3>7. Self-test</h3>
+<p>Lab 1: Does a transaction being present prove it is used? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 2: Why not grant wildcard plant? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 3: Does tile visibility prove business authorization? Explain your decision, evidence and verification without consulting the model answer.</p>
+<h3>8. Answer guide</h3>
+<p>Lab 1: Do not blindly copy ECC roles. Record gaps and request business-owner validation. Evidence: Role inventory, mapping matrix, approved target requirements.</p>
+<p>Lab 2: Grant only approved values; if plant 1100 is not authorized, reject request. Evidence: Trace, role comparison, approved scope, positive and negative tests.</p>
+<p>Lab 3: Correct the identified layer only; retest app launch and business action. Evidence: Launchpad configuration, service diagnostic, trace and retest.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: Prepare migration readiness matrix for buyer, invoice clerk and warehouse roles. Include obsolete functions, replacement apps, organizational restrictions, test owner and unresolved risks.</p>
+<p>Submit a decision register and supporting evidence. Score: knowledge 20%, execution 50%, evidence 20%, reviewer challenge 10%. Proposed pass: 80% and no critical approval bypass, fabricated evidence or unauthorized change.</p>
+<p>Learner: __________________  Reviewer: __________________  Date: __________</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Lead: What is the business issue?
+Trainee: Legacy buyer role contains transactions replaced or changed in target S/4HANA.
+Lead: What will you do?
+Trainee: Inventory role menu and actual usage evidence; compare with approved target process and simplification findings. Map replacement applications and authorization requirements; identify owners and test coverage.
+Lead: What is your decision?
+Trainee: Do not blindly copy ECC roles. Record gaps and request business-owner validation.</p>
+</section><section id="concept"><h2>Technical extension: S/4HANA</h2><p>Map business tasks to target transactions and apps; check changed authorization objects and organizational restrictions.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>A migrated role works for display but fails on save.</p><p>Capture the failed check and compare approved activity and scope; test in QA.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># SEC-03 Lab 1: Migration readiness
+
+## Understand
+Original case: Z_LEGACY_BUY; ECC to S4. Legacy transaction list not mapped to target. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: ECC role inventory + S/4 target function mapping. Do not change production.
+
+## Execute
+Inventory legacy transactions and business processes; consult release-specific simplification information; map target apps and authorization requirements with process owner.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter mapping_status, compare each row to the criterion `Validated target function`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Hold migration signoff for unmapped functions; test replacement role in QAS.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-03 Lab 2: Plant authorization
+
+## Understand
+Original case: U305; plant 1100. Save denied; trace indicates plant restriction. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: STAUTHTRACE + approved access matrix. Do not change production.
+
+## Execute
+Reproduce failure with user and timestamp; trace failed authorization checks; compare object field values against approved plant scope.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter plant_access, compare each row to the criterion `Approved plant works`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Correct only approved organizational values in DEV; test permitted and prohibited plants.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-03 Lab 3: Fiori access
+
+## Understand
+Original case: U306; procurement tile. Tile visible; backend authorization denied. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: Launchpad content + backend trace. Do not change production.
+
+## Execute
+Confirm catalog and space/page assignment, service availability and backend business authorization. Use gateway error logs where applicable and trace backend user.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter execution, compare each row to the criterion `App executes within scope`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Correct the failing layer; avoid granting broad service or business authorizations.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>A migrated role works for display but fails on save.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

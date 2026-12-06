@@ -1,0 +1,157 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SEC-04 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>SEC-04 | User Administration and Provisioning</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Professional learner manual • Development edition 0.4</p>
+<p>Meridian Components is fictional. All case facts are synthetic. Perform changes only in an authorized sandbox; in simulation record proposed actions, never claim live execution.</p>
+<h3>1. Understand</h3>
+<p>User master records identify accounts and control validity, logon and role assignment. Dialog, system, communication, service and reference users have different purposes. Joiner-mover-leaver controls require timely approved access and removal. Locking an account is not the same as deleting it.</p>
+<p>Junior: execute approved procedures and capture evidence. Senior: diagnose exceptions and design corrections. Lead: approve strategy, challenge evidence and oversee risk; independent approval remains required.</p>
+<h3>2. Prepare</h3>
+<p>SU01, SU10, SUIM; approved HR roster, role matrix and request history. Verify system/client, identity, validity, manager and role-owner approval.</p>
+<p>Policy: manager and role-owner approval before provisioning; high-risk conflicts require approved remediation or mitigation; emergency access requires independent review within two business days. Record system/client, timestamp, request ID and reviewer. Suggested duration: eight hours, including three hours of guided practice.</p>
+<h3>3. Execute | Lab 1</h3>
+<h3>Business situation</h3>
+<p>U301 joins procurement on Dec 7; buyer role approved for plant 1000.</p>
+<h3>Execution procedure</h3>
+<p>In authorized sandbox use SU01 to create unique user, set appropriate user type and validity, assign approved role, save and verify via SUIM. Use secure initial credential process.</p>
+<p>Do not record passwords.</p>
+<h3>4. Decision gate</h3>
+<p>Provision only approved role and dates; verify profile and user comparison where needed.</p>
+<h3>5. Evidence</h3>
+<p>Approved request, redacted user record, assignment and verification.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Should you copy a colleague’s entire access? No; use approved role matrix.</p>
+<h3>3. Execute | Lab 2</h3>
+<h3>Business situation</h3>
+<p>U302 transfers from purchasing to warehouse; old buyer role remains.</p>
+<h3>Execution procedure</h3>
+<p>Compare current assignments with new job matrix.</p>
+<p>Identify obsolete roles and SoD impact. Obtain approval for additions/removals.</p>
+<p>Use SU01 or approved workflow.</p>
+<p>Verify effective access.</p>
+<h3>4. Decision gate</h3>
+<p>Remove obsolete access by effective date; escalate exceptions requiring temporary overlap.</p>
+<h3>5. Evidence</h3>
+<p>Before/after role list, approvals, risk analysis.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Why not simply add warehouse access? Old privileges may create excess access or SoD conflict.</p>
+<h3>3. Execute | Lab 3</h3>
+<h3>Business situation</h3>
+<p>U303 terminated yesterday; account still active and has privileged role.</p>
+<h3>Execution procedure</h3>
+<p>Validate HR termination and policy deadline.</p>
+<p>Promptly escalate and execute approved lock/removal procedure. Check related systems and emergency access.</p>
+<p>Reconcile target status and preserve logs.</p>
+<h3>4. Decision gate</h3>
+<p>Treat as urgent; do not delete evidence or assume central lock covers all systems.</p>
+<h3>5. Evidence</h3>
+<p>HR event, lock timestamp, role removal, cross-system reconciliation.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Is account deletion required immediately? Follow retention policy; lock and revoke access first.</p>
+<h3>7. Self-test</h3>
+<p>Lab 1: Should you copy a colleague’s entire access? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 2: Why not simply add warehouse access? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 3: Is account deletion required immediately? Explain your decision, evidence and verification without consulting the model answer.</p>
+<h3>8. Answer guide</h3>
+<p>Lab 1: Provision only approved role and dates; verify profile and user comparison where needed. Evidence: Approved request, redacted user record, assignment and verification.</p>
+<p>Lab 2: Remove obsolete access by effective date; escalate exceptions requiring temporary overlap. Evidence: Before/after role list, approvals, risk analysis.</p>
+<p>Lab 3: Treat as urgent; do not delete evidence or assume central lock covers all systems. Evidence: HR event, lock timestamp, role removal, cross-system reconciliation.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: Process five synthetic lifecycle events: joiner, transfer, termination, expired contractor and locked user. For each record approvals, action, effective date and independent verification.</p>
+<p>Submit a decision register and supporting evidence. Score: knowledge 20%, execution 50%, evidence 20%, reviewer challenge 10%. Proposed pass: 80% and no critical approval bypass, fabricated evidence or unauthorized change.</p>
+<p>Learner: __________________  Reviewer: __________________  Date: __________</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Lead: What is the business issue?
+Trainee: U301 joins procurement on Dec 7; buyer role approved for plant 1000.
+Lead: What will you do?
+Trainee: In authorized sandbox use SU01 to create unique user, set appropriate user type and validity, assign approved role, save and verify via SUIM. Use secure initial credential process; do not record passwords.
+Lead: What is your decision?
+Trainee: Provision only approved role and dates; verify profile and user comparison where needed.</p>
+</section><section id="concept"><h2>Technical extension: User lifecycle</h2><p>Use HR effective dates, approved requests and target snapshots as independent sources. A current snapshot cannot prove historical timing.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>A terminated user is locked today but no lock timestamp exists.</p><p>Obtain historical logs; record timing as unverified until corroborated.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># SEC-04 Lab 1: Joiner
+
+## Understand
+Original case: U301; joiner; Dec 7. Buyer role approved plant 1000; GRC-001 owner approval missing. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: HR joiner list + ARM history + SUIM. Do not change production.
+
+## Execute
+Reconcile employee ID, start date, role request and target assignment. Verify role owner and manager approvals precede access.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter provisioning, compare each row to the criterion `Both approvals before assignment`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Contain unauthorized access; retain evidence; obtain proper approval before any reinstatement.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-04 Lab 2: Transfer
+
+## Understand
+Original case: U302; transfer. Old buyer role remains; warehouse role requested. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: HR transfer list + SUIM role history. Do not change production.
+
+## Execute
+Compare old and new job functions and effective date; inspect validity periods and actual target assignments. Run SoD analysis for overlapping access.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter old_role, compare each row to the criterion `Removed by transfer date`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Remove obsolete access under approved change; verify new access and negative test old function.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-04 Lab 3: Termination
+
+## Understand
+Original case: U303; termination. HR effective Dec 4; account active; privileged role. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: HR leaver list + SU01/SUIM. Do not change production.
+
+## Execute
+Match HR termination time with user lock and role validity evidence; check linked systems and privileged IDs with owners.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter account_state, compare each row to the criterion `Locked by policy deadline`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Escalate immediately and lock through authorized process; reconcile downstream access and preserve audit trail.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>A terminated user is locked today but no lock timestamp exists.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

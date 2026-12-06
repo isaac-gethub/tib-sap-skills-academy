@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is an SoD conflict?",
+    "options": [
+      "Conflicts may arise from the combination.",
+      "Effective access permits incompatible business functions.",
+      "A reported conflict that does not represent effective incompatible access after validation.",
+      "To corroborate user and role assignments."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What does ARA evaluate?",
+    "options": [
+      "The same incompatible functions may have different exposure depending on organizational restrictions.",
+      "To verify the conflict outcome using the updated access.",
+      "Access risks against configured ruleset functions and permissions.",
+      "Effective access permits incompatible business functions."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "Why inspect organizational scope?",
+    "options": [
+      "Conflicts may arise from the combination.",
+      "Removing or redesigning access to eliminate the conflict.",
+      "The same incompatible functions may have different exposure depending on organizational restrictions.",
+      "Effective access permits incompatible business functions."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is a false positive?",
+    "options": [
+      "To verify the conflict outcome using the updated access.",
+      "The same incompatible functions may have different exposure depending on organizational restrictions.",
+      "A prohibited business function is denied.",
+      "A reported conflict that does not represent effective incompatible access after validation."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is remediation?",
+    "options": [
+      "Menu entries alone do not establish effective permissions.",
+      "To corroborate user and role assignments.",
+      "Conflicts may arise from the combination.",
+      "Removing or redesigning access to eliminate the conflict."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What is mitigation?",
+    "options": [
+      "To corroborate user and role assignments.",
+      "Effective access permits incompatible business functions.",
+      "An approved compensating control that reduces exposure without removing the conflict.",
+      "To make analysis reproducible and identify coverage changes."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "Why inspect SUIM?",
+    "options": [
+      "Access risks against configured ruleset functions and permissions.",
+      "To verify the conflict outcome using the updated access.",
+      "To corroborate user and role assignments.",
+      "Removing or redesigning access to eliminate the conflict."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why inspect PFCG authorization values?",
+    "options": [
+      "Conflicts may arise from the combination.",
+      "Evaluating exposure and approving treatment within delegated authority.",
+      "An approved business function succeeds.",
+      "Menu entries alone do not establish effective permissions."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is a positive role test?",
+    "options": [
+      "An approved business function succeeds.",
+      "A reported conflict that does not represent effective incompatible access after validation.",
+      "Evaluating exposure and approving treatment within delegated authority.",
+      "An authorized independent reviewer."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is a negative role test?",
+    "options": [
+      "A prohibited business function is denied.",
+      "To corroborate user and role assignments.",
+      "To verify the conflict outcome using the updated access.",
+      "Removing or redesigning access to eliminate the conflict."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "Who should review mitigation?",
+    "options": [
+      "An authorized independent reviewer.",
+      "Removing or redesigning access to eliminate the conflict.",
+      "An approved compensating control that reduces exposure without removing the conflict.",
+      "Menu entries alone do not establish effective permissions."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why record ruleset version?",
+    "options": [
+      "Evaluating exposure and approving treatment within delegated authority.",
+      "An approved compensating control that reduces exposure without removing the conflict.",
+      "To make analysis reproducible and identify coverage changes.",
+      "Removing or redesigning access to eliminate the conflict."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Why analyze requested access with existing access?",
+    "options": [
+      "Evaluating exposure and approving treatment within delegated authority.",
+      "An approved business function succeeds.",
+      "Conflicts may arise from the combination.",
+      "To make analysis reproducible and identify coverage changes."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is a risk owner responsible for?",
+    "options": [
+      "Evaluating exposure and approving treatment within delegated authority.",
+      "A prohibited business function is denied.",
+      "An authorized independent reviewer.",
+      "Conflicts may arise from the combination."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why rerun ARA after correction?",
+    "options": [
+      "To corroborate user and role assignments.",
+      "Menu entries alone do not establish effective permissions.",
+      "To verify the conflict outcome using the updated access.",
+      "An approved business function succeeds."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "SEC-01-L1: Identify the observed condition."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "SEC-01-L1: State the applicable criterion."
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "SEC-01-L1: Identify the record under review."
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "SEC-01-L2: Identify the observed condition."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "SEC-01-L2: State the applicable criterion."
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "SEC-01-L2: Identify the record under review."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "SEC-01-L3: Identify the observed condition."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "SEC-01-L3: State the applicable criterion."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "SEC-01-L3: Identify the record under review."
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What evidence limitation applies to all supplied case records?"
+  }
+]

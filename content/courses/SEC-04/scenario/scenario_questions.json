@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "level": "Junior",
+    "scenario": "HR records a termination on Friday; the account is locked Monday, but a weekend logon appears.",
+    "question": "What is the best next action?",
+    "options": [
+      "Close the ticket because the account is now locked.",
+      "Delete the account and its logs.",
+      "Preserve logs, escalate the exposure and reconcile effective termination time with account activity.",
+      "Treat the weekend logon as proof of fraud."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Senior",
+    "scenario": "HR records a termination on Friday; the account is locked Monday, but a weekend logon appears.",
+    "question": "Identify the evidence needed, explain how you would reconcile it, and distinguish confirmed facts from assumptions."
+  },
+  {
+    "id": 3,
+    "level": "Lead",
+    "scenario": "HR records a termination on Friday; the account is locked Monday, but a weekend logon appears.",
+    "question": "How would you investigate population-wide exposure?"
+  }
+]

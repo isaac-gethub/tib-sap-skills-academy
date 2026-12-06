@@ -1,0 +1,4 @@
+step,source_reference,expected,observed,conclusion,evidence_id,reviewer
+1,,Compare cross-company and same-company conflicts,,,,
+2,,document organizational rule scope,,,,
+3,,rerun analysis in sandbox,,,,

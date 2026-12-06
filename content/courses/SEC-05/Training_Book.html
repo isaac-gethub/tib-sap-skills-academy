@@ -1,0 +1,157 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SEC-05 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>SEC-05 | Role Design and Maintenance</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Professional learner manual • Development edition 0.4</p>
+<p>Meridian Components is fictional. All case facts are synthetic. Perform changes only in an authorized sandbox; in simulation record proposed actions, never claim live execution.</p>
+<h3>1. Understand</h3>
+<p>Roles bundle authorizations for business functions. PFCG single roles contain authorization data; composite roles group single roles; derived roles inherit structure from a master with organizational differences. SU24 proposals support design but do not replace testing.</p>
+<p>Junior: execute approved procedures and capture evidence. Senior: diagnose exceptions and design corrections. Lead: approve strategy, challenge evidence and oversee risk; independent approval remains required.</p>
+<h3>2. Prepare</h3>
+<p>PFCG, SU24 display, SUIM, SE09/SE10, STMS display; approved job matrix, naming convention, development client and change ticket.</p>
+<p>Policy: manager and role-owner approval before provisioning; high-risk conflicts require approved remediation or mitigation; emergency access requires independent review within two business days. Record system/client, timestamp, request ID and reviewer. Suggested duration: eight hours, including three hours of guided practice.</p>
+<h3>3. Execute | Lab 1</h3>
+<h3>Business situation</h3>
+<p>Procurement clerk requires purchase order display for plant 1000 only.</p>
+<h3>Execution procedure</h3>
+<p>Create approved single role in PFCG development.</p>
+<p>Maintain menu, inspect proposed objects, restrict activity and organizational values, generate profile and assign test user. Test allowed display and denied change/other plant.</p>
+<h3>4. Decision gate</h3>
+<p>Do not grant broad activity or plant wildcard. Obtain owner approval after tests.</p>
+<h3>5. Evidence</h3>
+<p>Role design matrix, authorization values, profile generation and tests.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does adding a transaction automatically ensure least privilege? No; inspect object values.</p>
+<h3>3. Execute | Lab 2</h3>
+<h3>Business situation</h3>
+<p>Same buyer function needed for plants 1000 and 2000.</p>
+<h3>Execution procedure</h3>
+<p>Design master role with common functions.</p>
+<p>Create derived roles and maintain plant-specific organizational values.</p>
+<p>Generate profiles and verify inheritance. Test separate users for each plant.</p>
+<h3>4. Decision gate</h3>
+<p>Use separate derived roles if organizational fields and design support it; avoid uncontrolled manual divergence.</p>
+<h3>5. Evidence</h3>
+<p>Master/derived mapping, values, regression tests.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>What if a restriction is not an organizational level? Evaluate role design rather than assuming derivation handles it.</p>
+<h3>3. Execute | Lab 3</h3>
+<h3>Business situation</h3>
+<p>Approved role change must move from development to quality and production.</p>
+<h3>Execution procedure</h3>
+<p>Record role in approved transport using PFCG transport function.</p>
+<p>Inspect request in SE09/SE10.</p>
+<p>Coordinate release and import with authorized Basis/change team. Test in quality.</p>
+<p>Verify target role and user comparison after approved import.</p>
+<h3>4. Decision gate</h3>
+<p>Never directly edit production or self-approve transport. Hold on failed tests.</p>
+<h3>5. Evidence</h3>
+<p>Change ticket, transport ID, test approval, import log and target verification.</p>
+<p>Record actual observation, source, date, proposed action, approval, retest and outstanding evidence. Preserve baseline separately from corrected results.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does successful import prove access works? No; verify effective permissions and business tests.</p>
+<h3>7. Self-test</h3>
+<p>Lab 1: Does adding a transaction automatically ensure least privilege? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 2: What if a restriction is not an organizational level? Explain your decision, evidence and verification without consulting the model answer.</p>
+<p>Lab 3: Does successful import prove access works? Explain your decision, evidence and verification without consulting the model answer.</p>
+<h3>8. Answer guide</h3>
+<p>Lab 1: Do not grant broad activity or plant wildcard. Obtain owner approval after tests. Evidence: Role design matrix, authorization values, profile generation and tests.</p>
+<p>Lab 2: Use separate derived roles if organizational fields and design support it; avoid uncontrolled manual divergence. Evidence: Master/derived mapping, values, regression tests.</p>
+<p>Lab 3: Never directly edit production or self-approve transport. Hold on failed tests. Evidence: Change ticket, transport ID, test approval, import log and target verification.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: Design procurement role package for display clerk and buyer in two plants. Include role matrix, SoD review, positive/negative tests, transport plan and rollback proposal.</p>
+<p>Submit a decision register and supporting evidence. Score: knowledge 20%, execution 50%, evidence 20%, reviewer challenge 10%. Proposed pass: 80% and no critical approval bypass, fabricated evidence or unauthorized change.</p>
+<p>Learner: __________________  Reviewer: __________________  Date: __________</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Lead: What is the business issue?
+Trainee: Procurement clerk requires purchase order display for plant 1000 only.
+Lead: What will you do?
+Trainee: Create approved single role in PFCG development; maintain menu, inspect proposed objects, restrict activity and organizational values, generate profile and assign test user. Test allowed display and denied change/other plant.
+Lead: What is your decision?
+Trainee: Do not grant broad activity or plant wildcard. Obtain owner approval after tests.</p>
+</section><section id="concept"><h2>Technical extension: Role design</h2><p>Translate job tasks into least-privilege roles; validate positive and negative tests and transport approvals.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>A role menu excludes change but a user can still change documents.</p><p>Investigate effective permissions across all assigned roles and test the correction.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># SEC-05 Lab 1: Single role design
+
+## Understand
+Original case: Z_PO_DISP_1000; ME23N. New role; plant 1000 display only. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: PFCG role design + test results. Do not change production.
+
+## Execute
+Build role in DEV using approved transaction menu; review SU24 proposals and actual object checks; maintain organizational values, generate profile and test in QAS.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter test_result, compare each row to the criterion `Display allowed; change denied`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Remove excess activity; regenerate and repeat positive and negative tests.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-05 Lab 2: Derived roles
+
+## Understand
+Original case: Z_BUY_MASTER; plants 1000/2000. Common functions; separate plant scopes. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: PFCG master/derived role inventory. Do not change production.
+
+## Execute
+Inspect master role common authorizations and derived organizational values; verify inheritance and generation. Test each plant using separate test users.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter scope_test, compare each row to the criterion `Own plant only`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Correct derived scope and regenerate affected profiles; retest both plants.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-05 Lab 3: Role transport
+
+## Understand
+Original case: CHG-081; role transport. DEV change approved; QA and PROD import pending. The 40-row population is a synthetic teaching register, not a native SAP extract.
+
+## Prepare
+Confirm scope, system, snapshot and approved access. Source to obtain in live mode: SE09/SE10 + STMS import history. Do not change production.
+
+## Execute
+Reconcile transport ID, object list, release history, QAS test evidence and production approval. Coordinate imports with Basis/change management.
+
+Simulation: open population.csv, confirm 40 unique record IDs, filter release_gate, compare each row to the criterion `QA tests and approval before import`, record all decisions in learner_workpaper.csv. Reconcile total decisions to 40.
+
+## Decision gate
+An exception requires investigation, not automatic approval or direct production change. Stop pending release or escalate completed unauthorized import; assess impact and approved recovery.
+
+## Evidence
+Save source parameters, row IDs, observed state, criterion, proposed action and owner approval reference. In live mode obtain original timestamps and screenshots; the CSV alone is not proof.
+
+## Reviewer challenge
+Explain why the supplied register cannot establish completeness of the actual SAP population. Identify an independent source and reconcile counts and keys.
+
+## Levels
+Junior: classify every row and document evidence. Senior: investigate root cause using the source listed above and design a positive/negative retest. Lead: approve scope, prioritize exposure, assign ownership and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation. Instructor checks against restricted model_workpaper.csv.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>A role menu excludes change but a user can still change documents.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

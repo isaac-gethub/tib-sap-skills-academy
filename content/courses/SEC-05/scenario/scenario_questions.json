@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "level": "Junior",
+    "scenario": "A derived role has correct plant values but a second assigned role grants all plants.",
+    "question": "What is the best next action?",
+    "options": [
+      "Regenerate only the derived role.",
+      "Approve because the derived role is correct.",
+      "Remove the parent role from every user.",
+      "Evaluate combined effective access and redesign the conflicting assignment with approved testing."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Senior",
+    "scenario": "A derived role has correct plant values but a second assigned role grants all plants.",
+    "question": "Identify the evidence needed, explain how you would reconcile it, and distinguish confirmed facts from assumptions."
+  },
+  {
+    "id": 3,
+    "level": "Lead",
+    "scenario": "A derived role has correct plant values but a second assigned role grants all plants.",
+    "question": "How would you avoid disrupting legitimate access?"
+  }
+]

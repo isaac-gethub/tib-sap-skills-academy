@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is the purpose of migration role mapping?",
+    "options": [
+      "Business processes and authorization requirements may change.",
+      "They may create unauthorized access and SoD exposure.",
+      "No; service and business authorization checks may still fail.",
+      "Map legacy business functions to validated target functions."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "Why review obsolete transactions?",
+    "options": [
+      "They may create unauthorized access and SoD exposure.",
+      "Business processes and authorization requirements may change.",
+      "They may no longer support the target business process.",
+      "To confirm permitted scope and deny unauthorized scope."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What does SU53 show?",
+    "options": [
+      "To validate actual approved business tasks.",
+      "Map legacy business functions to validated target functions.",
+      "Recent failed authorization check information for the relevant user context.",
+      "No; service and business authorization checks may still fail."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What does STAUTHTRACE help identify?",
+    "options": [
+      "Recent failed authorization check information for the relevant user context.",
+      "They may no longer support the target business process.",
+      "A collection of app content used in role-based access design.",
+      "Authorization checks during a controlled reproduction."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is a Fiori catalog?",
+    "options": [
+      "Launchpad navigation and app presentation.",
+      "Map legacy business functions to validated target functions.",
+      "To confirm permitted scope and deny unauthorized scope.",
+      "A collection of app content used in role-based access design."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What do spaces and pages organize?",
+    "options": [
+      "Grant only permissions needed for approved duties.",
+      "Launchpad navigation and app presentation.",
+      "To understand authorization defaults for role maintenance.",
+      "They may create unauthorized access and SoD exposure."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "Does a visible tile prove backend access?",
+    "options": [
+      "No; service and business authorization checks may still fail.",
+      "Authorization checks during a controlled reproduction.",
+      "Recent failed authorization check information for the relevant user context.",
+      "They may no longer support the target business process."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why review SU24?",
+    "options": [
+      "To confirm permitted scope and deny unauthorized scope.",
+      "To understand authorization defaults for role maintenance.",
+      "Launchpad navigation and app presentation.",
+      "They may no longer support the target business process."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "Why test organizational values?",
+    "options": [
+      "They may no longer support the target business process.",
+      "To confirm permitted scope and deny unauthorized scope.",
+      "Map legacy business functions to validated target functions.",
+      "Public cloud and on-premise security administration differ."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is least privilege?",
+    "options": [
+      "Launchpad navigation and app presentation.",
+      "Business processes and authorization requirements may change.",
+      "Recent failed authorization check information for the relevant user context.",
+      "Grant only permissions needed for approved duties."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "Why compare ECC and S/4 functions?",
+    "options": [
+      "Map legacy business functions to validated target functions.",
+      "A collection of app content used in role-based access design.",
+      "Business processes and authorization requirements may change.",
+      "Recent failed authorization check information for the relevant user context."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why distinguish deployment models?",
+    "options": [
+      "Public cloud and on-premise security administration differ.",
+      "Authorization checks during a controlled reproduction.",
+      "To understand authorization defaults for role maintenance.",
+      "To confirm permitted scope and deny unauthorized scope."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Why test a migrated role with business users?",
+    "options": [
+      "To validate actual approved business tasks.",
+      "Public cloud and on-premise security administration differ.",
+      "No; service and business authorization checks may still fail.",
+      "Launchpad navigation and app presentation."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "Why avoid broad wildcard fixes?",
+    "options": [
+      "Launchpad navigation and app presentation.",
+      "They may create unauthorized access and SoD exposure.",
+      "They may no longer support the target business process.",
+      "Map legacy business functions to validated target functions."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What belongs in migration signoff?",
+    "options": [
+      "Grant only permissions needed for approved duties.",
+      "Mapped functions, tests, exceptions, owners and approval.",
+      "A collection of app content used in role-based access design.",
+      "They may create unauthorized access and SoD exposure."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "SEC-03-L1: Identify the observed condition."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "SEC-03-L1: State the applicable criterion."
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "SEC-03-L1: Identify the record under review."
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "SEC-03-L2: Identify the observed condition."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "SEC-03-L2: State the applicable criterion."
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "SEC-03-L2: Identify the record under review."
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "SEC-03-L3: Identify the observed condition."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "SEC-03-L3: State the applicable criterion."
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "SEC-03-L3: Identify the record under review."
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What evidence limitation applies to all supplied case records?"
+  }
+]
