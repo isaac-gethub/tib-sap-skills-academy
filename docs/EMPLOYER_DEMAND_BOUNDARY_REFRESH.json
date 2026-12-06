@@ -1,0 +1,165 @@
+{
+  "method": "Title-based mutually exclusive tracks, controls precedence, whole-term regex, deduplicated complete/partial records; provisional, not human validated",
+  "rows": [
+    {
+      "course_id": "CTL-01",
+      "skill": "ITGC testing",
+      "denominator": 11,
+      "matched_adverts": 7,
+      "requirement_signals": 3,
+      "statement_matches": 11
+    },
+    {
+      "course_id": "CTL-02",
+      "skill": "SOX compliance and frameworks",
+      "denominator": 11,
+      "matched_adverts": 8,
+      "requirement_signals": 3,
+      "statement_matches": 15
+    },
+    {
+      "course_id": "CTL-03",
+      "skill": "Audit coordination",
+      "denominator": 11,
+      "matched_adverts": 1,
+      "requirement_signals": 0,
+      "statement_matches": 1
+    },
+    {
+      "course_id": "CTL-04",
+      "skill": "Control deficiencies",
+      "denominator": 11,
+      "matched_adverts": 4,
+      "requirement_signals": 1,
+      "statement_matches": 10
+    },
+    {
+      "course_id": "CTL-05",
+      "skill": "SoD controls testing",
+      "denominator": 11,
+      "matched_adverts": 6,
+      "requirement_signals": 2,
+      "statement_matches": 13
+    },
+    {
+      "course_id": "CTL-06",
+      "skill": "Logical access testing",
+      "denominator": 11,
+      "matched_adverts": 3,
+      "requirement_signals": 0,
+      "statement_matches": 3
+    },
+    {
+      "course_id": "CTL-07",
+      "skill": "Audit evidence and workpapers",
+      "denominator": 11,
+      "matched_adverts": 0,
+      "requirement_signals": 0,
+      "statement_matches": 0
+    },
+    {
+      "course_id": "CTL-08",
+      "skill": "Business process and application controls",
+      "denominator": 11,
+      "matched_adverts": 4,
+      "requirement_signals": 0,
+      "statement_matches": 7
+    },
+    {
+      "course_id": "CTL-09",
+      "skill": "Change management testing",
+      "denominator": 11,
+      "matched_adverts": 3,
+      "requirement_signals": 3,
+      "statement_matches": 7
+    },
+    {
+      "course_id": "CTL-10",
+      "skill": "Risk assessment walkthroughs and sampling",
+      "denominator": 11,
+      "matched_adverts": 4,
+      "requirement_signals": 0,
+      "statement_matches": 6
+    },
+    {
+      "course_id": "SEC-01",
+      "skill": "SoD analysis and remediation",
+      "denominator": 128,
+      "matched_adverts": 82,
+      "requirement_signals": 10,
+      "statement_matches": 177
+    },
+    {
+      "course_id": "SEC-02",
+      "skill": "GRC Access Control",
+      "denominator": 128,
+      "matched_adverts": 58,
+      "requirement_signals": 22,
+      "statement_matches": 141
+    },
+    {
+      "course_id": "SEC-03",
+      "skill": "S/4HANA Security",
+      "denominator": 128,
+      "matched_adverts": 63,
+      "requirement_signals": 29,
+      "statement_matches": 193
+    },
+    {
+      "course_id": "SEC-04",
+      "skill": "User administration and provisioning",
+      "denominator": 128,
+      "matched_adverts": 50,
+      "requirement_signals": 5,
+      "statement_matches": 104
+    },
+    {
+      "course_id": "SEC-05",
+      "skill": "Role design and maintenance",
+      "denominator": 128,
+      "matched_adverts": 42,
+      "requirement_signals": 7,
+      "statement_matches": 86
+    },
+    {
+      "course_id": "SEC-06",
+      "skill": "Authorization troubleshooting",
+      "denominator": 128,
+      "matched_adverts": 13,
+      "requirement_signals": 0,
+      "statement_matches": 18
+    },
+    {
+      "course_id": "SEC-07",
+      "skill": "Security production support",
+      "denominator": 128,
+      "matched_adverts": 9,
+      "requirement_signals": 4,
+      "statement_matches": 15
+    },
+    {
+      "course_id": "SEC-08",
+      "skill": "Security documentation",
+      "denominator": 128,
+      "matched_adverts": 8,
+      "requirement_signals": 0,
+      "statement_matches": 8
+    },
+    {
+      "course_id": "SEC-09",
+      "skill": "Fiori Security",
+      "denominator": 128,
+      "matched_adverts": 48,
+      "requirement_signals": 13,
+      "statement_matches": 128
+    },
+    {
+      "course_id": "SEC-10",
+      "skill": "Emergency access",
+      "denominator": 128,
+      "matched_adverts": 40,
+      "requirement_signals": 11,
+      "statement_matches": 98
+    }
+  ]
+}
