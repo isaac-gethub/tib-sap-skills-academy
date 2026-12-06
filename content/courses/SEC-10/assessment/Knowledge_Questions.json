@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is emergency access management?",
+    "options": [
+      "Changing a purchase order.",
+      "Governed temporary elevated access for justified exceptional work.",
+      "Oversee the emergency access assignment and ownership responsibilities.",
+      "No; corroborating change evidence is needed."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is a Firefighter ID?",
+    "options": [
+      "An emergency access identity used in configured ID-based EAM.",
+      "To establish justification and expected scope.",
+      "An action outside the approved emergency purpose or permissions.",
+      "Investigate, escalate and qualify the review rather than assert compliance."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is the purpose of a controller?",
+    "options": [
+      "Displaying a purchase order.",
+      "Review emergency activity according to the configured governance process.",
+      "No; corroborating change evidence is needed.",
+      "To limit the duration of elevated access."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is the purpose of a Firefighter owner?",
+    "options": [
+      "No; corroborating change evidence is needed.",
+      "An emergency access identity used in configured ID-based EAM.",
+      "Oversee the emergency access assignment and ownership responsibilities.",
+      "Displaying a purchase order."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "Why require a business reason?",
+    "options": [
+      "To detect expired, excessive or unauthorized access.",
+      "Review emergency activity according to the configured governance process.",
+      "Oversee the emergency access assignment and ownership responsibilities.",
+      "To establish justification and expected scope."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "Why set expiry?",
+    "options": [
+      "Verified expiry or revocation, activity review and documented exception resolution.",
+      "To detect expired, excessive or unauthorized access.",
+      "To limit the duration of elevated access.",
+      "An emergency access identity used in configured ID-based EAM."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "Why retain session logs?",
+    "options": [
+      "To support independent review of actual activity.",
+      "Review emergency activity according to the configured governance process.",
+      "To establish justification and expected scope.",
+      "Changing a purchase order."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is an out-of-scope activity?",
+    "options": [
+      "No; corroborating change evidence is needed.",
+      "An action outside the approved emergency purpose or permissions.",
+      "To detect expired, excessive or unauthorized access.",
+      "Delayed review increases the time unauthorized activity may remain undetected."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "How should missing logs be handled?",
+    "options": [
+      "Displaying a purchase order.",
+      "Investigate, escalate and qualify the review rather than assert compliance.",
+      "To limit the duration of elevated access.",
+      "Verified expiry or revocation, activity review and documented exception resolution."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Why review overdue sessions?",
+    "options": [
+      "Delayed review increases the time unauthorized activity may remain undetected.",
+      "To limit the duration of elevated access.",
+      "To establish justification and expected scope.",
+      "To support independent review of actual activity."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What does ME23N generally support?",
+    "options": [
+      "An action outside the approved emergency purpose or permissions.",
+      "To support independent review of actual activity.",
+      "Changing a purchase order.",
+      "Displaying a purchase order."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "What does ME22N generally support?",
+    "options": [
+      "Displaying a purchase order.",
+      "To establish justification and expected scope.",
+      "Changing a purchase order.",
+      "Governed temporary elevated access for justified exceptional work."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Does a transaction start prove a business change occurred?",
+    "options": [
+      "No; corroborating change evidence is needed.",
+      "Delayed review increases the time unauthorized activity may remain undetected.",
+      "Verified expiry or revocation, activity review and documented exception resolution.",
+      "To detect expired, excessive or unauthorized access."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "Why reconcile emergency assignments?",
+    "options": [
+      "An action outside the approved emergency purpose or permissions.",
+      "To support independent review of actual activity.",
+      "To limit the duration of elevated access.",
+      "To detect expired, excessive or unauthorized access."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What supports emergency access closure?",
+    "options": [
+      "An action outside the approved emergency purpose or permissions.",
+      "Verified expiry or revocation, activity review and documented exception resolution.",
+      "No; corroborating change evidence is needed.",
+      "Review emergency activity according to the configured governance process."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "Lab 1: [{\"request\": \"FF101\", \"reason\": \"urgent close\", \"approver\": \"Controller A\", \"expiry\": \"2026-12-05 18:00\"}, {\"request\": \"FF102\", \"reason\": \"urgent fix\", \"approver\": \"\", \"expiry\": \"\"}]. Identify the exception record."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "Lab 1: [{\"request\": \"FF101\", \"reason\": \"urgent close\", \"approver\": \"Controller A\", \"expiry\": \"2026-12-05 18:00\"}, {\"request\": \"FF102\", \"reason\": \"urgent fix\", \"approver\": \"\", \"expiry\": \"\"}]. What is the comparison record?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "Lab 1: [{\"request\": \"FF101\", \"reason\": \"urgent close\", \"approver\": \"Controller A\", \"expiry\": \"2026-12-05 18:00\"}, {\"request\": \"FF102\", \"reason\": \"urgent fix\", \"approver\": \"\", \"expiry\": \"\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "Lab 2: [{\"session\": \"FF103\", \"approved_scope\": \"display PO\", \"activity\": \"ME23N\", \"review\": \"complete\"}, {\"session\": \"FF104\", \"approved_scope\": \"display PO\", \"activity\": \"ME22N\", \"review\": \"pending\"}]. Identify the exception record."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "Lab 2: [{\"session\": \"FF103\", \"approved_scope\": \"display PO\", \"activity\": \"ME23N\", \"review\": \"complete\"}, {\"session\": \"FF104\", \"approved_scope\": \"display PO\", \"activity\": \"ME22N\", \"review\": \"pending\"}]. What is the comparison record?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 2: [{\"session\": \"FF103\", \"approved_scope\": \"display PO\", \"activity\": \"ME23N\", \"review\": \"complete\"}, {\"session\": \"FF104\", \"approved_scope\": \"display PO\", \"activity\": \"ME22N\", \"review\": \"pending\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 3: [{\"session\": \"FF105\", \"review_due\": \"2026-12-03\", \"review_date\": \"2026-12-02\", \"controller\": \"Controller A\"}, {\"session\": \"FF106\", \"review_due\": \"2026-12-03\", \"review_date\": \"\", \"controller\": \"Controller B\"}]. Identify the exception record."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"session\": \"FF105\", \"review_due\": \"2026-12-03\", \"review_date\": \"2026-12-02\", \"controller\": \"Controller A\"}, {\"session\": \"FF106\", \"review_due\": \"2026-12-03\", \"review_date\": \"\", \"controller\": \"Controller B\"}]. What is the comparison record?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Lab 3: [{\"session\": \"FF105\", \"review_due\": \"2026-12-03\", \"review_date\": \"2026-12-02\", \"controller\": \"Controller A\"}, {\"session\": \"FF106\", \"review_due\": \"2026-12-03\", \"review_date\": \"\", \"controller\": \"Controller B\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What limitation applies to the supplied records?"
+  }
+]

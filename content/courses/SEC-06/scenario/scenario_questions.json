@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "level": "Junior",
+    "scenario": "SU53 shows a failed check unrelated to the reported purchase order error.",
+    "question": "What is the best next action?",
+    "options": [
+      "Add the object shown by SU53 immediately.",
+      "Assume the error is not authorization-related.",
+      "Grant SAP_ALL temporarily in production.",
+      "Reproduce the exact failure with an authorized scoped trace and correlate checks to the business action."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Senior",
+    "scenario": "SU53 shows a failed check unrelated to the reported purchase order error.",
+    "question": "Identify the evidence needed, explain how you would reconcile it, and distinguish confirmed facts from assumptions."
+  },
+  {
+    "id": 3,
+    "level": "Lead",
+    "scenario": "SU53 shows a failed check unrelated to the reported purchase order error.",
+    "question": "How would you limit trace exposure and prove the fix?"
+  }
+]

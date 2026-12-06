@@ -1,0 +1,146 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SEC-09 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>SEC-09 | Fiori Security</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Professional learner manual • Development edition 0.4</p>
+<p>Meridian Components is fictional. All case facts are synthetic. Perform changes only in an authorized sandbox. In simulation, label actions proposed; never claim live execution.</p>
+<h3>1. Understand</h3>
+<p>Fiori access has distinct layers: launchpad content and navigation, service availability and authorization, and backend business authorization. Catalogs provide app content and target mappings; spaces/pages organize presentation. A visible tile is not proof of business access.</p>
+<p>Junior: execute approved checks and capture evidence. Senior: diagnose exceptions and propose corrections. Lead: challenge evidence, coordinate approvals and oversee quality. Independent approval remains required.</p>
+<h3>2. Prepare</h3>
+<p>Tools: PFCG, launchpad content manager, SICF, /IWFND/ERROR_LOG, STAUTHTRACE.</p>
+<p>Confirm embedded or hub deployment, release, app ID, target mapping, service type and approved business role. Tools vary by release; use installed app documentation.</p>
+<p>Suggested eight hours: foundations 1, demonstration 1.5, labs 3, independent assignment 1.5, assessment 1. Record system/client, timestamp, case ID and reviewer. Preserve baseline evidence separately from corrected results.</p>
+<h3>3. Execute | Lab 1: Missing app</h3>
+<h3>Business situation</h3>
+<p>U209 has approved buyer display access; app absent from assigned page.</p>
+<h3>Execution procedure</h3>
+<p>Confirm user role in SUIM/PFCG. Inspect catalog and target mapping using applicable launchpad content manager; inspect assigned space/page and app placement. Compare with approved app ID.</p>
+<h3>4. Decision gate</h3>
+<p>Request only missing approved content assignment; retest visibility and navigation.</p>
+<h3>5. Evidence</h3>
+<p>Role/catalog/page mapping and launch result.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does a space grant backend authorization? No.</p>
+<h3>3. Execute | Lab 2: Service failure</h3>
+<h3>Business situation</h3>
+<p>App opens but returns HTTP 403; synthetic Gateway log shows service authorization failure.</p>
+<h3>Execution procedure</h3>
+<p>Record exact error and timestamp. Inspect /IWFND/ERROR_LOG where applicable; coordinate service registration/activation checks with Basis. Trace relevant service authorization and compare approved role.</p>
+<h3>4. Decision gate</h3>
+<p>Do not activate all services or grant broad service access. Correct only confirmed approved cause.</p>
+<h3>5. Evidence</h3>
+<p>Gateway log, trace, change approval and retest.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does every 403 mean missing business role? No.</p>
+<h3>3. Execute | Lab 3: Business action denied</h3>
+<h3>Business situation</h3>
+<p>Display-only buyer can open app but cannot create purchase order.</p>
+<h3>Execution procedure</h3>
+<p>Confirm approved display-only scope. Reproduce in sandbox and trace backend authorization; compare activity values and organization. Test display succeeds and creation fails.</p>
+<h3>4. Decision gate</h3>
+<p>Treat denial as expected; request new approval if creation needed.</p>
+<h3>5. Evidence</h3>
+<p>Approved matrix and positive/negative tests.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Why test negative access? To verify least privilege.</p>
+<h3>7. Self-test</h3>
+<p>1. Does a space grant backend authorization? Explain your decision and evidence before reading the answer guide.</p>
+<p>2. Does every 403 mean missing business role? Explain your decision and evidence before reading the answer guide.</p>
+<p>3. Why test negative access? Explain your decision and evidence before reading the answer guide.</p>
+<h3>8. Answer guide</h3>
+<p>1. Request only missing approved content assignment; retest visibility and navigation. Evidence: Role/catalog/page mapping and launch result.</p>
+<p>2. Do not activate all services or grant broad service access. Correct only confirmed approved cause. Evidence: Gateway log, trace, change approval and retest.</p>
+<p>3. Treat denial as expected; request new approval if creation needed. Evidence: Approved matrix and positive/negative tests.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: A user sees an app but navigation fails; another opens it but cannot display company 2000. Build a layered diagnostic plan and distinguish missing evidence from confirmed cause.</p>
+<p>Submit a decision register and supporting evidence. Knowledge 20%, execution 50%, evidence 20%, reviewer challenge 10%. Proposed pass: 80% and no critical approval bypass, fabricated evidence or unauthorized change.</p>
+<p>Learner: __________________  Reviewer: __________________  Date: __________</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Lead: What is the business issue?
+Trainee: U209 has approved buyer display access; app absent from assigned page.
+Lead: What will you do?
+Trainee: Confirm user role in SUIM/PFCG. Inspect catalog and target mapping using applicable launchpad content manager; inspect assigned space/page and app placement. Compare with approved app ID.
+Lead: What is your decision?
+Trainee: Request only missing approved content assignment; retest visibility and navigation.</p>
+</section><section id="concept"><h2>Technical extension: Fiori</h2><p>Distinguish launchpad content, service activation and backend business authorization.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>A tile opens but data retrieval fails.</p><p>Investigate gateway and backend logs; avoid blanket role expansion.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># SEC-09 Lab 1 — Missing Fiori application
+
+## Understand
+Meridian Components: Check catalog and space assignment; verify page and target mapping as applicable to the release.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: PFCG / launchpad content manager. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect catalog, space, assignment for each record. Check catalog and space assignment; verify page and target mapping as applicable to the release.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-09 Lab 2 — Service authorization
+
+## Understand
+Meridian Components: Investigate HTTP 403 with gateway logs and scoped traces; do not assume authorization is the sole cause.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: /IWFND/ERROR_LOG / STAUTHTRACE. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect service, http_status, approved for each record. Investigate HTTP 403 with gateway logs and scoped traces; do not assume authorization is the sole cause.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-09 Lab 3 — Backend authorization
+
+## Understand
+Meridian Components: Trace the backend user and failed object; verify approved organizational scope and retest positive and negative cases.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: STAUTHTRACE on backend. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect service, backend_check, result for each record. Trace the backend user and failed object; verify approved organizational scope and retest positive and negative cases.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>A tile opens but data retrieval fails.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

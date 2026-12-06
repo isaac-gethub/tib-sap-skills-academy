@@ -1,0 +1,146 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SEC-10 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>SEC-10 | Firefighter and Emergency Access</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Professional learner manual • Development edition 0.4</p>
+<p>Meridian Components is fictional. All case facts are synthetic. Perform changes only in an authorized sandbox. In simulation, label actions proposed; never claim live execution.</p>
+<h3>1. Understand</h3>
+<p>Emergency access is time-limited privileged access for justified work. In GRC EAM, owners oversee assignments and controllers independently review activity. ID-based and role-based models differ. Logging and review are detective safeguards, not substitutes for authorization.</p>
+<p>Junior: execute approved checks and capture evidence. Senior: diagnose exceptions and propose corrections. Lead: challenge evidence, coordinate approvals and oversee quality. Independent approval remains required.</p>
+<h3>2. Prepare</h3>
+<p>Tools: GRC EAM launchpad/NWBC, GRAC_SPM where configured, Firefighter reports, SUIM.</p>
+<p>Confirm EAM model, connector, owner/controller, request approval, validity and log collection. Fictional AC-02 requires independent review within two business days.</p>
+<p>Suggested eight hours: foundations 1, demonstration 1.5, labs 3, independent assignment 1.5, assessment 1. Record system/client, timestamp, case ID and reviewer. Preserve baseline evidence separately from corrected results.</p>
+<h3>3. Execute | Lab 1: Incomplete request</h3>
+<h3>Business situation</h3>
+<p>FF-101 requests emergency access for four hours but no business reason.</p>
+<h3>Execution procedure</h3>
+<p>Inspect request, ticket, requested system, validity, owner and approval. Ask requester for specific incident and permitted actions; verify controller assignment.</p>
+<h3>4. Decision gate</h3>
+<p>Hold until justified and approved; never self-approve.</p>
+<h3>5. Evidence</h3>
+<p>Request, reason, approval and validity.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Is urgency sufficient authorization? No.</p>
+<h3>3. Execute | Lab 2: Out-of-scope activity</h3>
+<h3>Business situation</h3>
+<p>FF-102 approved for display diagnosis; synthetic log includes a role modification.</p>
+<h3>Execution procedure</h3>
+<p>Compare session start/end, user, reason and transaction/change evidence with approved scope. Preserve logs; notify owner and independent controller. Investigate actual change and business impact.</p>
+<h3>4. Decision gate</h3>
+<p>Escalate suspected misuse; do not mark review clean or delete logs.</p>
+<h3>5. Evidence</h3>
+<p>Session log, change record, exception and escalation.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does transaction name alone prove a change? No; corroborate with change evidence.</p>
+<h3>3. Execute | Lab 3: Overdue review</h3>
+<h3>Business situation</h3>
+<p>FF-103 ended Monday 10:00; review still absent Friday 10:00; no holidays assumed.</p>
+<h3>Execution procedure</h3>
+<p>Calculate due date under AC-02 (Wednesday). Check log synchronization and controller workflow; distinguish missing logs from no activity. Notify controller and owner.</p>
+<h3>4. Decision gate</h3>
+<p>Record overdue exception; obtain independent review and investigate recurring failures.</p>
+<h3>5. Evidence</h3>
+<p>Session timestamps, review status, log completeness and escalation.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Can a late review erase the original exception? No.</p>
+<h3>7. Self-test</h3>
+<p>1. Is urgency sufficient authorization? Explain your decision and evidence before reading the answer guide.</p>
+<p>2. Does transaction name alone prove a change? Explain your decision and evidence before reading the answer guide.</p>
+<p>3. Can a late review erase the original exception? Explain your decision and evidence before reading the answer guide.</p>
+<h3>8. Answer guide</h3>
+<p>1. Hold until justified and approved; never self-approve. Evidence: Request, reason, approval and validity.</p>
+<p>2. Escalate suspected misuse; do not mark review clean or delete logs. Evidence: Session log, change record, exception and escalation.</p>
+<p>3. Record overdue exception; obtain independent review and investigate recurring failures. Evidence: Session timestamps, review status, log completeness and escalation.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: FF-104 has approval and complete logs but controller is the same person who executed the session. FF-105 has no logs. Determine review status, escalation and evidence needs.</p>
+<p>Submit a decision register and supporting evidence. Knowledge 20%, execution 50%, evidence 20%, reviewer challenge 10%. Proposed pass: 80% and no critical approval bypass, fabricated evidence or unauthorized change.</p>
+<p>Learner: __________________  Reviewer: __________________  Date: __________</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Lead: What is the business issue?
+Trainee: FF-101 requests emergency access for four hours but no business reason.
+Lead: What will you do?
+Trainee: Inspect request, ticket, requested system, validity, owner and approval. Ask requester for specific incident and permitted actions; verify controller assignment.
+Lead: What is your decision?
+Trainee: Hold until justified and approved; never self-approve.</p>
+</section><section id="concept"><h2>Technical extension: Emergency access</h2><p>Compare approved scope and duration with actual activity; require independent controller review.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>A firefighter session contains an unexplained change.</p><p>Escalate and obtain business justification and independent review.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># SEC-10 Lab 1 — Emergency request
+
+## Understand
+Meridian Components: Check reason, approval and expiry; confirm independent authorized approval before granting access.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: GRC EAM request history. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect reason, approver, expiry for each record. Check reason, approval and expiry; confirm independent authorized approval before granting access.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-10 Lab 2 — Out-of-scope activity
+
+## Understand
+Meridian Components: Compare approved display scope with recorded change transaction; inspect actual activity before concluding a change occurred.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: GRC EAM session logs. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect approved_scope, activity, review for each record. Compare approved display scope with recorded change transaction; inspect actual activity before concluding a change occurred.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-10 Lab 3 — Overdue controller review
+
+## Understand
+Meridian Components: Compare review date with deadline; escalate missing or late review and preserve original session logs.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: GRC EAM log review workflow. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect review_due, review_date, controller for each record. Compare review date with deadline; escalate missing or late review and preserve original session logs.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>A firefighter session contains an unexplained change.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

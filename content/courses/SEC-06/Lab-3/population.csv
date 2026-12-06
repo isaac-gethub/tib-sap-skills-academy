@@ -1,0 +1,41 @@
+user,check,result,context
+OPS01,S_TCODE,pass,transaction start
+OPS02,M_BEST_EKG,fail,purchase order save
+OPS02-SIM03,M_BEST_EKG,fail,purchase order save
+OPS01-SIM04,S_TCODE,pass,transaction start
+OPS01-SIM05,S_TCODE,pass,transaction start
+OPS01-SIM06,S_TCODE,pass,transaction start
+OPS01-SIM07,S_TCODE,pass,transaction start
+OPS01-SIM08,S_TCODE,pass,transaction start
+OPS01-SIM09,S_TCODE,pass,transaction start
+OPS01-SIM10,S_TCODE,pass,transaction start
+OPS01-SIM11,S_TCODE,pass,transaction start
+OPS01-SIM12,S_TCODE,pass,transaction start
+OPS01-SIM13,S_TCODE,pass,transaction start
+OPS01-SIM14,S_TCODE,pass,transaction start
+OPS01-SIM15,S_TCODE,pass,transaction start
+OPS01-SIM16,S_TCODE,pass,transaction start
+OPS01-SIM17,S_TCODE,pass,transaction start
+OPS01-SIM18,S_TCODE,pass,transaction start
+OPS01-SIM19,S_TCODE,pass,transaction start
+OPS01-SIM20,S_TCODE,pass,transaction start
+OPS01-SIM21,S_TCODE,pass,transaction start
+OPS01-SIM22,S_TCODE,pass,transaction start
+OPS01-SIM23,S_TCODE,pass,transaction start
+OPS01-SIM24,S_TCODE,pass,transaction start
+OPS01-SIM25,S_TCODE,pass,transaction start
+OPS01-SIM26,S_TCODE,pass,transaction start
+OPS02-SIM27,M_BEST_EKG,fail,purchase order save
+OPS01-SIM28,S_TCODE,pass,transaction start
+OPS01-SIM29,S_TCODE,pass,transaction start
+OPS01-SIM30,S_TCODE,pass,transaction start
+OPS01-SIM31,S_TCODE,pass,transaction start
+OPS01-SIM32,S_TCODE,pass,transaction start
+OPS01-SIM33,S_TCODE,pass,transaction start
+OPS01-SIM34,S_TCODE,pass,transaction start
+OPS01-SIM35,S_TCODE,pass,transaction start
+OPS01-SIM36,S_TCODE,pass,transaction start
+OPS01-SIM37,S_TCODE,pass,transaction start
+OPS01-SIM38,S_TCODE,pass,transaction start
+OPS01-SIM39,S_TCODE,pass,transaction start
+OPS01-SIM40,S_TCODE,pass,transaction start

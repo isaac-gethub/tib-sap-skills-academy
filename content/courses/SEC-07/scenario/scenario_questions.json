@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "level": "Junior",
+    "scenario": "A provisioning outage affects payroll users and routine reporting users simultaneously.",
+    "question": "What is the best next action?",
+    "options": [
+      "Manually grant broad access to all affected users.",
+      "Process tickets strictly by arrival time.",
+      "Prioritize by business impact, coordinate approved recovery and reconcile all queued requests.",
+      "Close tickets when the connector restarts."
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Senior",
+    "scenario": "A provisioning outage affects payroll users and routine reporting users simultaneously.",
+    "question": "Identify the evidence needed, explain how you would reconcile it, and distinguish confirmed facts from assumptions."
+  },
+  {
+    "id": 3,
+    "level": "Lead",
+    "scenario": "A provisioning outage affects payroll users and routine reporting users simultaneously.",
+    "question": "How would you manage recovery and stakeholder escalation?"
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What determines incident priority?",
+    "options": [
+      "Business impact and urgency under the agreed support policy.",
+      "An incident meeting defined high-impact criteria requiring coordinated response.",
+      "Conflicting actions or inaccurate workload reporting.",
+      "To reconstruct events and evaluate service targets."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What is an SLA?",
+    "options": [
+      "An incident meeting defined high-impact criteria requiring coordinated response.",
+      "An agreed service level target such as response or restoration time.",
+      "They may bypass authorization and change governance.",
+      "Business impact and urgency under the agreed support policy."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is a workaround?",
+    "options": [
+      "Verified resolution, evidence and required stakeholder confirmation.",
+      "After checking approval, target state and the cause of failure.",
+      "Routing an issue to the appropriate authority or specialist when required.",
+      "A temporary approved method to restore service without necessarily removing the cause."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is root cause analysis?",
+    "options": [
+      "A timeout does not establish whether the target change occurred.",
+      "An incident meeting defined high-impact criteria requiring coordinated response.",
+      "A temporary approved method to restore service without necessarily removing the cause.",
+      "Investigation of the underlying cause of an incident."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What should a shift handover contain?",
+    "options": [
+      "An agreed service level target such as response or restoration time.",
+      "Investigation of the underlying cause of an incident.",
+      "After checking approval, target state and the cause of failure.",
+      "Open issues, owners, next actions, deadlines and risks."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "Why verify target access after a provisioning timeout?",
+    "options": [
+      "A timeout does not establish whether the target change occurred.",
+      "Verified resolution, evidence and required stakeholder confirmation.",
+      "A temporary approved method to restore service without necessarily removing the cause.",
+      "To reuse validated troubleshooting procedures."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "When should a provisioning retry occur?",
+    "options": [
+      "Verified resolution, evidence and required stakeholder confirmation.",
+      "A temporary approved method to restore service without necessarily removing the cause.",
+      "Incidents restore service; problem management addresses underlying causes.",
+      "After checking approval, target state and the cause of failure."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is incident escalation?",
+    "options": [
+      "An incident meeting defined high-impact criteria requiring coordinated response.",
+      "Routing an issue to the appropriate authority or specialist when required.",
+      "Open issues, owners, next actions, deadlines and risks.",
+      "Verified resolution, evidence and required stakeholder confirmation."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "What is a major incident?",
+    "options": [
+      "A temporary approved method to restore service without necessarily removing the cause.",
+      "Incidents restore service; problem management addresses underlying causes.",
+      "An incident meeting defined high-impact criteria requiring coordinated response.",
+      "Conflicting actions or inaccurate workload reporting."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "Why record timestamps?",
+    "options": [
+      "Business impact and urgency under the agreed support policy.",
+      "To reconstruct events and evaluate service targets.",
+      "They may bypass authorization and change governance.",
+      "An agreed service level target such as response or restoration time."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What distinguishes incident and problem management?",
+    "options": [
+      "Incidents restore service; problem management addresses underlying causes.",
+      "They may bypass authorization and change governance.",
+      "To reconstruct events and evaluate service targets.",
+      "Business impact and urgency under the agreed support policy."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why use a knowledge base?",
+    "options": [
+      "To reuse validated troubleshooting procedures.",
+      "A temporary approved method to restore service without necessarily removing the cause.",
+      "An agreed service level target such as response or restoration time.",
+      "Investigation of the underlying cause of an incident."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What is a duplicate ticket risk?",
+    "options": [
+      "Business impact and urgency under the agreed support policy.",
+      "An agreed service level target such as response or restoration time.",
+      "Conflicting actions or inaccurate workload reporting.",
+      "To reconstruct events and evaluate service targets."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "Why avoid direct production changes?",
+    "options": [
+      "They may bypass authorization and change governance.",
+      "An incident meeting defined high-impact criteria requiring coordinated response.",
+      "Routing an issue to the appropriate authority or specialist when required.",
+      "Business impact and urgency under the agreed support policy."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What supports ticket closure?",
+    "options": [
+      "Investigation of the underlying cause of an incident.",
+      "Verified resolution, evidence and required stakeholder confirmation.",
+      "Routing an issue to the appropriate authority or specialist when required.",
+      "A timeout does not establish whether the target change occurred."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "Lab 1: [{\"ticket\": \"INC701\", \"impact\": \"single user\", \"urgency\": \"low\", \"status\": \"open\"}, {\"ticket\": \"INC702\", \"impact\": \"warehouse stopped\", \"urgency\": \"high\", \"status\": \"open\"}]. Identify the exception record."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "Lab 1: [{\"ticket\": \"INC701\", \"impact\": \"single user\", \"urgency\": \"low\", \"status\": \"open\"}, {\"ticket\": \"INC702\", \"impact\": \"warehouse stopped\", \"urgency\": \"high\", \"status\": \"open\"}]. What is the comparison record?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "Lab 1: [{\"ticket\": \"INC701\", \"impact\": \"single user\", \"urgency\": \"low\", \"status\": \"open\"}, {\"ticket\": \"INC702\", \"impact\": \"warehouse stopped\", \"urgency\": \"high\", \"status\": \"open\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "Lab 2: [{\"request\": \"GRC004A\", \"approval\": \"approved\", \"connector\": \"healthy\", \"target_status\": \"assigned\"}, {\"request\": \"GRC004\", \"approval\": \"approved\", \"connector\": \"timeout\", \"target_status\": \"missing\"}]. Identify the exception record."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "Lab 2: [{\"request\": \"GRC004A\", \"approval\": \"approved\", \"connector\": \"healthy\", \"target_status\": \"assigned\"}, {\"request\": \"GRC004\", \"approval\": \"approved\", \"connector\": \"timeout\", \"target_status\": \"missing\"}]. What is the comparison record?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 2: [{\"request\": \"GRC004A\", \"approval\": \"approved\", \"connector\": \"healthy\", \"target_status\": \"assigned\"}, {\"request\": \"GRC004\", \"approval\": \"approved\", \"connector\": \"timeout\", \"target_status\": \"missing\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 3: [{\"ticket\": \"INC705\", \"owner\": \"Alex\", \"next_action\": \"monitor\", \"due\": \"18:00\"}, {\"ticket\": \"INC706\", \"owner\": \"\", \"next_action\": \"investigate\", \"due\": \"17:00\"}]. Identify the exception record."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"ticket\": \"INC705\", \"owner\": \"Alex\", \"next_action\": \"monitor\", \"due\": \"18:00\"}, {\"ticket\": \"INC706\", \"owner\": \"\", \"next_action\": \"investigate\", \"due\": \"17:00\"}]. What is the comparison record?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Lab 3: [{\"ticket\": \"INC705\", \"owner\": \"Alex\", \"next_action\": \"monitor\", \"due\": \"18:00\"}, {\"ticket\": \"INC706\", \"owner\": \"\", \"next_action\": \"investigate\", \"due\": \"17:00\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What limitation applies to the supplied records?"
+  }
+]

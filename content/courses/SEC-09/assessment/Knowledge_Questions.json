@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is a Fiori business catalog?",
+    "options": [
+      "It can expose services beyond approved business requirements.",
+      "No; service and business checks may still fail.",
+      "Authorization checks for external services where applicable.",
+      "A collection of app content assigned through roles."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "What do spaces and pages organize?",
+    "options": [
+      "Launchpad navigation and app presentation.",
+      "Navigation, service access, approved business actions and prohibited actions.",
+      "Exposing application data and operations through a service interface.",
+      "A successful HTTP response, not necessarily complete business authorization."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "Does a visible tile prove backend authorization?",
+    "options": [
+      "Configuration linking a navigation intent to an application target.",
+      "The required launchpad content may not be assigned.",
+      "No; service and business checks may still fail.",
+      "A collection of app content assigned through roles."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What is OData used for?",
+    "options": [
+      "No; service and business checks may still fail.",
+      "Exposing application data and operations through a service interface.",
+      "A successful HTTP response, not necessarily complete business authorization.",
+      "It can expose services beyond approved business requirements."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What does HTTP 403 indicate?",
+    "options": [
+      "The request was forbidden; the precise cause requires investigation.",
+      "It can expose services beyond approved business requirements.",
+      "An unavailable service can prevent application execution independently of role assignment.",
+      "The location of service and authorization checks may differ."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What does HTTP 200 establish?",
+    "options": [
+      "A successful HTTP response, not necessarily complete business authorization.",
+      "No; service and business checks may still fail.",
+      "Exposing application data and operations through a service interface.",
+      "Configuration linking a navigation intent to an application target."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What does S_SERVICE support?",
+    "options": [
+      "No; service and business checks may still fail.",
+      "Authorization checks for external services where applicable.",
+      "The request was forbidden; the precise cause requires investigation.",
+      "Exposing application data and operations through a service interface."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why inspect backend traces?",
+    "options": [
+      "Launchpad navigation and app presentation.",
+      "A successful HTTP response, not necessarily complete business authorization.",
+      "To identify failed business authorization checks.",
+      "Authorization checks for external services where applicable."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "Why check service activation?",
+    "options": [
+      "Required services and authorization objects vary by app and release.",
+      "To identify failed business authorization checks.",
+      "An unavailable service can prevent application execution independently of role assignment.",
+      "The required launchpad content may not be assigned."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is a target mapping?",
+    "options": [
+      "An unavailable service can prevent application execution independently of role assignment.",
+      "Launchpad navigation and app presentation.",
+      "A collection of app content assigned through roles.",
+      "Configuration linking a navigation intent to an application target."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "Why distinguish hub and embedded deployment?",
+    "options": [
+      "The location of service and authorization checks may differ.",
+      "A collection of app content assigned through roles.",
+      "An unavailable service can prevent application execution independently of role assignment.",
+      "It can expose services beyond approved business requirements."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why check role assignments first for a missing app?",
+    "options": [
+      "A successful HTTP response, not necessarily complete business authorization.",
+      "Navigation, service access, approved business actions and prohibited actions.",
+      "The required launchpad content may not be assigned.",
+      "Authorization checks for external services where applicable."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Why avoid broad service authorization?",
+    "options": [
+      "Configuration linking a navigation intent to an application target.",
+      "The required launchpad content may not be assigned.",
+      "It can expose services beyond approved business requirements.",
+      "Authorization checks for external services where applicable."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What should Fiori regression testing cover?",
+    "options": [
+      "Authorization checks for external services where applicable.",
+      "A collection of app content assigned through roles.",
+      "Navigation, service access, approved business actions and prohibited actions.",
+      "A successful HTTP response, not necessarily complete business authorization."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why verify application-specific requirements?",
+    "options": [
+      "Launchpad navigation and app presentation.",
+      "A collection of app content assigned through roles.",
+      "Required services and authorization objects vary by app and release.",
+      "To identify failed business authorization checks."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "Lab 1: [{\"user\": \"FIO91\", \"catalog\": \"Z_MM_CAT\", \"space\": \"Z_MM_SPACE\", \"assignment\": \"yes\"}, {\"user\": \"FIO92\", \"catalog\": \"Z_MM_CAT\", \"space\": \"Z_MM_SPACE\", \"assignment\": \"no\"}]. Identify the exception record."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "Lab 1: [{\"user\": \"FIO91\", \"catalog\": \"Z_MM_CAT\", \"space\": \"Z_MM_SPACE\", \"assignment\": \"yes\"}, {\"user\": \"FIO92\", \"catalog\": \"Z_MM_CAT\", \"space\": \"Z_MM_SPACE\", \"assignment\": \"no\"}]. What is the comparison record?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "Lab 1: [{\"user\": \"FIO91\", \"catalog\": \"Z_MM_CAT\", \"space\": \"Z_MM_SPACE\", \"assignment\": \"yes\"}, {\"user\": \"FIO92\", \"catalog\": \"Z_MM_CAT\", \"space\": \"Z_MM_SPACE\", \"assignment\": \"no\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "Lab 2: [{\"user\": \"FIO93\", \"service\": \"Z_PO_SRV\", \"http_status\": \"200\", \"approved\": \"yes\"}, {\"user\": \"FIO94\", \"service\": \"Z_PO_SRV\", \"http_status\": \"403\", \"approved\": \"yes\"}]. Identify the exception record."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "Lab 2: [{\"user\": \"FIO93\", \"service\": \"Z_PO_SRV\", \"http_status\": \"200\", \"approved\": \"yes\"}, {\"user\": \"FIO94\", \"service\": \"Z_PO_SRV\", \"http_status\": \"403\", \"approved\": \"yes\"}]. What is the comparison record?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 2: [{\"user\": \"FIO93\", \"service\": \"Z_PO_SRV\", \"http_status\": \"200\", \"approved\": \"yes\"}, {\"user\": \"FIO94\", \"service\": \"Z_PO_SRV\", \"http_status\": \"403\", \"approved\": \"yes\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 3: [{\"user\": \"FIO95\", \"service\": \"Z_PO_SRV\", \"backend_check\": \"M_BEST_WRK\", \"result\": \"pass\"}, {\"user\": \"FIO96\", \"service\": \"Z_PO_SRV\", \"backend_check\": \"M_BEST_WRK\", \"result\": \"fail\"}]. Identify the exception record."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"user\": \"FIO95\", \"service\": \"Z_PO_SRV\", \"backend_check\": \"M_BEST_WRK\", \"result\": \"pass\"}, {\"user\": \"FIO96\", \"service\": \"Z_PO_SRV\", \"backend_check\": \"M_BEST_WRK\", \"result\": \"fail\"}]. What is the comparison record?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Lab 3: [{\"user\": \"FIO95\", \"service\": \"Z_PO_SRV\", \"backend_check\": \"M_BEST_WRK\", \"result\": \"pass\"}, {\"user\": \"FIO96\", \"service\": \"Z_PO_SRV\", \"backend_check\": \"M_BEST_WRK\", \"result\": \"fail\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What limitation applies to the supplied records?"
+  }
+]

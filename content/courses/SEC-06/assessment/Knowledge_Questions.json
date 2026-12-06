@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What does SU53 show?",
+    "options": [
+      "They can introduce excessive privileges.",
+      "Recent failed authorization check information for the relevant user context.",
+      "Authorization checks during a scoped reproduction.",
+      "Authorization to start a transaction, not all business actions."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "When should SU53 be captured?",
+    "options": [
+      "User, role and authorization assignments.",
+      "Immediately after reproducing the relevant failure.",
+      "Not every failed check should result in additional access.",
+      "To reduce unnecessary collection and performance impact."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What does STAUTHTRACE capture?",
+    "options": [
+      "Authorization checks during a scoped reproduction.",
+      "Immediately after reproducing the relevant failure.",
+      "To compare maintained role authorization values with approved requirements.",
+      "They can introduce excessive privileges."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "What does SUIM help establish?",
+    "options": [
+      "Change activity where the object uses that value.",
+      "To verify authorized plant scope.",
+      "User, role and authorization assignments.",
+      "Display activity where the object uses that value."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What does S_TCODE check?",
+    "options": [
+      "To compare maintained role authorization values with approved requirements.",
+      "Authorization to start a transaction, not all business actions.",
+      "Recent failed authorization check information for the relevant user context.",
+      "A test confirming a prohibited action remains denied."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "What does ACTVT 03 usually mean?",
+    "options": [
+      "To verify authorized company code scope.",
+      "Documented diagnosis, approved action where needed, and verified outcome.",
+      "User, role and authorization assignments.",
+      "Display activity where the object uses that value."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "What does ACTVT 02 usually mean?",
+    "options": [
+      "A test confirming a prohibited action remains denied.",
+      "Authorization checks during a scoped reproduction.",
+      "To compare maintained role authorization values with approved requirements.",
+      "Change activity where the object uses that value."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "Why check WERKS?",
+    "options": [
+      "Authorization to start a transaction, not all business actions.",
+      "User, role and authorization assignments.",
+      "Documented diagnosis, approved action where needed, and verified outcome.",
+      "To verify authorized plant scope."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "Why check BUKRS?",
+    "options": [
+      "Display activity where the object uses that value.",
+      "To verify authorized company code scope.",
+      "They can introduce excessive privileges.",
+      "Not every failed check should result in additional access."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is a negative test?",
+    "options": [
+      "A test confirming a prohibited action remains denied.",
+      "User, role and authorization assignments.",
+      "Recent failed authorization check information for the relevant user context.",
+      "To verify authorized plant scope."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "Why inspect PFCG?",
+    "options": [
+      "Immediately after reproducing the relevant failure.",
+      "Authorization to start a transaction, not all business actions.",
+      "To compare maintained role authorization values with approved requirements.",
+      "User, role and authorization assignments."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why avoid wildcard fixes?",
+    "options": [
+      "To verify authorized company code scope.",
+      "They can introduce excessive privileges.",
+      "Display activity where the object uses that value.",
+      "Not every failed check should result in additional access."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "Why distinguish a legitimate denial from a defect?",
+    "options": [
+      "User, role and authorization assignments.",
+      "To compare maintained role authorization values with approved requirements.",
+      "Display activity where the object uses that value.",
+      "Not every failed check should result in additional access."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "Why limit trace duration?",
+    "options": [
+      "Documented diagnosis, approved action where needed, and verified outcome.",
+      "Immediately after reproducing the relevant failure.",
+      "A test confirming a prohibited action remains denied.",
+      "To reduce unnecessary collection and performance impact."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "What closes a troubleshooting ticket?",
+    "options": [
+      "A test confirming a prohibited action remains denied.",
+      "Authorization to start a transaction, not all business actions.",
+      "They can introduce excessive privileges.",
+      "Documented diagnosis, approved action where needed, and verified outcome."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "Lab 1: [{\"user\": \"BUY01\", \"object\": \"M_BEST_WRK\", \"field\": \"WERKS\", \"required\": \"1000\", \"assigned\": \"1000\"}, {\"user\": \"BUY02\", \"object\": \"M_BEST_WRK\", \"field\": \"WERKS\", \"required\": \"2000\", \"assigned\": \"1000\"}]. Identify the exception record."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "Lab 1: [{\"user\": \"BUY01\", \"object\": \"M_BEST_WRK\", \"field\": \"WERKS\", \"required\": \"1000\", \"assigned\": \"1000\"}, {\"user\": \"BUY02\", \"object\": \"M_BEST_WRK\", \"field\": \"WERKS\", \"required\": \"2000\", \"assigned\": \"1000\"}]. What is the comparison record?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "Lab 1: [{\"user\": \"BUY01\", \"object\": \"M_BEST_WRK\", \"field\": \"WERKS\", \"required\": \"1000\", \"assigned\": \"1000\"}, {\"user\": \"BUY02\", \"object\": \"M_BEST_WRK\", \"field\": \"WERKS\", \"required\": \"2000\", \"assigned\": \"1000\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "Lab 2: [{\"user\": \"FIN01\", \"object\": \"F_BKPF_BUK\", \"field\": \"BUKRS\", \"required\": \"1000\", \"assigned\": \"1000\"}, {\"user\": \"FIN02\", \"object\": \"F_BKPF_BUK\", \"field\": \"BUKRS\", \"required\": \"2000\", \"assigned\": \"1000\"}]. Identify the exception record."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "Lab 2: [{\"user\": \"FIN01\", \"object\": \"F_BKPF_BUK\", \"field\": \"BUKRS\", \"required\": \"1000\", \"assigned\": \"1000\"}, {\"user\": \"FIN02\", \"object\": \"F_BKPF_BUK\", \"field\": \"BUKRS\", \"required\": \"2000\", \"assigned\": \"1000\"}]. What is the comparison record?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 2: [{\"user\": \"FIN01\", \"object\": \"F_BKPF_BUK\", \"field\": \"BUKRS\", \"required\": \"1000\", \"assigned\": \"1000\"}, {\"user\": \"FIN02\", \"object\": \"F_BKPF_BUK\", \"field\": \"BUKRS\", \"required\": \"2000\", \"assigned\": \"1000\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 3: [{\"user\": \"OPS01\", \"check\": \"S_TCODE\", \"result\": \"pass\", \"context\": \"transaction start\"}, {\"user\": \"OPS02\", \"check\": \"M_BEST_EKG\", \"result\": \"fail\", \"context\": \"purchase order save\"}]. Identify the exception record."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"user\": \"OPS01\", \"check\": \"S_TCODE\", \"result\": \"pass\", \"context\": \"transaction start\"}, {\"user\": \"OPS02\", \"check\": \"M_BEST_EKG\", \"result\": \"fail\", \"context\": \"purchase order save\"}]. What is the comparison record?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Lab 3: [{\"user\": \"OPS01\", \"check\": \"S_TCODE\", \"result\": \"pass\", \"context\": \"transaction start\"}, {\"user\": \"OPS02\", \"check\": \"M_BEST_EKG\", \"result\": \"fail\", \"context\": \"purchase order save\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What limitation applies to the supplied records?"
+  }
+]

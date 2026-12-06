@@ -1,0 +1,146 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SEC-06 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>SEC-06 | Authorization Troubleshooting</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Professional learner manual • Development edition 0.4</p>
+<p>Meridian Components is fictional. All case facts are synthetic. Perform changes only in an authorized sandbox. In simulation, label actions proposed; never claim live execution.</p>
+<h3>1. Understand</h3>
+<p>Authorization checks evaluate object fields, not merely transaction visibility. SU53 shows a recent failed check; a scoped trace can reveal multiple checks, including successful ones. A failed check may be intentional. Compare the requested business action with approved scope before changing a role.</p>
+<p>Junior: execute approved checks and capture evidence. Senior: diagnose exceptions and propose corrections. Lead: challenge evidence, coordinate approvals and oversee quality. Independent approval remains required.</p>
+<h3>2. Prepare</h3>
+<p>Tools: SU53, STAUTHTRACE, SUIM, SU56, PFCG.</p>
+<p>Confirm user, client, exact action, timestamp, expected access and approved role matrix. Arrange a short authorized trace; stop it after reproduction.</p>
+<p>Suggested eight hours: foundations 1, demonstration 1.5, labs 3, independent assignment 1.5, assessment 1. Record system/client, timestamp, case ID and reviewer. Preserve baseline evidence separately from corrected results.</p>
+<h3>3. Execute | Lab 1: Purchase order display failure</h3>
+<h3>Business situation</h3>
+<p>U206 cannot display PO 4500001201. Approved purchasing organization 1000; synthetic trace shows M_BEST_EKO, ACTVT 03, EKORG 1000 failed.</p>
+<h3>Execution procedure</h3>
+<p>Capture SU53 immediately. In STAUTHTRACE select the relevant user and system, start a scoped trace, reproduce display, stop and evaluate. In SUIM inspect assigned roles; display their authorization values in PFCG. Compare with approved matrix.</p>
+<h3>4. Decision gate</h3>
+<p>If display is approved and missing, request a narrowly scoped role correction in development. Test display and denied change; never grant wildcard access.</p>
+<h3>5. Evidence</h3>
+<p>Trace, approved matrix, role comparison, positive and negative test.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Does a failed check always require a grant? No; verify business necessity and application behavior.</p>
+<h3>3. Execute | Lab 2: Organizational restriction</h3>
+<h3>Business situation</h3>
+<p>U207 can display organization 1000 but not 2000; approval covers 1000 only.</p>
+<h3>Execution procedure</h3>
+<p>Compare trace organization values to PFCG and approved scope. Verify successful display for 1000 and denied display for 2000.</p>
+<h3>4. Decision gate</h3>
+<p>Close as expected restriction; route any expanded access through approval.</p>
+<h3>5. Evidence</h3>
+<p>Scope approval and both test results.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Why not copy another user’s role? Their business scope may differ.</p>
+<h3>3. Execute | Lab 3: Misleading SU53</h3>
+<h3>Business situation</h3>
+<p>U208 reports a failure at 09:10; SU53 captured at 09:18 after another action.</p>
+<h3>Execution procedure</h3>
+<p>Reproduce the exact action with user consent in sandbox. Correlate trace timestamp, application and authorization fields; check user buffer in SU56 if relevant.</p>
+<h3>4. Decision gate</h3>
+<p>Do not act on unrelated SU53. Escalate if trace does not establish cause.</p>
+<h3>5. Evidence</h3>
+<p>Reproduction record and scoped trace.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Why capture immediately? Later checks can obscure the relevant failure.</p>
+<h3>7. Self-test</h3>
+<p>1. Does a failed check always require a grant? Explain your decision and evidence before reading the answer guide.</p>
+<p>2. Why not copy another user’s role? Explain your decision and evidence before reading the answer guide.</p>
+<p>3. Why capture immediately? Explain your decision and evidence before reading the answer guide.</p>
+<h3>8. Answer guide</h3>
+<p>1. If display is approved and missing, request a narrowly scoped role correction in development. Test display and denied change; never grant wildcard access. Evidence: Trace, approved matrix, role comparison, positive and negative test.</p>
+<p>2. Close as expected restriction; route any expanded access through approval. Evidence: Scope approval and both test results.</p>
+<p>3. Do not act on unrelated SU53. Escalate if trace does not establish cause. Evidence: Reproduction record and scoped trace.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: U209 has approved display only; trace shows a failed change activity 02. U210 has approved display for 2000 but role contains 1000. Classify both and propose tests.</p>
+<p>Submit a decision register and supporting evidence. Knowledge 20%, execution 50%, evidence 20%, reviewer challenge 10%. Proposed pass: 80% and no critical approval bypass, fabricated evidence or unauthorized change.</p>
+<p>Learner: __________________  Reviewer: __________________  Date: __________</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Lead: What is the business issue?
+Trainee: U206 cannot display PO 4500001201. Approved purchasing organization 1000; synthetic trace shows M_BEST_EKO, ACTVT 03, EKORG 1000 failed.
+Lead: What will you do?
+Trainee: Capture SU53 immediately. In STAUTHTRACE select the relevant user and system, start a scoped trace, reproduce display, stop and evaluate. In SUIM inspect assigned roles; display their authorization values in PFCG. Compare with approved matrix.
+Lead: What is your decision?
+Trainee: If display is approved and missing, request a narrowly scoped role correction in development. Test display and denied change; never grant wildcard access.</p>
+</section><section id="concept"><h2>Technical extension: Troubleshooting</h2><p>Reproduce the failure with user, client, transaction and timestamp; use SU53 promptly and a scoped trace where authorized.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>SU53 shows an unrelated check after another action.</p><p>Reproduce and capture a relevant trace before proposing changes.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># SEC-06 Lab 1 — PO authorization
+
+## Understand
+Meridian Components: Compare required and assigned plant; confirm activity and all checks before proposing a scoped role change.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: STAUTHTRACE / SU53 / PFCG. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect object, field, required, assigned for each record. Compare required and assigned plant; confirm activity and all checks before proposing a scoped role change.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-06 Lab 2 — Company code restriction
+
+## Understand
+Meridian Components: Compare company code values; verify business approval and test both authorized and unauthorized company codes.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: STAUTHTRACE / SUIM / PFCG. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect object, field, required, assigned for each record. Compare company code values; verify business approval and test both authorized and unauthorized company codes.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-06 Lab 3 — Misleading SU53
+
+## Understand
+Meridian Components: Reproduce the save operation under a scoped trace; distinguish successful transaction start from failed purchasing group check.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: STAUTHTRACE. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect check, result, context for each record. Reproduce the save operation under a scoped trace; distinguish successful transaction start from failed purchasing group check.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>SU53 shows an unrelated check after another action.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

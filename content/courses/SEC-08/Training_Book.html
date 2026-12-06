@@ -1,0 +1,146 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SEC-08 training book</title><style>body{font:17px/1.65 system-ui;max-width:850px;margin:35px auto;padding:0 22px;color:#222}h1,h2,h3{color:#783247;line-height:1.25}section{margin:32px 0}pre{white-space:pre-wrap;font:inherit}a{color:#783247}table{border-collapse:collapse;font-size:13px;display:block;overflow:auto}td,th{border:1px solid #ccc;padding:5px} @media print{body{font-size:11pt}section{break-inside:auto}}</style><body>
+<h1>SEC-08 | Security Documentation</h1><p>Expanded development edition 0.6 • TIB SAP Skills Academy</p><nav><a href="#original">Core manual</a> · <a href="#concept">Technical extension</a> · <a href="#labs">Expanded labs</a> · <a href="#challenge">Independent challenge</a></nav><section id="original"><h2>Core manual — approved teaching sequence</h2>
+<p>Professional learner manual • Development edition 0.4</p>
+<p>Meridian Components is fictional. All case facts are synthetic. Perform changes only in an authorized sandbox. In simulation, label actions proposed; never claim live execution.</p>
+<h3>1. Understand</h3>
+<p>A role specification describes intended access; a test record proves observed behavior; a ticket records the decision trail. Documentation must distinguish approved design, actual configuration and evidence. Protect personal data and secrets.</p>
+<p>Junior: execute approved checks and capture evidence. Senior: diagnose exceptions and propose corrections. Lead: challenge evidence, coordinate approvals and oversee quality. Independent approval remains required.</p>
+<h3>2. Prepare</h3>
+<p>Tools: PFCG display, SUIM, ticket records, evidence index.</p>
+<p>Obtain approved job matrix, change ID, system/client and retention rules. Use synthetic user IDs; never include passwords or session tokens.</p>
+<p>Suggested eight hours: foundations 1, demonstration 1.5, labs 3, independent assignment 1.5, assessment 1. Record system/client, timestamp, case ID and reviewer. Preserve baseline evidence separately from corrected results.</p>
+<h3>3. Execute | Lab 1: Role specification</h3>
+<h3>Business situation</h3>
+<p>Z_BUY_1000 is documented only by name; approved display PO for purchasing organization 1000.</p>
+<h3>Execution procedure</h3>
+<p>Record business purpose, owner, permitted action, organizational scope, exclusions and role type. Compare PFCG menu and authorization fields with matrix. Link positive display and negative change tests.</p>
+<h3>4. Decision gate</h3>
+<p>Mark unverified fields pending; do not assert approval without record.</p>
+<h3>5. Evidence</h3>
+<p>Role specification and traceable test matrix.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Why is menu alone insufficient? Authorization fields and other roles determine effective access.</p>
+<h3>3. Execute | Lab 2: Incident knowledge article</h3>
+<h3>Business situation</h3>
+<p>Ticket says fixed; no cause or retest.</p>
+<h3>Execution procedure</h3>
+<p>Collect original symptom, timestamp, trace, approved correction and retest. Separate facts from hypothesis. Write reproducible steps and escalation conditions.</p>
+<h3>4. Decision gate</h3>
+<p>If evidence missing, label cause unconfirmed and reopen review.</p>
+<h3>5. Evidence</h3>
+<p>Ticket closure and knowledge article.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>Can a successful retest prove root cause? Not by itself.</p>
+<h3>3. Execute | Lab 3: Audit evidence pack</h3>
+<h3>Business situation</h3>
+<p>Auditor requests role change CHG-081.</p>
+<h3>Execution procedure</h3>
+<p>Index approval, before/after role values, test results, transport record and production verification. Record source and extraction date; redact unrelated personal data without hiding relevant fields.</p>
+<h3>4. Decision gate</h3>
+<p>Report missing approval explicitly; do not recreate it retrospectively as original evidence.</p>
+<h3>5. Evidence</h3>
+<p>Evidence index and gap register.</p>
+<p>Work record: source | observed result | approval | proposed action | retest | unresolved items.</p>
+<h3>6. Reviewer challenge</h3>
+<p>What if screenshot lacks system/client? Obtain corroborating evidence.</p>
+<h3>7. Self-test</h3>
+<p>1. Why is menu alone insufficient? Explain your decision and evidence before reading the answer guide.</p>
+<p>2. Can a successful retest prove root cause? Explain your decision and evidence before reading the answer guide.</p>
+<p>3. What if screenshot lacks system/client? Explain your decision and evidence before reading the answer guide.</p>
+<h3>8. Answer guide</h3>
+<p>1. Mark unverified fields pending; do not assert approval without record. Evidence: Role specification and traceable test matrix.</p>
+<p>2. If evidence missing, label cause unconfirmed and reopen review. Evidence: Ticket closure and knowledge article.</p>
+<p>3. Report missing approval explicitly; do not recreate it retrospectively as original evidence. Evidence: Evidence index and gap register.</p>
+<h3>9. Completion record</h3>
+<p>Independent assignment: Create a role specification and evidence index for display-only AP access in company 1000. Include a missing negative test as an open item.</p>
+<p>Submit a decision register and supporting evidence. Knowledge 20%, execution 50%, evidence 20%, reviewer challenge 10%. Proposed pass: 80% and no critical approval bypass, fabricated evidence or unauthorized change.</p>
+<p>Learner: __________________  Reviewer: __________________  Date: __________</p>
+<h3>10. Worked-case dialogue</h3>
+<p>Lead: What is the business issue?
+Trainee: Z_BUY_1000 is documented only by name; approved display PO for purchasing organization 1000.
+Lead: What will you do?
+Trainee: Record business purpose, owner, permitted action, organizational scope, exclusions and role type. Compare PFCG menu and authorization fields with matrix. Link positive display and negative change tests.
+Lead: What is your decision?
+Trainee: Mark unverified fields pending; do not assert approval without record.</p>
+</section><section id="concept"><h2>Technical extension: Documentation</h2><p>Maintain version, owner, scope, source references and review status; separate observations from conclusions.</p><p>Before executing, establish the business objective, system/client, reporting period, approved criteria and evidence owner. Preserve the unmodified source and record any filters or transformations. In simulation, document proposed actions rather than claiming actual SAP changes.</p><h3>Worked decision</h3><p>A screenshot lacks system and date.</p><p>Request contextual evidence and retain the original as limited evidence.</p><h3>Professional handoff</h3><p>Junior: document the observed facts and source references. Senior: distinguish confirmed failures from missing evidence, investigate cause and propose a retest. Lead: challenge scope and residual risk, assign accountable ownership and obtain independent approval where required.</p></section><section id="labs"><h2>Expanded practical workbook</h2>
+<article><pre># SEC-08 Lab 1 — Role specifications
+
+## Understand
+Meridian Components: Check owner, scope and approval; hold incomplete specifications and verify authorization objects against business requirements.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: PFCG / approved design register. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect owner, scope, approval for each record. Check owner, scope and approval; hold incomplete specifications and verify authorization objects against business requirements.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-1/population.csv">Download population</a> · <a href="Lab-1/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-08 Lab 2 — Knowledge base
+
+## Understand
+Meridian Components: Check verification and reviewer; reproduce the documented symptom and validate safe resolution before publication.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: Knowledge management register. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect symptom, verified, reviewer for each record. Check verification and reviewer; reproduce the documented symptom and validate safe resolution before publication.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-2/population.csv">Download population</a> · <a href="Lab-2/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+<article><pre># SEC-08 Lab 3 — Audit evidence
+
+## Understand
+Meridian Components: Check period and reference; record extraction filters, system, client, timestamp and source reconciliation.
+
+## Prepare
+Use the synthetic register or authorized nonproduction system. Live source/navigation: SUIM / evidence register. Exact screens depend on release and configuration.
+
+## Execute
+1. Confirm 40 unique IDs and retain the original extract.
+2. Inspect period, source, reference for each record. Check period and reference; record extraction filters, system, client, timestamp and source reconciliation.
+3. Record observation, decision, action and evidence in the learner workpaper.
+4. Reconcile all 40 decisions; investigate exceptions without altering production.
+
+## Decision gate
+Do not treat a symptom as proof of root cause. Obtain independent corroboration and approval before changes.
+
+## Evidence and reviewer challenge
+Retain row IDs, source filters, timestamps and approvals. Explain how an independent source would establish population completeness.
+
+## Competency levels
+Junior: classify and document each record. Senior: investigate cause, propose scoped correction and positive/negative retest. Lead: prioritize risk, approve escalation and challenge closure evidence.
+
+## Completion
+Submit workpaper and reconciliation; instructor compares with restricted model. Synthetic rows are simplified patterns, not native SAP evidence.
+</pre><p><a href="Lab-3/population.csv">Download population</a> · <a href="Lab-3/learner_workpaper.csv">Download blank workpaper</a></p><h3>Execution checkpoint</h3><p>Record the population count and unique keys. For every selected record, cite the actual field values and criterion; explain any missing evidence. Reconcile decisions to the tested count and preserve the original file. Do not treat an exception count as proof of financial impact.</p></article>
+</section><section id="challenge"><h2>Independent challenge and completion</h2><p>A screenshot lacks system and date.</p><p>Without consulting the worked decision, prepare a one-page response identifying the criterion, source evidence, uncertainty, next action and closure test. Explain how the conclusion would change if the source population were incomplete. Submit the three lab workpapers and your response for review.</p><p>Knowledge 20%; execution 50%; evidence 20%; reviewer challenge 10%. Pass 80% with no critical failure. Formal examination materials are distributed separately.</p></section></body></html>

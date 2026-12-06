@@ -1,0 +1,6 @@
+step,source_reference,expected,observed,conclusion,evidence_id,reviewer
+1,,Obtain trace authorization,,,,
+2,,scope to test user,,,,
+3,,reproduce action,,,,
+4,,stop trace,,,,
+5,,correlate object and field values,,,,

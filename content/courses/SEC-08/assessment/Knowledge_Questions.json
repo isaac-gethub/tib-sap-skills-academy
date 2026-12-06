@@ -1,0 +1,217 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question": "What is a role specification?",
+    "options": [
+      "Tracking revisions, authors, dates and approvals.",
+      "They may cause incorrect or unauthorized changes.",
+      "Documented approval by an authorized reviewer.",
+      "An approved description of business functions, permissions and scope."
+    ]
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question": "Why document role ownership?",
+    "options": [
+      "Evidence that an approved function succeeds.",
+      "To make an extract reproducible and establish its scope.",
+      "To establish accountability for access decisions.",
+      "They may cause incorrect or unauthorized changes."
+    ]
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question": "What is a knowledge-base article?",
+    "options": [
+      "To make an extract reproducible and establish its scope.",
+      "To protect data while retaining necessary evidence.",
+      "Evidence that a prohibited function remains denied.",
+      "A reusable, validated procedure for a known issue."
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "Why include prerequisites in an SOP?",
+    "options": [
+      "A reusable, validated procedure for a known issue.",
+      "To identify required access, conditions and approvals before execution.",
+      "A documented link from evidence to its source, period and case.",
+      "A record of the proposed change, justification, scope and tests."
+    ]
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question": "What is evidence traceability?",
+    "options": [
+      "An approved description of business functions, permissions and scope.",
+      "A record of the proposed change, justification, scope and tests.",
+      "Tracking revisions, authors, dates and approvals.",
+      "A documented link from evidence to its source, period and case."
+    ]
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question": "Why record report parameters?",
+    "options": [
+      "Tracking revisions, authors, dates and approvals.",
+      "Documented approval by an authorized reviewer.",
+      "To make an extract reproducible and establish its scope.",
+      "A record of the proposed change, justification, scope and tests."
+    ]
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question": "Why distinguish observed facts from assumptions?",
+    "options": [
+      "To make an extract reproducible and establish its scope.",
+      "An approved description of business functions, permissions and scope.",
+      "To avoid presenting unsupported conclusions as evidence.",
+      "Evidence that a prohibited function remains denied."
+    ]
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question": "What is document version control?",
+    "options": [
+      "Tracking revisions, authors, dates and approvals.",
+      "To make an extract reproducible and establish its scope.",
+      "To maintain integrity and reproducibility.",
+      "Documented approval by an authorized reviewer."
+    ]
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question": "Why redact sensitive information?",
+    "options": [
+      "A record of the proposed change, justification, scope and tests.",
+      "To protect data while retaining necessary evidence.",
+      "A reusable, validated procedure for a known issue.",
+      "To make an extract reproducible and establish its scope."
+    ]
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question": "What is a change specification?",
+    "options": [
+      "A record of the proposed change, justification, scope and tests.",
+      "To avoid presenting unsupported conclusions as evidence.",
+      "To identify required access, conditions and approvals before execution.",
+      "To establish accountability for access decisions."
+    ]
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question": "What is a reviewer signoff?",
+    "options": [
+      "To make an extract reproducible and establish its scope.",
+      "They may cause incorrect or unauthorized changes.",
+      "Evidence that a prohibited function remains denied.",
+      "Documented approval by an authorized reviewer."
+    ]
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question": "Why preserve original evidence?",
+    "options": [
+      "To maintain integrity and reproducibility.",
+      "Tracking revisions, authors, dates and approvals.",
+      "Evidence that an approved function succeeds.",
+      "To protect data while retaining necessary evidence."
+    ]
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question": "What is a positive test record?",
+    "options": [
+      "Evidence that an approved function succeeds.",
+      "A documented link from evidence to its source, period and case.",
+      "To avoid presenting unsupported conclusions as evidence.",
+      "To establish accountability for access decisions."
+    ]
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question": "What is a negative test record?",
+    "options": [
+      "Evidence that a prohibited function remains denied.",
+      "To identify required access, conditions and approvals before execution.",
+      "To make an extract reproducible and establish its scope.",
+      "Documented approval by an authorized reviewer."
+    ]
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question": "Why avoid publishing unverified fixes?",
+    "options": [
+      "To avoid presenting unsupported conclusions as evidence.",
+      "They may cause incorrect or unauthorized changes.",
+      "To protect data while retaining necessary evidence.",
+      "A reusable, validated procedure for a known issue."
+    ]
+  },
+  {
+    "id": 16,
+    "type": "written",
+    "question": "Lab 1: [{\"role\": \"Z_BUY_1000\", \"owner\": \"Procurement\", \"scope\": \"plant 1000\", \"approval\": \"APR81\"}, {\"role\": \"Z_BUY_2000\", \"owner\": \"\", \"scope\": \"plant 2000\", \"approval\": \"\"}]. Identify the exception record."
+  },
+  {
+    "id": 17,
+    "type": "written",
+    "question": "Lab 1: [{\"role\": \"Z_BUY_1000\", \"owner\": \"Procurement\", \"scope\": \"plant 1000\", \"approval\": \"APR81\"}, {\"role\": \"Z_BUY_2000\", \"owner\": \"\", \"scope\": \"plant 2000\", \"approval\": \"\"}]. What is the comparison record?"
+  },
+  {
+    "id": 18,
+    "type": "written",
+    "question": "Lab 1: [{\"role\": \"Z_BUY_1000\", \"owner\": \"Procurement\", \"scope\": \"plant 1000\", \"approval\": \"APR81\"}, {\"role\": \"Z_BUY_2000\", \"owner\": \"\", \"scope\": \"plant 2000\", \"approval\": \"\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 19,
+    "type": "written",
+    "question": "Lab 2: [{\"article\": \"KB81\", \"symptom\": \"missing plant\", \"verified\": \"yes\", \"reviewer\": \"Lead\"}, {\"article\": \"KB82\", \"symptom\": \"missing tile\", \"verified\": \"no\", \"reviewer\": \"\"}]. Identify the exception record."
+  },
+  {
+    "id": 20,
+    "type": "written",
+    "question": "Lab 2: [{\"article\": \"KB81\", \"symptom\": \"missing plant\", \"verified\": \"yes\", \"reviewer\": \"Lead\"}, {\"article\": \"KB82\", \"symptom\": \"missing tile\", \"verified\": \"no\", \"reviewer\": \"\"}]. What is the comparison record?"
+  },
+  {
+    "id": 21,
+    "type": "written",
+    "question": "Lab 2: [{\"article\": \"KB81\", \"symptom\": \"missing plant\", \"verified\": \"yes\", \"reviewer\": \"Lead\"}, {\"article\": \"KB82\", \"symptom\": \"missing tile\", \"verified\": \"no\", \"reviewer\": \"\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 22,
+    "type": "written",
+    "question": "Lab 3: [{\"evidence\": \"EV81\", \"period\": \"2026-11\", \"source\": \"SUIM\", \"reference\": \"INC81\"}, {\"evidence\": \"EV82\", \"period\": \"\", \"source\": \"SUIM\", \"reference\": \"\"}]. Identify the exception record."
+  },
+  {
+    "id": 23,
+    "type": "written",
+    "question": "Lab 3: [{\"evidence\": \"EV81\", \"period\": \"2026-11\", \"source\": \"SUIM\", \"reference\": \"INC81\"}, {\"evidence\": \"EV82\", \"period\": \"\", \"source\": \"SUIM\", \"reference\": \"\"}]. What is the comparison record?"
+  },
+  {
+    "id": 24,
+    "type": "written",
+    "question": "Lab 3: [{\"evidence\": \"EV81\", \"period\": \"2026-11\", \"source\": \"SUIM\", \"reference\": \"INC81\"}, {\"evidence\": \"EV82\", \"period\": \"\", \"source\": \"SUIM\", \"reference\": \"\"}]. What decision and follow-up should be documented?"
+  },
+  {
+    "id": 25,
+    "type": "written",
+    "question": "What limitation applies to the supplied records?"
+  }
+]
