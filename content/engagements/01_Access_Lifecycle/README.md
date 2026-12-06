@@ -1,0 +1,1 @@
+Shared evidence pilot for SEC-02, SEC-04, CTL-01, CTL-04, CTL-06. Learner and assessor folders must be distributed separately. This supplements existing manuals; it does not replace all twenty books or establish full synchronization. Synthetic data, not native SAP exports.
