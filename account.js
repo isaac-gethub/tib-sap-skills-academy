@@ -3,9 +3,10 @@
    The browser copy (app.js) stays the working copy, so the page still works offline.
    Table: public.tib_academy_progress (one row per user, course and lab; owner only). */
 (function(){
-const cfg=window.TIB_CONFIG||{},AUTH='tib-academy-auth';let ses=null;
+const cfg=window.TIB_CONFIG||{},AUTH='tib-academy-auth';let ses=null,trusted=false;
 const bar=document.getElementById('account'),note=document.getElementById('notice');
-const LOCAL='Your progress is saved in this browser, on this device. Sign in to save it to your TIB account. Do not enter real client evidence.';
+const LOCAL='Sign in with your TIB account to open the academy. Your progress is then saved to your account and in this browser. Do not enter real client evidence.';
+function gate(on){document.documentElement.classList.toggle('gated',!!on)}
 const CLOUD='Your progress is saved to your TIB account and in this browser. Do not enter real client evidence.';
 async function api(path,method,body,extra){const h={apikey:cfg.publishableKey,'Content-Type':'application/json'};
  if(ses&&path.startsWith('/rest/v1/'))h.Authorization='Bearer '+ses.access_token;Object.assign(h,extra||{});
@@ -13,9 +14,9 @@ async function api(path,method,body,extra){const h={apikey:cfg.publishableKey,'C
  const t=await r.text();if(!r.ok){const e=Error('Request failed ('+r.status+')');e.status=r.status;throw e}return t?JSON.parse(t):null}
 function keep(s){ses=s;try{s?localStorage.setItem(AUTH,JSON.stringify({r:s.refresh_token,e:s.user&&s.user.email})):localStorage.removeItem(AUTH)}catch{}}
 function say(t){const s=document.getElementById('acctStatus');if(s)s.textContent=t||''}
-function draw(){bar.replaceChildren();
+function draw(){bar.replaceChildren();gate(!ses&&!trusted);
  if(ses){const who=document.createElement('span');who.textContent='Signed in as '+(ses.user&&ses.user.email||'your TIB account')+'. ';bar.append(who);
-  const b=document.createElement('button');b.textContent='Sign out';b.onclick=async()=>{try{await api('/auth/v1/logout','POST',null,{Authorization:'Bearer '+ses.access_token})}catch{}keep(null);draw()};bar.append(b);note.textContent=CLOUD}
+  const b=document.createElement('button');b.textContent='Sign out';b.onclick=async()=>{try{await api('/auth/v1/logout','POST',null,{Authorization:'Bearer '+ses.access_token})}catch{}keep(null);trusted=false;draw()};bar.append(b);note.textContent=CLOUD}
  else{const f=document.createElement('form');f.className='toolbar';f.innerHTML='<input id="acctEmail" type="email" autocomplete="username" placeholder="TIB e-mail" aria-label="TIB e-mail" required><input id="acctPass" type="password" autocomplete="current-password" placeholder="Password" aria-label="Password" required><button class="primary">Sign in</button>';
   f.onsubmit=async e=>{e.preventDefault();say('Signing in...');try{const s=await api('/auth/v1/token?grant_type=password','POST',{email:f.querySelector('#acctEmail').value.trim(),password:f.querySelector('#acctPass').value});keep(s);draw();await pull()}catch(x){say(x.status===400?'The e-mail or password is not right.':'Could not sign in. Check your connection and try again.')}};bar.append(f);note.textContent=LOCAL}
  const s=document.createElement('span');s.id='acctStatus';s.setAttribute('role','status');bar.append(' ',s)}
@@ -30,6 +31,6 @@ async function pull(){if(!ses)return;try{const rows=await api('/rest/v1/tib_acad
 const basePersist=persist;
 persist=function(){const ok=basePersist();if(ses&&current)push(key());return ok};
 window.addEventListener('online',()=>{if(ses)pull()});
-(async function(){draw();if(!cfg.url||!cfg.publishableKey){bar.hidden=true;return}let saved=null;try{saved=JSON.parse(localStorage.getItem(AUTH)||'null')}catch{}
- if(saved&&saved.r){try{const s=await api('/auth/v1/token?grant_type=refresh_token','POST',{refresh_token:saved.r});keep(s);draw();await pull()}catch(x){if(x.status===400||x.status===401)keep(null);draw()}}})();
+(async function(){draw();if(!cfg.url||!cfg.publishableKey){bar.hidden=true;gate(false);return}let saved=null;try{saved=JSON.parse(localStorage.getItem(AUTH)||'null')}catch{}
+ if(saved&&saved.r){try{const s=await api('/auth/v1/token?grant_type=refresh_token','POST',{refresh_token:saved.r});keep(s);draw();await pull()}catch(x){if(x.status===400||x.status===401)keep(null);else trusted=true;draw();if(trusted)say('You are offline. Your saved sign-in is used, and your work stays in this browser until you are online.')}}})();
 })();
