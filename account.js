@@ -16,10 +16,13 @@ function keep(s){ses=s;try{s?localStorage.setItem(AUTH,JSON.stringify({r:s.refre
 function say(t){const s=document.getElementById('acctStatus');if(s)s.textContent=t||''}
 function draw(){bar.replaceChildren();gate(!ses&&!trusted);
  if(ses){const who=document.createElement('span');who.textContent='Signed in as '+(ses.user&&ses.user.email||'your TIB account')+'. ';bar.append(who);
-  const b=document.createElement('button');b.textContent='Sign out';b.onclick=async()=>{try{await api('/auth/v1/logout','POST',null,{Authorization:'Bearer '+ses.access_token})}catch{}keep(null);trusted=false;draw()};bar.append(b);note.textContent=CLOUD}
+  const b=document.createElement('button');b.textContent='Sign out';b.onclick=async()=>{try{await api('/auth/v1/logout','POST',null,{Authorization:'Bearer '+ses.access_token})}catch{}keep(null);trusted=false;draw()};bar.append(b);note.textContent=CLOUD;links()}
  else{const f=document.createElement('form');f.className='toolbar';f.innerHTML='<input id="acctEmail" type="email" autocomplete="username" placeholder="TIB e-mail" aria-label="TIB e-mail" required><input id="acctPass" type="password" autocomplete="current-password" placeholder="Password" aria-label="Password" required><button class="primary">Sign in</button>';
   f.onsubmit=async e=>{e.preventDefault();say('Signing in...');try{const s=await api('/auth/v1/token?grant_type=password','POST',{email:f.querySelector('#acctEmail').value.trim(),password:f.querySelector('#acctPass').value});keep(s);draw();await pull()}catch(x){say(x.status===400?'The e-mail or password is not right.':'Could not sign in. Check your connection and try again.')}};bar.append(f);note.textContent=LOCAL}
  const s=document.createElement('span');s.id='acctStatus';s.setAttribute('role','status');bar.append(' ',s)}
+async function links(){const w=document.createElement('span');w.id='acctLinks';w.style.marginLeft='12px';const mk=(t,h)=>{const l=document.createElement('a');l.href=h;l.textContent=t;l.style.marginRight='12px';return l};
+ w.append(mk('Cloud submission and review','cloud.html'));bar.append(w);
+ try{const r=await api('/rest/v1/tib_academy_reviewers?select=role&role=eq.administrator&limit=1');if(r&&r.length&&ses)w.append(mk('Administration','admin.html'))}catch{}}
 function parts(k){const m=/^((?:SEC|CTL)-\d{2})-([123])$/.exec(k);return m?{course_id:m[1],lab:+m[2]}:null}
 async function push(k){const p=parts(k);if(!ses||!p||!state[k])return;
  try{await api('/rest/v1/tib_academy_progress?on_conflict=user_id,course_id,lab','POST',Object.assign({payload:state[k],updated_at:state[k].updated||new Date().toISOString()},p),{Prefer:'resolution=merge-duplicates,return=minimal'});say('Saved to your account.')}
